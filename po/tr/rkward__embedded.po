@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-11-26 19:10+0300\n"
+"PO-Revision-Date: 2026-12-05 21:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -746,7 +746,7 @@ msgid ""
 "<i>xvar</i>: The name of the data variable. You can connect this to a "
 "varslot, or set it to a fixed string such as \"x\". This is required."
 msgstr ""
-"<i>xvar</i>: Veri değişkeninin adı. Bunu bir varslot’a bağlayabilir veya ‘x’ "
+"<i>xvar</i>: Veri değişkeninin adı. Bunu bir varslot’a bağlayabilir veya “x” "
 "gibi sabit bir dizgeye ayarlayabilirsiniz. Bu gereklidir."
 
 #. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
@@ -1490,7 +1490,7 @@ msgid ""
 "code). The range of the variable is extended by 10% before obtaining the "
 "sequence, so that both the minimum and maximum points are included."
 msgstr ""
-"Yukarıdaki alanda ‘Kesme noktalarının vektörü’ seçilirse bu, değişken "
+"Yukarıdaki alanda “Kesme noktalarının vektörü” seçilirse bu, değişken "
 "aralığında eşit aralıklı kesme noktalarının vektörünün uzunluğunu sağlar. "
 "Bu, vektör argümanına sahip <i>breaks</i> parametresidir. Gerçek sıra, satır "
 "içi işlev çağrısıyla hesaplanır (oluşturulan koda bakın). Dizi elde "
@@ -1914,7 +1914,7 @@ msgid ""
 msgstr ""
 "Bu, plot.default’un <i>main</i> argümanıdır. <b>plot.default</b> üzerine "
 "olan R başvurusuna bakın. Satır sonu elde etmek için (tırnak içine alınmış "
-"bir dizgede) ‘\\n’ girin."
+"bir dizgede) “\\n” girin."
 
 #. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Interpret this label as literal (quoted) string")
 #: rkward/plugins/distributions/../plots/plot_options.rkh:19
@@ -1935,7 +1935,7 @@ msgid ""
 msgstr ""
 "Bu, plot.default’un <i>sub</i> argümanıdır. <b>plot.default</b> üzerine olan "
 "R başvurusuna bakın. Satır sonu elde etmek için (tırnak içine alınmış bir "
-"dizide) ‘\\n’ girin."
+"dizgede) “\\n” girin."
 
 #. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Interpret this label as literal (quoted) string")
 #: rkward/plugins/distributions/../plots/plot_options.rkh:21
@@ -2040,9 +2040,10 @@ msgid ""
 "(in a quoted string), enter '\\n'."
 msgstr ""
 "X ve Y ekseni etiketleri. Bunlar sırasıyla <b>plot.default</b>’un <i>xlab</"
-"i> ve <i>ylab</i> argümanlarıdır. Onay kutuları, düz (tırnak içinde) diziler "
-"olarak değerlendirilen etiketleri etkinleştirir veya devre dışı bırakır. "
-"Satır sonu elde etmek için (tırnak içine alınmış bir dizgede) ‘\\n’ girin."
+"i> ve <i>ylab</i> argümanlarıdır. Onay kutuları, düz (tırnak içinde) "
+"dizgeler olarak değerlendirilen etiketleri etkinleştirir veya devre dışı "
+"bırakır. Satır sonu elde etmek için (tırnak içine alınmış bir dizgede) “\\n” "
+"girin."
 
 #. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Scale (Minimum/Maximum values for X/Y). Leave blank for automatic")
 #: rkward/plugins/distributions/../plots/plot_options.rkh:35
@@ -2159,7 +2160,7 @@ msgstr ""
 "<i>default_main</i>: <b>plot.default</b> için <i>main</i> argümanını "
 "belirten bir dizgedir. Varsayılan olarak bu \"\" şeklindedir; bu, çizim "
 "işlevi tarafından oluşturulan ana başlığın kullanıldığı anlamına gelir. Not: "
-"Varsayılan her zaman tırnak içine alınmadan kullanılır. Bir düz dizi "
+"Varsayılan her zaman tırnak içine alınmadan kullanılır. Bir düz dizge "
 "belirtmek istiyorsanız açıkça \"&amp;<i>quote;</i>\" şeklinde tırnak "
 "işaretleri ekleyin."
 
@@ -2341,7 +2342,7 @@ msgstr "Ana başlık (en üstte). Varsayılan başlık için boş bırakın"
 #: rkward/plugins/distributions/../plots/plot_options.xml:88
 #, kde-format
 msgid "Interpret this label as literal (quoted) string"
-msgstr "Bu etiketi düz (tırnak içinde) dizi olarak yorumlayın"
+msgstr "Bu etiketi düz (tırnak içinde) dizge olarak yorumlayın"
 
 #. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="...">
 #: rkward/plugins/distributions/../plots/plot_options.xml:86
@@ -2443,14 +2444,14 @@ msgstr "Y ekseni etiketi"
 #: rkward/plugins/distributions/../plots/plot_options.xml:116
 #, kde-format
 msgid "Interpret these labels as literal (quoted) strings?"
-msgstr "Bu etiketi düz (tırnak içinde) dizi olarak yorumlayın"
+msgstr "Bu etiketi düz (tırnak içinde) dizge olarak yorumlayın"
 
 #. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Labels (leave empty for default)"> <checkbox label="...">
 #: rkward/plugins/distributions/../plots/plot_options.xml:118
 #: rkward/plugins/distributions/../plots/plot_options.xml:119
 #, kde-format
 msgid "interpret as string"
-msgstr "Dizi olarak yorumla"
+msgstr "Dizge olarak yorumla"
 
 #. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="...">
 #: rkward/plugins/distributions/../plots/plot_options.xml:122
