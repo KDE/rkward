@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: RKWard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2026-11-16 19:05+0300\n"
+"PO-Revision-Date: 2026-12-05 22:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -25,7 +25,7 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Kaan Özdinçer, Emir SARI"
+msgstr "Kaan ÖZDİNÇER, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -102,7 +102,7 @@ msgstr "Bitirmek için R Bekleniyor"
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
 msgstr ""
-"“%1” adlı bir dosya halihazırda var. Üzerine yazmak istediğinizden emin "
+"“%1” adlı bir dosya hâlihazırda var. Üzerine yazmak istediğinizden emin "
 "misiniz?"
 
 #: rkward/agents/rksaveagent.cpp:51
@@ -111,7 +111,7 @@ msgid ""
 "A file named \"%1\" already exists, and will be overwritten when saving to "
 "\"%2\". Are you sure you want to overwrite it?"
 msgstr ""
-"“%1” adlı bir dosya halihazırda var ve “%2” konumuna kaydedilirken üzerine "
+"“%1” adlı bir dosya hâlihazırda var ve “%2” konumuna kaydedilirken üzerine "
 "yazılacak. Üzerine yazmak istediğinizden emin misiniz?"
 
 #: rkward/agents/rksaveagent.cpp:53
@@ -120,7 +120,7 @@ msgid ""
 "Files named \"%1\" and \"%2\" already exist, and will both be overwritten. "
 "Are you sure you want to overwrite them?"
 msgstr ""
-"“%1” ve “%2” adlı dosyalar halihazırda var ve her ikisinin de üzerine "
+"“%1” ve “%2” adlı dosyalar hâlihazırda var ve her ikisinin de üzerine "
 "yazılacak. Üzerilerine yazmak istediğinizden emin misiniz?"
 
 #: rkward/agents/rksaveagent.cpp:56
@@ -214,13 +214,7 @@ msgstr ""
 "Teknik olarak bu, <i>.GlobalEnv</i> ortamına karşılık gelir."
 
 #: rkward/core/renvironmentobject.cpp:110
-#, fuzzy, kde-format
-#| msgid ""
-#| "Your workspace contains more than 10.000 top level objects. RKWard is not "
-#| "optimized for this situation, and you may experience lag between R "
-#| "commands. Should this situation constitute a regular use case for your "
-#| "work, please let us know at rkward@kde.org, so we can consider possible "
-#| "solutions."
+#, kde-format
 msgid ""
 "Your workspace contains more than 10.000 top level objects. RKWard is not "
 "optimized for this situation, and you may experience lag between R commands. "
@@ -366,7 +360,7 @@ msgstr "Veri çerçevesi"
 #: rkward/core/robject.cpp:170
 #, kde-format
 msgid "Array"
-msgstr "Diziliş"
+msgstr "Dizi"
 
 #: rkward/core/robject.cpp:172 rkward/misc/rkspecialactions.cpp:83
 #, kde-format
@@ -460,7 +454,7 @@ msgstr "%1 paketi yüklenmemiş gibi görünüyor"
 #, kde-format
 msgid "The name you specified was already in use or not valid. Renamed to %1"
 msgstr ""
-"Belirttiğiniz ad halihazırda kullanılıyordu veya geçerli değildi. %1 olarak "
+"Belirttiğiniz ad hâlihazırda kullanılıyordu veya geçerli değildi. %1 olarak "
 "yeniden adlandırıldı"
 
 #: rkward/dataeditor/rkeditordataframe.cpp:49
@@ -993,12 +987,7 @@ msgid "Start import dialog"
 msgstr "İçe aktarma iletişim kutusunu başlat"
 
 #: rkward/dialogs/rkimportdialog.cpp:108
-#, fuzzy, kde-format
-#| msgid ""
-#| "No further import methods are available at this time. Things you can try, "
-#| "include: <ul><li>Check for the availability of additional import plugins</"
-#| "li><li>Save your data to a different format in the original application</"
-#| "li><li>Ask for advice on rkward@kde.org</li></ul>"
+#, kde-format
 msgid ""
 "No further import methods are available at this time. Things you can try, "
 "include: <ul><li>Check for the availability of additional import plugins</"
@@ -1280,7 +1269,7 @@ msgid ""
 "<p>You can limit the packages displayed in the list to with names or titles "
 "matching a filter string.</p>"
 msgstr ""
-"<p>Listede görüntülenen paketleri, bir süzgeç dizisiyle eşleşen adlar veya "
+"<p>Listede görüntülenen paketleri, bir süzgeç dizgesiyle eşleşen adlar veya "
 "başlıklarla sınırlayabilirsiniz.</p>"
 
 #: rkward/dialogs/rkloadlibsdialog.cpp:663
@@ -1859,12 +1848,12 @@ msgstr "Seçili yok"
 #: rkward/dialogs/rksetupwizard.cpp:336
 #, kde-format
 msgid "Restore defaults"
-msgstr "Öntanımlıları geri yükle"
+msgstr "Varsayılanları geri yükle"
 
 #: rkward/dialogs/rksetupwizard.cpp:336
 #, kde-format
 msgid "Enable the default plugins"
-msgstr "Öntanımlı eklentileri etkinleştirin"
+msgstr "Varsayılan eklentileri etkinleştirin"
 
 #: rkward/dialogs/rksetupwizard.cpp:337
 #, kde-format
@@ -1958,7 +1947,7 @@ msgid ""
 "The rmarkdown package is required for rendering .Rmd files (including "
 "preview rendering), which is an optional but recommended feature."
 msgstr ""
-"İsteğe bağlı; ancak önerilen bir özellik olan .Rmd dosyalarının (önizleme "
+"İsteğe bağlı; ancak önerilen bir özellik olan .Rmd dosyalarının (ön izleme "
 "oluşturma dahil) sunulabilmesi için rmarkdown paketi gereklidir."
 
 #: rkward/dialogs/rksetupwizard.cpp:429
@@ -1972,7 +1961,7 @@ msgid ""
 "The pandoc software is needed for rendering (or previewing) R markdown (."
 "Rmd) files. This is optional but recommended."
 msgstr ""
-"R markdown (.Rmd) dosyalarını oluşturmak (veya önizlemek) için pandoc "
+"R markdown (.Rmd) dosyalarını oluşturmak (veya ön izlemek) için pandoc "
 "yazılımı gereklidir. Bu isteğe bağlıdır; ancak önerilir."
 
 #: rkward/dialogs/rksetupwizard.cpp:432
@@ -1982,7 +1971,7 @@ msgid ""
 "articles. It integrates into RKWard via the Document Preview kate plugin."
 msgstr ""
 "kbibtex yazılımı, makale yazarken atıfları yönetmek için kullanışlıdır. Kate "
-"Belge Önizleme eklentisi aracılığıyla RKWard ile tümleşir"
+"Belge Ön İzleme eklentisi aracılığıyla RKWard ile tümleşir"
 
 #: rkward/dialogs/rksetupwizard.cpp:437
 #, kde-format
@@ -2256,8 +2245,7 @@ msgid "patches and helpful comments"
 msgstr "Yamalar ve yararlı yorumlar"
 
 #: rkward/main.cpp:211
-#, fuzzy, kde-format
-#| msgid "Many more people on rkward@kde.org"
+#, kde-format
 msgid "Many more people on rkward@kde.org"
 msgstr "rkward@kde.org posta listesindeki birçok kişi"
 
@@ -2291,7 +2279,7 @@ msgstr "Hizalama"
 #: rkward/misc/editformatdialog.cpp:32
 #, kde-format
 msgid "Default"
-msgstr "Öntanımlı"
+msgstr "Varsayılan"
 
 #: rkward/misc/editformatdialog.cpp:33
 #, kde-format
@@ -2311,7 +2299,7 @@ msgstr "Ondalık Basamaklar"
 #: rkward/misc/editformatdialog.cpp:39
 #, kde-format
 msgid "Default setting"
-msgstr "Öntanımlı ayar"
+msgstr "Varsayılan ayar"
 
 #: rkward/misc/editformatdialog.cpp:40
 #, kde-format
@@ -2500,10 +2488,10 @@ msgid ""
 "search term, insert '.*'.</p>"
 msgstr ""
 "<p><b>Not:</b>Bu arama satırı, düzenli ifadeler olarak adlandırılan "
-"ifadeleri kabul eder. Aramayı dizinin başındaki eşlemelerle sınırlandırmak "
-"için süzgeci “^” ile başlatın, örn. (“^rk.”). Aramaları dizinin sonuna kadar "
-"sınırlandırmak için süzgecin sonuna “$” ekleyin. Arama teriminin ortasındaki "
-"rastgele metni eşleştirmek için “.*.” kullanın.</p>"
+"ifadeleri kabul eder. Aramayı dizgenin başındaki eşlemelerle sınırlandırmak "
+"için süzgeci “^” ile başlatın, örn. (“^rk.”). Aramaları dizgenin sonuna "
+"kadar sınırlandırmak için süzgecin sonuna “$” ekleyin. Arama teriminin "
+"ortasındaki rastgele metni eşleştirmek için “.*.” kullanın.</p>"
 
 #: rkward/misc/rkfindbar.cpp:54
 #, kde-format
@@ -2697,7 +2685,7 @@ msgstr "%1 açılamadı. Bir RKWard çıktı dosyası olmayabilir mi?"
 #: rkward/misc/rkoutputdirectory.cpp:219
 #, kde-format
 msgid "Output directory %1 is already in use."
-msgstr "Çıktı dizini %1, halihazırda kullanımda."
+msgstr "Çıktı dizini %1, hâlihazırda kullanımda."
 
 #: rkward/misc/rkoutputdirectory.cpp:229
 #, kde-format
@@ -2779,12 +2767,12 @@ msgstr "Çıktı, kendiliğinden etkinleştirildi"
 #: rkward/misc/rkoutputdirectory.cpp:508
 #, kde-format
 msgid "Output '%1' is already loaded in this session. Cannot create it."
-msgstr "“%1” çıktısı bu oturumda halihazırda yüklü. Oluşturulamıyor."
+msgstr "“%1” çıktısı bu oturumda hâlihazırda yüklü. Oluşturulamıyor."
 
 #: rkward/misc/rkoutputdirectory.cpp:509
 #, kde-format
 msgid "A file named '%1' already exists. Cannot create it."
-msgstr "“%1” adlı bir dosya halihazırda var. Oluşturulamıyor."
+msgstr "“%1” adlı bir dosya hâlihazırda var. Oluşturulamıyor."
 
 #: rkward/misc/rkoutputdirectory.cpp:520
 #, kde-format
@@ -2884,7 +2872,7 @@ msgstr "Üzerine Yaz"
 #: rkward/misc/rksaveobjectchooser.cpp:57
 #, kde-format
 msgid "The given object name already exists"
-msgstr "Verilen nesne adı halihazırda var"
+msgstr "Verilen nesne adı hâlihazırda var"
 
 #: rkward/misc/rksaveobjectchooser.cpp:89
 #, kde-format
@@ -2914,7 +2902,7 @@ msgstr "Yapıştırma Kipi"
 #: rkward/misc/rkspecialactions.cpp:81
 #, kde-format
 msgid "Single string"
-msgstr "Tek dizi"
+msgstr "Tek dizge"
 
 #: rkward/misc/rkspecialactions.cpp:82
 #, kde-format
@@ -3179,7 +3167,7 @@ msgstr ""
 #: rkward/misc/xmlhelper.cpp:290
 #, kde-format
 msgid "Illegal attribute value. Only integer numbers are allowed."
-msgstr "Geçersiz öznitelik değeri. Yalnızca tamsayılara izin verilir."
+msgstr "Geçersiz öznitelik değeri. Yalnızca tam sayılara izin verilir."
 
 #: rkward/misc/xmlhelper.cpp:306
 #, kde-format
@@ -3560,7 +3548,7 @@ msgid ""
 "<b>Note:</b> The given file already exists, and will be modified / "
 "overwritten."
 msgstr ""
-"<b>Not:</b> Verilen dosya halihazırda var ve değiştirilecek/üzerine "
+"<b>Not:</b> Verilen dosya hâlihazırda var ve değiştirilecek/üzerine "
 "yazılacak."
 
 #: rkward/plugin/rkpluginbrowser.cpp:160
@@ -3622,7 +3610,7 @@ msgstr "Seçenekler"
 #: rkward/plugin/rkstandardcomponentgui.cpp:214
 #, kde-format
 msgid "Code Preview"
-msgstr "Kod Önizlemesi"
+msgstr "Kod Ön İzlemesi"
 
 #: rkward/plugin/rkstandardcomponentgui.cpp:183
 #: rkward/plugin/rkstandardcomponentgui.cpp:605
@@ -3662,7 +3650,7 @@ msgid ""
 "Below you can preview the R commands corresponding to the settings you made. "
 "Click 'Submit' to run the commands."
 msgstr ""
-"Aşağıda, yaptığınız ayarlara karşılık gelen R komutlarının önizlemesini "
+"Aşağıda, yaptığınız ayarlara karşılık gelen R komutlarının ön izlemesini "
 "görebilirsiniz. Komutları çalıştırmak için “Gönder”e tıklayın."
 
 #: rkward/plugin/rkstandardcomponentgui.cpp:528
@@ -3671,8 +3659,8 @@ msgid ""
 "Below you can preview the result of your settings, and the R commands to be "
 "run. Click 'Submit' to run the commands."
 msgstr ""
-"Aşağıda ayarlarınızın sonucunu ve çalıştırılacak R komutlarını "
-"önizleyebilirsiniz. Komutları çalıştırmak için “Gönder”e tıklayın."
+"Aşağıda ayarlarınızın sonucunu ve çalıştırılacak R komutlarını ön "
+"izleyebilirsiniz. Komutları çalıştırmak için “Gönder”e tıklayın."
 
 #: rkward/plugin/rkstandardcomponentgui.cpp:582
 #: rkward/plugin/rkstandardcomponentgui.cpp:600
@@ -4144,7 +4132,7 @@ msgid ""
 "Target file '%1' already exists, use the \"overwrite\" argument to replace "
 "it:\n"
 msgstr ""
-"Hedef dosya “%1” halihazırda var; onu değiştirmek için “overwrite” "
+"Hedef dosya “%1” hâlihazırda var; onu değiştirmek için “overwrite” "
 "argümanını kullanın:\n"
 
 #: rkward/rbackend/rpackages/rkward/R/rk.download_appimage.R:86
@@ -4230,7 +4218,7 @@ msgid ""
 "easiest way to install it is by running <tt>install.packages(\"tinytex\"); "
 "library(\"tinytex\"); install_tinytex()</tt>"
 msgstr ""
-"PDF önizlemelerini sunmak için <tt>pdflatex</tt> yazılımı gereklidir. "
+"PDF ön izlemelerini sunmak için <tt>pdflatex</tt> yazılımı gereklidir. "
 "Kurmanın en kolay yolu <tt>install.packages(\"tinytex\"); library(\"tinytex"
 "\"); install_tinytex()</tt> komutudur."
 
@@ -4247,9 +4235,9 @@ msgid ""
 "external application, using the link, below, or you can change the preview "
 "mode to 'R Markdown (HTML)'.</p>"
 msgstr ""
-"<h1>Desteklenmeyen biçim</h1><p>Önizleme burada gösterilemiyor; çünkü çıktı "
+"<h1>Desteklenmeyen biçim</h1><p>Ön izleme burada gösterilemiyor; çünkü çıktı "
 "biçimi ne HTML ne de PDF. Aşağıdaki bağlantıyı kullanarak dış bir uygulamada "
-"açmayı deneyebilirsiniz veya önizleme kipini “R Markdown (HTML)” olarak "
+"açmayı deneyebilirsiniz veya ön izleme kipini “R Markdown (HTML)” olarak "
 "değiştirebilirsiniz.</p>"
 
 #: rkward/rbackend/rpackages/rkward/R/rk.preview-functions.R:141
@@ -4314,7 +4302,7 @@ msgstr "Devingen Sözcük Kaydırma"
 #: rkward/rkconsole.cpp:464
 #, kde-format
 msgid "Syntax error\n"
-msgstr "Sözdizim hatası\n"
+msgstr "Söz dizimi hatası\n"
 
 #: rkward/rkconsole.cpp:665
 #, kde-format
@@ -4383,7 +4371,7 @@ msgstr ""
 #: rkward/rkconsole.cpp:879
 #, kde-format
 msgid "R Console is busy"
-msgstr "R Konsolu meşgul"
+msgstr "R Konsolu meşgûl"
 
 #: rkward/rkconsole.cpp:879
 #, kde-format
@@ -4806,7 +4794,7 @@ msgstr "Açılacak çalışma alanını seç…"
 #: rkward/rkward.cpp:979
 #, kde-format
 msgid "The <b>R</b> engine is busy."
-msgstr "<b>R</b> işletkesi meşgul."
+msgstr "<b>R</b> işletkesi meşgûl."
 
 #: rkward/rkward.cpp:983
 #, kde-format
@@ -5112,19 +5100,14 @@ msgid "(Attempt to) start completion whenever the cursor position changes"
 msgstr "İmleç konumu değiştiğinde tamamlamayı başlat/başlatmaya çalış"
 
 #: rkward/settings/rksettingsmodulecommandeditor.cpp:74
-#, fuzzy, kde-format
-#| msgid ""
-#| "Note: Further shortcuts can be assigned, and by default, Ctrl+Space "
-#| "invokes completions, in addition to this. Further, pressing the Tab key, "
-#| "while completions are shown, performs partial completion (if possible), "
-#| "independent of this setting."
+#, kde-format
 msgid ""
 "Note: Further shortcuts can be assigned, and by default, Ctrl+Space invokes "
 "completions, in addition to this. Further, pressing the Tab key, while "
 "completions are shown, performs partial completion (if possible), "
 "independent of this setting."
 msgstr ""
-"Not: Daha fazla kısayol atanabilir ve öntanımlı olarak Kontrol+Boşluk buna "
+"Not: Daha fazla kısayol atanabilir ve varsayılan olarak Kontrol+Boşluk buna "
 "ek olarak tamamlamaları da çağırır. Ayrıca, tamamlamalar gösterilirken Sekme "
 "düğmesine basıldığında bu ayardan bağımsız olarak kısımsal tamamlama "
 "(olanaklıysa) gerçekleştirilir."
@@ -5268,7 +5251,7 @@ msgid ""
 msgstr ""
 "<p>R betiği dosyaları olarak değerlendirilmesi gereken süzgeçlerin (dosya "
 "adı uzantıları) listesi. En önemlisi, bu süzgeçlerden biriyle eşleşen "
-"dosyalar her zaman R sözdizimi vurgulanarak açılacaktır.</p><p>Süzgeçler, "
+"dosyalar her zaman R söz dizimi vurgulanarak açılacaktır.</p><p>Süzgeçler, "
 "BÜYÜK/küçük harf duyarsızdır.</p>"
 
 #: rkward/settings/rksettingsmodulecommandeditor.cpp:161
@@ -5326,7 +5309,7 @@ msgstr "Tüm komutları ekle"
 #: rkward/settings/rksettingsmoduleconsole.cpp:81
 #, kde-format
 msgid "Command history is context sensitive by default"
-msgstr "Komut geçmişi öntanımlı olarak bağlama duyarlıdır"
+msgstr "Komut geçmişi varsayılan olarak bağlama duyarlıdır"
 
 #: rkward/settings/rksettingsmoduledebug.cpp:33
 #, kde-format
@@ -5438,41 +5421,34 @@ msgstr ""
 "şekilde yapılandırdıysanız bu dizinin öncelikli olacağını unutmayın.</p>"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:94
-#, fuzzy, kde-format
-#| msgid ""
-#| "Directory where rkward may store files (setting takes effect after "
-#| "restarting RKWard)"
+#, kde-format
 msgid "HTML rendering (settings take effect after restarting RKWard)"
-msgstr ""
-"RKWard’ın dosyaları depolayabileceği dizin (ayar, RKWard yeniden "
-"başlatıldıktan sonra etkili olur)"
+msgstr "HTML sunmasını (ayar, RKWard yeniden başlatıldıktan sonra etkili olur)"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:96
 #, kde-format
 msgid "Engine:"
-msgstr ""
+msgstr "İşletke:"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:97
-#, fuzzy, kde-format
-#| msgid "Platform default device"
+#, kde-format
 msgid "Platform default"
-msgstr "Platform öntanımlı aygıtı"
+msgstr "Platform varsayılanı"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:99
 #, kde-format
 msgid "QWebEngine"
-msgstr ""
+msgstr "QWebEngine"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:103
-#, fuzzy, kde-format
-#| msgid "View"
+#, kde-format
 msgid "QWebView"
-msgstr "Görüntüle"
+msgstr "QWebView"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:109
 #, kde-format
 msgid "Disable hardware acceleration"
-msgstr ""
+msgstr "Donanım ivmelendirmesini devre dışı bırak"
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:110
 #, kde-format
@@ -5483,6 +5459,12 @@ msgid ""
 "is recommended to leave hardware acceleration disabled, unless you "
 "experience performance problems while viewing HTML content inside RKWard."
 msgstr ""
+"HTML sunma için donanım ivmelendirmenin kullanımı (örneğin yardım sayfaları "
+"ve eklenti çıktısı) bazı kurulumlarda kararsızlığa neden olduğu "
+"bilinmektedir ve genellikle RKWard’da gösterilen —genellikle basit— içerik "
+"için gerekli değildir. RKWard içinde HTML içeriği görüntülerken başarım "
+"sorunları yaşamadığınız sürece donanım hızlandırmayı devre dışı bırakmanız "
+"önerilir."
 
 #: rkward/settings/rksettingsmodulegeneral.cpp:117
 #, kde-format
@@ -5564,7 +5546,7 @@ msgstr "Ekran Grafikleri"
 #: rkward/settings/rksettingsmodulegraphics.cpp:54
 #, kde-format
 msgid "Default graphics device"
-msgstr "Öntanımlı grafik aygıtı"
+msgstr "Varsayılan grafik aygıtı"
 
 #: rkward/settings/rksettingsmodulegraphics.cpp:56
 #, kde-format
@@ -5574,7 +5556,7 @@ msgstr "RKWard yerel aygıtı"
 #: rkward/settings/rksettingsmodulegraphics.cpp:57
 #, kde-format
 msgid "Platform default device"
-msgstr "Platform öntanımlı aygıtı"
+msgstr "Platform varsayılan aygıtı"
 
 #: rkward/settings/rksettingsmodulegraphics.cpp:59
 #, kde-format
@@ -5587,10 +5569,10 @@ msgid ""
 "<i>quartz()</i>, depending on the platform.</p><p>You can also specify the "
 "name of a function such as <i>Cairo</i>.</p>"
 msgstr ""
-"<p>Grafik için kullanılacak öntanımlı aygıt, yani hiçbir grafik aygıtı etkin "
-"değilken yeni grafik oluşturulduğunda (bkz. <i>options(\"aygıt\")</i>).</"
-"p><p>RKWard yerel aygıtı, çoğu kullanıcı için önerilen seçimdir. Bu, "
-"<i>RK()</i> R komutuna karşılık gelir.</p><p>“Platform öntanımlı aygıtı”, "
+"<p>Grafik için kullanılacak varsayılan aygıt, yani hiçbir grafik aygıtı "
+"etkin değilken yeni grafik oluşturulduğunda (bkz. <i>options(\"aygıt\")</i>)."
+"</p><p>RKWard yerel aygıtı, çoğu kullanıcı için önerilen seçimdir. Bu, "
+"<i>RK()</i> R komutuna karşılık gelir.</p><p>“Platform varsayılan aygıtı”, "
 "platforma bağlı olarak <i>X11()</i>, <i>windows()</i> veya <i>quartz()</"
 "i>’dan birine karşılık gelir.</p><p>Ayrıca <i>Cairo</i> gibi bir işlevin "
 "adını da belirtebilirsiniz.</p>"
@@ -5657,17 +5639,17 @@ msgstr ""
 #: rkward/settings/rksettingsmodulegraphics.cpp:92
 #, kde-format
 msgid "Default window size (for RK(), or embedded device windows)"
-msgstr "Öntanımlı pencere boyutu (RK() veya gömülü aygıt penceresi için)"
+msgstr "Varsayılan pencere boyutu (RK() veya gömülü aygıt penceresi için)"
 
 #: rkward/settings/rksettingsmodulegraphics.cpp:94
 #, kde-format
 msgid "Default width (inches):"
-msgstr "Öntanımlı genişlik (inç):"
+msgstr "Varsayılan genişlik (inç):"
 
 #: rkward/settings/rksettingsmodulegraphics.cpp:97
 #, kde-format
 msgid "Default height (inches)"
-msgstr "Öntanımlı yükseklik (inç)"
+msgstr "Varsayılan yükseklik (inç)"
 
 #: rkward/settings/rksettingsmodulegraphics.cpp:101
 #, kde-format
@@ -5773,13 +5755,13 @@ msgid ""
 "Default output (used, while no other output has been set, explicitly) is "
 "shared across workspaces(*)."
 msgstr ""
-"Öntanımlı çıktı (açıkça başka bir çıktı ayarlanmamışken kullanılır) çalışma "
+"Varsayılan çıktı (açıkça başka bir çıktı ayarlanmamışken kullanılır) çalışma "
 "alanları arasında paylaşılır(*)."
 
 #: rkward/settings/rksettingsmoduleoutput.cpp:127
 #, kde-format
 msgid "CSS file to use for output (leave empty for default)"
-msgstr "Çıktı için kullanılacak olan CSS dosyası (öntanımlı için boş bırakın)"
+msgstr "Çıktı için kullanılacak olan CSS dosyası (varsayılan için boş bırakın)"
 
 #: rkward/settings/rksettingsmoduleoutput.cpp:127
 #, kde-format
@@ -5795,7 +5777,7 @@ msgid ""
 "only."
 msgstr ""
 "Çıktı penceresinin özel biçimlendirilmesi için bir CSS dosyası seçin. RKWard "
-"ile birlikte gönderilen öntanımlı CSS dosyasını kullanmak için boş bırakın. "
+"ile birlikte gönderilen varsayılan CSS dosyasını kullanmak için boş bırakın. "
 "Bu ayarın yalnızca bir çıktı dosyası başlatılırken (örneğin çıktı "
 "temizlendikten sonra) etkili olacağını unutmayın."
 
@@ -5812,7 +5794,7 @@ msgstr "Dosya biçimi"
 #: rkward/settings/rksettingsmoduleoutput.cpp:138
 #, kde-format
 msgid "<Default>"
-msgstr "<Öntanımlı>"
+msgstr "<Varsayılan>"
 
 #: rkward/settings/rksettingsmoduleoutput.cpp:139
 #, kde-format
@@ -5986,7 +5968,7 @@ msgstr "Uyarıları sustur"
 #: rkward/settings/rksettingsmoduler.cpp:85
 #, kde-format
 msgid "Print warnings later (default)"
-msgstr "Uyarıları sonra yazdır (öntanımlı)"
+msgstr "Uyarıları sonra yazdır (varsayılan)"
 
 #: rkward/settings/rksettingsmoduler.cpp:85
 #, kde-format
@@ -6026,7 +6008,7 @@ msgstr "Fonksiyonlardaki yorumları koru"
 #: rkward/settings/rksettingsmoduler.cpp:109
 #, kde-format
 msgid "TRUE (default)"
-msgstr "DOĞRU (öntanımlı)"
+msgstr "DOĞRU (varsayılan)"
 
 #: rkward/settings/rksettingsmoduler.cpp:109
 #, kde-format
@@ -6048,7 +6030,7 @@ msgstr "DOĞRU"
 #: rkward/settings/rksettingsmoduler.cpp:127
 #, kde-format
 msgid "FALSE (default)"
-msgstr "YANLIŞ(Öntanımlı)"
+msgstr "YANLIŞ(Varsayılan)"
 
 #: rkward/settings/rksettingsmoduler.cpp:118
 #, kde-format
@@ -6058,7 +6040,7 @@ msgstr "İç içe ifadelerin maksimum düzeyi"
 #: rkward/settings/rksettingsmoduler.cpp:122
 #, kde-format
 msgid "Default decimal precision in print ()"
-msgstr "Baskıda öntanımlı ondalık hassasiyeti"
+msgstr "Baskıda varsayılan ondalık hassasiyeti"
 
 #: rkward/settings/rksettingsmoduler.cpp:126
 #, kde-format
@@ -6221,7 +6203,7 @@ msgid ""
 "you specify in this list"
 msgstr ""
 "Not: Bu listede belirttiğiniz konumlara ek olarak her zaman başlangıç "
-"öntanımlıları kullanılacaktır."
+"varsayılanları kullanılacaktır."
 
 #: rkward/settings/rksettingsmoduler.cpp:576
 #, kde-format
@@ -6240,7 +6222,7 @@ msgid ""
 "for an incompatible version of R."
 msgstr ""
 "Yapılandırılmış kitaplık konumları (bu sistemde R paketlerinin kurulacağı "
-"yer), RKWard’ın önceki sürümlerinde öntanımlı kitaplık konumu olarak "
+"yer), RKWard’ın önceki sürümlerinde varsayılan kitaplık konumu olarak "
 "önerilen “%1” dizinini içerir. RKWard dışındaki R oturumları tarafından "
 "erişilemediğinden (açıkça yapılandırılmadıkça) bu dizinin kullanılması artık "
 "önerilmemektedir. Ayrıca dizin adında R sürüm numarasının bulunmaması "
@@ -6621,12 +6603,10 @@ msgid "Run current statement, and advance"
 msgstr "Geçerli ifadeyi çalıştır ve ilerle"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:183
-#, fuzzy, kde-format
-#| msgctxt "noun: type of preview"
-#| msgid "<b>Preview Mode</b>"
+#, kde-format
 msgctxt "noun: type of preview"
 msgid "<b>Preview Mode</b>"
-msgstr "<b>Önizleme Kipi</b>"
+msgstr "<b>Ön İzleme Kipi</b>"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:189
 #, kde-format
@@ -6692,8 +6672,9 @@ msgid ""
 "will be updated whenever you save the script, only."
 msgstr ""
 "Bu seçenek etkinleştirildiğinde, komut dosyasını her değiştirdiğinizde bir "
-"önizleme güncellemesi tetiklenecektir. Bu seçenek devre dışı bırakıldığında, "
-"önizleme yalnızca betiği her kaydettiğinizde güncellenecektir."
+"ön izleme güncellemesi tetiklenecektir. Bu seçenek devre dışı "
+"bırakıldığında, ön izleme yalnızca betiği her kaydettiğinizde "
+"güncellenecektir."
 
 #: rkward/windows/rkcommandeditorwindow.cpp:633
 #, kde-format
@@ -6739,12 +6720,12 @@ msgstr "R Markdown"
 #: rkward/windows/rkcommandeditorwindow.cpp:855
 #, kde-format
 msgid "Preview of rendered R Markdown"
-msgstr "Sunulan R Markdown’un önizlemesi"
+msgstr "Sunulan R Markdown’un ön izlemesi"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:856
 #, kde-format
 msgid "Preview the script as rendered from RMarkdown format (.Rmd)"
-msgstr "Betiği, RMarkdown biçiminden (.Rmd) önizleyin."
+msgstr "Betiği, RMarkdown biçiminden (.Rmd) ön izleyin."
 
 #: rkward/windows/rkcommandeditorwindow.cpp:858
 #, kde-format
@@ -6774,7 +6755,7 @@ msgstr "RKWard Çıktısı"
 #: rkward/windows/rkcommandeditorwindow.cpp:873
 #, kde-format
 msgid "Preview of generated RKWard output"
-msgstr "Üretilen R çıktısının önizlemesi"
+msgstr "Üretilen R çıktısının ön izlemesi"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:874
 #, kde-format
@@ -6782,19 +6763,19 @@ msgid ""
 "Preview any output to the RKWard Output Window. This preview will be empty, "
 "if there is no call to <i>rk.print()</i> or other RKWard output commands."
 msgstr ""
-"Herhangi bir çıktıyı RKWard Çıkış Penceresinde önizleyin. <i>rk.print()</"
-"i>’e veya diğer RKWard çıktı komutlarına çağrı yapılmadığı takdirde bu "
-"önizleme boş olacaktır."
+"Herhangi bir çıktıyı RKWard Çıkış Penceresinde ön izleyin. <i>rk.print()</"
+"i>’e veya diğer RKWard çıktı komutlarına çağrı yapılmadığı takdirde bu ön "
+"izleme boş olacaktır."
 
 #: rkward/windows/rkcommandeditorwindow.cpp:887
 #, kde-format
 msgid "Preview of script running in interactive R Console"
-msgstr "Etkileşimli R konsolunda çalışan betiğin önizlemesi"
+msgstr "Etkileşimli R konsolunda çalışan betiğin ön izlemesi"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:888
 #, kde-format
 msgid "Preview the script as if it was run in the interactive R Console"
-msgstr "Komut dosyasını etkileşimli R Konsolunda çalıştırılmış gibi önizle"
+msgstr "Komut dosyasını etkileşimli R Konsolunda çalıştırılmış gibi ön izle"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:889
 #, kde-format
@@ -6869,7 +6850,7 @@ msgstr "Grafik"
 #: rkward/windows/rkcommandeditorwindow.cpp:917
 #, kde-format
 msgid "Preview of generated plot"
-msgstr "Üretilen grafiğin önizlemesi"
+msgstr "Üretilen grafiğin ön izlemesi"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:918
 #, kde-format
@@ -6878,9 +6859,9 @@ msgid ""
 "will be empty, if there is no call to <i>plot()</i> or other graphics "
 "commands."
 msgstr ""
-"Bu betiği çalıştırarak üretilen tüm ekran grafiklerini önizleyin. <i>plot()</"
-"i> veya diğer grafik komutlarına çağrı yapılmadığı takdirde bu önizleme boş "
-"olacaktır."
+"Bu betiği çalıştırarak üretilen tüm ekran grafiklerini ön izleyin. "
+"<i>plot()</i> veya diğer grafik komutlarına çağrı yapılmadığı takdirde bu ön "
+"izleme boş olacaktır."
 
 #: rkward/windows/rkcommandeditorwindow.cpp:941
 #, kde-format
@@ -6897,18 +6878,17 @@ msgid ""
 "especially when using the feature on scripts originating from untrusted "
 "sources.</p>"
 msgstr ""
-"<p>Önizleme özelliği, öntanımlı olarak çalışma alanınızda kalıcı "
+"<p>Ön izleme özelliği, varsayılan olarak çalışma alanınızda kalıcı "
 "değişiklikler yapmaktan kaçınmayı <b>dener</b> (teknik olarak, <i>local()</"
-"i> değerlendirme ortamını kullanarak kimi önizleme kipleri değerlendirme "
-"ortamı üzerinde isteğe bağlı denetime olanak tanırlar). <b>Ancak, "
-"<b>önizleme özelliğini kullanmanın beklenmeyen yan etkilere neden "
-"olabileceği durumlar</b> da vardır</b>.</p><p>Bu durum özellikle "
-"<i>globalenv()</i>’ye açık atamalar içeren betikler veya dosya "
-"sisteminizdeki dosyaları değiştiren betikler için geçerlidir. Ayrıca "
-"paketleri veya paket ad alanlarını eklemek/çıkarmak, çalışan R oturumunun "
-"tümünü etkileyecektir.</p><p>Önizleme özelliğini kullanırken ve özellikle de "
-"bu özelliği güvenilmeyen kaynaklardan gelen betiklerde kullanırken lütfen "
-"bunu aklınızda bulundurun.</p>"
+"i> değerlendirme ortamını kullanarak kimi ön izleme kipleri değerlendirme "
+"ortamı üzerinde isteğe bağlı denetime olanak tanırlar). <b>Ancak, <b>ön "
+"izleme özelliğini kullanmanın beklenmeyen yan etkilere neden olabileceği "
+"durumlar</b> da vardır</b>.</p><p>Bu durum özellikle <i>globalenv()</i>’ye "
+"açık atamalar içeren betikler veya dosya sisteminizdeki dosyaları değiştiren "
+"betikler için geçerlidir. Ayrıca paketleri veya paket ad alanlarını eklemek/"
+"çıkarmak, çalışan R oturumunun tümünü etkileyecektir.</p><p>Ön izleme "
+"özelliğini kullanırken ve özellikle de bu özelliği güvenilmeyen kaynaklardan "
+"gelen betiklerde kullanırken lütfen bunu aklınızda bulundurun.</p>"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:941
 #, kde-format
@@ -6952,7 +6932,7 @@ msgstr "Tamamlanmamış ifade.\n"
 #: rkward/windows/rkcommandlog.cpp:200
 #, kde-format
 msgid "Syntax error.\n"
-msgstr "Sözdizim hatası.\n"
+msgstr "Söz dizimi hatası.\n"
 
 #: rkward/windows/rkcommandlog.cpp:202
 #, kde-format
@@ -7172,10 +7152,9 @@ msgid "Package"
 msgstr "Paket"
 
 #: rkward/windows/rkhtmlwindow.cpp:389
-#, fuzzy, kde-format
-#| msgid "RKWard output file %s does not (yet) exist"
+#, kde-format
 msgid "RKWard output file %1 does not (yet) exist"
-msgstr "RKWard çıktı dosyası %s (henüz) yok"
+msgstr "RKWard çıktı dosyası %1 (henüz) yok"
 
 #: rkward/windows/rkhtmlwindow.cpp:521
 #: rkward/windows/rktoplevelwindowgui.cpp:264
@@ -7255,10 +7234,9 @@ msgid "&Clear Output"
 msgstr "&Çıktıyı Temizle"
 
 #: rkward/windows/rkhtmlwindow.cpp:686
-#, fuzzy, kde-format
-#| msgid "Unload"
+#, kde-format
 msgid "Reload"
-msgstr "Çıkar"
+msgstr "Yeniden Yükle"
 
 #: rkward/windows/rkhtmlwindow.cpp:690
 #, kde-format
@@ -7384,12 +7362,12 @@ msgstr "Farklı Kaydet"
 #: rkward/windows/rkqwebview.cpp:252
 #, kde-format
 msgid "Open link in new tab"
-msgstr ""
+msgstr "Bağlantıyı Yeni Sekmede Aç"
 
 #: rkward/windows/rkqwebview.cpp:265
 #, kde-format
 msgid "Copy link address"
-msgstr ""
+msgstr "Bağlantı Adresini Kopyala"
 
 #: rkward/windows/rktexthints.cpp:34
 #, kde-format
@@ -7576,7 +7554,7 @@ msgid ""
 msgstr ""
 "Geçerli pencere ekrana sığmayacak kadar büyük görünüyor. Bu durum düzenli "
 "olarak oluyorsa Ayarlar → RKWard Uygulamasını Yapılandır → Ekran Grafikleri "
-"bölümünden öntanımlı grafik penceresi boyutunu ayarlamak isteyebilirsiniz."
+"bölümünden varsayılan grafik penceresi boyutunu ayarlamak isteyebilirsiniz."
 
 #: rkward/windows/rkwindowcatcher.cpp:368
 #, kde-format
@@ -7602,7 +7580,7 @@ msgid ""
 "last plot may be missing from the plot history, if you do this.</p>"
 msgstr ""
 "<p>Grafik aygıtı kapatılıyor ve son çizim, grafik geçmişine kaydediliyor. R "
-"arka ucu hâlâ meşgulse bu biraz zaman alabilir. Sıkışması durumunda grafik "
+"arka ucu hâlâ meşgûlse bu biraz zaman alabilir. Sıkışması durumunda grafik "
 "aygıtını hemen kapatabilirsiniz. Ancak bunu yaparsanız son grafik çizimi "
 "geçmişinde eksik olabilir.</p>"
 
@@ -7841,12 +7819,13 @@ msgid ""
 "application?"
 msgstr ""
 "Açmaya çalıştığınız URL (“%1”) yerel bir dosya değil veya dosya türü RKWard "
-"tarafından desteklenmiyor. URL’yi öntanımlı uygulamada açmak istiyor musunuz?"
+"tarafından desteklenmiyor. URL’yi varsayılan uygulamada açmak istiyor "
+"musunuz?"
 
 #: rkward/windows/rkworkplace.cpp:451
 #, kde-format
 msgid "Open in default application?"
-msgstr "Öntanımlı Uygulama İle Aç?"
+msgstr "Varsayılan Uygulama İle Aç?"
 
 #: rkward/windows/rkworkplace.cpp:539
 #, kde-format
@@ -7989,13 +7968,13 @@ msgid ""
 "An object named '%1' already exists in the GlobalEnv. Created the copy as "
 "'%2' instead."
 msgstr ""
-"GlobalEnv’de “%1” adlı bir nesne halihazırda var. Bunun yerine “%2” kopyası "
+"GlobalEnv’de “%1” adlı bir nesne hâlihazırda var. Bunun yerine “%2” kopyası "
 "olarak oluşturuldu."
 
 #: rkward/windows/robjectbrowser.cpp:203
 #, kde-format
 msgid "Name already in use"
-msgstr "Ad Halihazırda Kullanımda"
+msgstr "Ad Hâlihazırda Kullanımda"
 
 #: rkward/windows/robjectbrowser.cpp:233
 #, kde-format
@@ -8011,6 +7990,16 @@ msgstr "Yeni adı girin"
 #, kde-format
 msgid "View in editor (read-only)"
 msgstr "Düzenleyicide görüntüle (saltokunur)"
+
+#~ msgid "Default &Encoding"
+#~ msgstr "Öntanımlı &Kodlama"
+
+#~ msgid ""
+#~ "Set the encoding to assume in case no explicit encoding has been set in "
+#~ "the page or in the HTTP headers."
+#~ msgstr ""
+#~ "Sayfada veya HTTP başlıklarında açık bir kodlamanın ayarlanmaması "
+#~ "durumunda kodlamayı öntanımlı şekilde ayarlayın."
 
 #~ msgid ""
 #~ "The workplace layout (i.e. which script-, data-, help-windows are open) "
@@ -8040,16 +8029,6 @@ msgstr "Düzenleyicide görüntüle (saltokunur)"
 #~ "settings/rbackend\">Ayarlar → RKward Uygulamasını Yapılandır → R Arka "
 #~ "Ucu</a> konumuna gidip çalışan R oturumunun sistem yoluna eklemeyi "
 #~ "deneyin."
-
-#~ msgid "Default &Encoding"
-#~ msgstr "Öntanımlı &Kodlama"
-
-#~ msgid ""
-#~ "Set the encoding to assume in case no explicit encoding has been set in "
-#~ "the page or in the HTTP headers."
-#~ msgstr ""
-#~ "Sayfada veya HTTP başlıklarında açık bir kodlamanın ayarlanmaması "
-#~ "durumunda kodlamayı öntanımlı şekilde ayarlayın."
 
 #~ msgid "R Markdown (auto)"
 #~ msgstr "R Markdown (Kendiliğinden)"
