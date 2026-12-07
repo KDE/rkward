@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2015, 2024 Tommi Nieminen <translator@legisign.org>
+# SPDX-FileCopyrightText: 2015, 2024, 2026 Tommi Nieminen <translator@legisign.org>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2024-12-23 23:09+0200\n"
+"PO-Revision-Date: 2026-12-02 18:36+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -58,7 +58,7 @@ msgstr "Lajittele data"
 #: rkward/plugins/data.pluginmap:26
 #, kde-format
 msgid "Subset data.frame"
-msgstr ""
+msgstr "data.frame-osajoukko"
 
 #. i18n: ectx: <components> <component label="...">
 #. i18n: ectx: (Loaded from Recode categorical data)
@@ -94,7 +94,7 @@ msgstr "µ (keskiarvo)"
 #: rkward/plugins/data/generate_random.xml:22
 #, kde-format
 msgid "sigma (standard deviation)"
-msgstr ""
+msgstr "sigma (keskihajonta)"
 
 #. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
 #: rkward/plugins/data/generate_random.xml:24
@@ -116,12 +116,14 @@ msgid ""
 "Use as.character() as intermediate data format, to support adding and "
 "dropping levels"
 msgstr ""
+"Käytä datan välimuotona as.character() tasojen lisäämisen ja hylkäämisen "
+"tukemiseksi"
 
 #. i18n: ectx: (Loaded from Recode categorical data)
 #: rkward/plugins/data/recode_categorical.js:78
 #, kde-format
 msgid "Some input values were specified more than once: "
-msgstr ""
+msgstr "Jotkin syötearvot annettiin useammin kuin kerran: "
 
 #. i18n: ectx: (Loaded from Recode categorical data)
 #: rkward/plugins/data/recode_categorical.js:94
@@ -139,7 +141,7 @@ msgstr "Tulosmuuttuja"
 #: rkward/plugins/data/recode_categorical.js:96
 #, kde-format
 msgid "Number of differences after recoding"
-msgstr ""
+msgstr "Erojen määrä uudelleenkoodauksen jälkeen"
 
 #. i18n: ectx: (Recode categorical data) <summary>
 #: rkward/plugins/data/recode_categorical.rkh:11
@@ -177,13 +179,13 @@ msgstr ""
 #: rkward/plugins/data/recode_categorical.rkh:27
 #, kde-format
 msgid "Pick a name (and optionally a container) for the recoded data."
-msgstr ""
+msgstr "Valitse nimi (ja valinnaisesti säilö) uudelleenkoodatulle datalle."
 
 #. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Data type after recoding")
 #: rkward/plugins/data/recode_categorical.rkh:30
 #, kde-format
 msgid "Storage mode of the recoded data."
-msgstr ""
+msgstr "Uudelleenkoodatun datan talletustapa."
 
 #. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Preview")
 #: rkward/plugins/data/recode_categorical.rkh:33
@@ -193,6 +195,9 @@ msgid ""
 "values. The preview is limited to the first 500 rows of data, for "
 "performance reasons."
 msgstr ""
+"Näytä uudelleenkoodauksesta esikatselu taulukkona, jossa on kaksi saraketta: "
+"vanhat ja uudet arvot. Suorituskykysyistä esikatselu rajoitetaan "
+"ensimmäisiin 500 datariviin."
 
 #. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Recodings")
 #: rkward/plugins/data/recode_categorical.rkh:37
@@ -338,7 +343,7 @@ msgstr "Arvot"
 #: rkward/plugins/data/recode_categorical.xml:49
 #, kde-format
 msgid "Recodings"
-msgstr ""
+msgstr "Uudelleenkoodaukset"
 
 #. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <optioncolumn label="...">
 #: rkward/plugins/data/recode_categorical.xml:68
@@ -490,6 +495,9 @@ msgid ""
 "Allows to apply conversions, which may affect sort order (when sorting data."
 "frames, this option is available for each column to sort by)."
 msgstr ""
+"Sallii käyttää muunnoksia, jotka voivat vaikuttaa lajittelujärjestykseen "
+"(lajiteltaessa data.frame-olioita tämä valinta on käytettävissä kullekin "
+"lajiteltavalle sarakkeelle)."
 
 #. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Order")
 #: rkward/plugins/data/sort.rkh:26
@@ -498,18 +506,20 @@ msgid ""
 "When sorting data.frames, this option allows to reverse the global sort "
 "order for individual columns."
 msgstr ""
+"Lajiteltaessa data.frame-olioita tämä valinta sallii kääntää yleisen "
+"lajittelujärjestyksen yksittäisissä sarakkeissa."
 
 #. i18n: ectx: (Loaded from Sort data) <related>
 #: rkward/plugins/data/sort.rkh:28
 #, kde-format
 msgid "<link href=\"rkward://rhelp/order\"/>"
-msgstr ""
+msgstr "<link href=\"rkward://rhelp/order\"/>"
 
 #. i18n: ectx: (Sort data)
 #: rkward/plugins/data/sort.xml:36
 #, kde-format
 msgid "Sorting this type of object is not supported in this plugin"
-msgstr ""
+msgstr "Tämän tyypin olioiden lajittelua ei tueta tässä liitännäisessä"
 
 #. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="...">
 #: rkward/plugins/data/sort.xml:44
@@ -613,7 +623,7 @@ msgstr "Järjestys"
 #: rkward/plugins/data/subset_dataframe.rkh:10
 #, kde-format
 msgid "subset_dataframe"
-msgstr ""
+msgstr "osajoukko_dataframe"
 
 #. i18n: ectx: (subset_dataframe) <summary>
 #: rkward/plugins/data/subset_dataframe.rkh:13
@@ -629,12 +639,15 @@ msgid ""
 "cases, and / or columns. A data.frame containing only the specified subset "
 "is saved to your workspace."
 msgstr ""
+"Valitse alijoukkoistettava data.frame, sitten määritä säännöt, joilla "
+"suodattaa rivejä tai tapauksia tai sarakkeita. Vain määritetyn osajoukon "
+"sisältävä data.frame-olio tallennetaan työtilaasi."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Data (data.frame)")
 #: rkward/plugins/data/subset_dataframe.rkh:23
 #, kde-format
 msgid "Select the data.frame to subset."
-msgstr ""
+msgstr "Valitse alijoukkoistettava data.frame-olio."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Preview")
 #: rkward/plugins/data/subset_dataframe.rkh:26
@@ -643,6 +656,8 @@ msgid ""
 "Preview the resulting subset. Note that the preview is limited to the first "
 "500 rows and 100 columns, for performance reasons."
 msgstr ""
+"Tulososajoukon esikatselu. Huomaa, että suorituskykysyistä esikatselu "
+"rajoittuu ensimmäisiin 500 riviin ja 100 sarakkeeseen."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Filter by variable")
 #: rkward/plugins/data/subset_dataframe.rkh:30
@@ -651,6 +666,8 @@ msgid ""
 "Select a column of the data.frame specifying the condition to filter cases "
 "on. Leave empty, if you do not want to filter on a column."
 msgstr ""
+"Valitse data.frame-olion sarake, joka määrittää tapausten suodatusehdon. "
+"Jätä tyhjäksi, ellei haluta suodattaa sarakkeita."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Keep cases matching rule")
 #: rkward/plugins/data/subset_dataframe.rkh:33
@@ -659,6 +676,8 @@ msgid ""
 "Select the type of condition. Note that depending on the type of the filter "
 "variable, different options are available"
 msgstr ""
+"Valitse ehtotyyppi. Huomaa, että suodatusmuuttujan tyypin mukaan tarjolla on "
+"erilaisia valintoja"
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Value (pasted as-is, use proper quoting!)")
 #: rkward/plugins/data/subset_dataframe.rkh:36
@@ -670,6 +689,11 @@ msgid ""
 "column of the data.frame. However, if you want to compare to fixed strings, "
 "you will have to make sure to quote these. E.g. 'c (\"City A\", \"City B\")'."
 msgstr ""
+"Arvo johon verrata (ehtotyypeille yhtä kuin / ei yhtä kuin ja jokin / ei "
+"jokin). Huomaa, että tämä liitetään sinänsä R-koodina, mikä tarkoittaa, että "
+"tässä voi määrittää minkä tahansa kelvollisen R-lausekkeen, myös toisen data."
+"frame-olion sarakkeen nimen. Jos kuitenkin haluaa verrata merkkijonoja, ne "
+"pitää lainata. Esim. ”c(\"Kaupunki A\", \"Kaupunki B\")”."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Minimum (or empty)")
 #: rkward/plugins/data/subset_dataframe.rkh:39
@@ -717,6 +741,10 @@ msgid ""
 "combined by logical 'and' (&amp;). Leave empty, if you do not want to filter "
 "on a custom expression."
 msgstr ""
+"Mukautetulla R-lausekkeella rivejä tai tapauksia voi myös suodattaa. Jos "
+"tätä käytetään sarakesuodatuksen kanssa (ks. yllä), ehdot yhdistetään "
+"loogisella ’ja’-konjunktiolla (&amp;). Jätä tyhjäksi, ellet halua suodattaa "
+"mukautetulla lausekkeella."
 
 #. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Only use a subset of variables")
 #: rkward/plugins/data/subset_dataframe.rkh:56
@@ -732,7 +760,7 @@ msgstr ""
 #: rkward/plugins/data/subset_dataframe.rkh:59
 #, kde-format
 msgid "Variables to include in the resulting data.frame"
-msgstr ""
+msgstr "Tuloksena syntyvään data.frame-olioon sisällytettävät muuttujat"
 
 #. i18n: ectx: (subset_dataframe) <related>
 #: rkward/plugins/data/subset_dataframe.rkh:63
@@ -744,7 +772,7 @@ msgstr "<link href=\"rkward://rhelp/subset\"/>"
 #: rkward/plugins/data/subset_dataframe.xml:73
 #, kde-format
 msgid "Subset of data"
-msgstr ""
+msgstr "Datan osajoukko"
 
 #. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <varselector label="...">
 #: rkward/plugins/data/subset_dataframe.xml:75
