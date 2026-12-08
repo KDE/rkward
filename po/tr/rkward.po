@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: RKWard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-24 03:11+0000\n"
-"PO-Revision-Date: 2026-11-26 17:22+0300\n"
+"PO-Revision-Date: 2026-12-07 17:25+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -623,7 +623,7 @@ msgstr "Yinelenen Sütunlar Algılandı"
 #: rkward/dataeditor/twintable.cpp:217
 #, kde-format
 msgid "%1 [read-only]"
-msgstr "%1 [saltokunur]"
+msgstr "%1 [salt okunur]"
 
 #: rkward/dataeditor/twintable.cpp:262
 #, kde-format
@@ -2370,7 +2370,7 @@ msgid ""
 "set them to empty."
 msgstr ""
 "Düzeyler, yalnızca 1 ile başlayan ardışık tam sayılara atanabilir (dizin "
-"sütunu saltokunurdur). Listenin sonundaki düzeyleri kaldırmak için bunları "
+"sütunu salt okunurdur). Listenin sonundaki düzeyleri kaldırmak için bunları "
 "boş olarak ayarlamanız yeterlidir."
 
 #: rkward/misc/multistringselector.cpp:36
@@ -7345,7 +7345,7 @@ msgstr "Yeni adı girin"
 #: rkward/windows/robjectbrowser.cpp:254
 #, kde-format
 msgid "View in editor (read-only)"
-msgstr "Düzenleyicide görüntüle (saltokunur)"
+msgstr "Düzenleyicide görüntüle (salt okunur)"
 
 #~ msgid "&Edit"
 #~ msgstr "Dü&zen"
