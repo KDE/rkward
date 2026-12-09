@@ -1,13 +1,13 @@
 # Copyright (C) 2023 This file is copyright:
 # This file is distributed under the same license as the rkward package.
 #
-# SPDX-FileCopyrightText: 2023, 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023-2024, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-10 00:53+0000\n"
-"PO-Revision-Date: 2024-08-15 05:21+0900\n"
+"PO-Revision-Date: 2026-12-08 21:45+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 24.04.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3119,7 +3119,7 @@ msgstr ""
 #: rkward/plugin/rkcomponentproperties.cpp:941
 #, kde-format
 msgid "This object does not appear to belong to any of the classes <i>%1</i>."
-msgstr ""
+msgstr "這個物件看起來不屬於類別 <i>%1</i> 任何之一。"
 
 #: rkward/plugin/rkcomponentproperties.cpp:948
 #, kde-format
@@ -3181,67 +3181,67 @@ msgstr "輸入資料："
 #: rkward/plugin/rkmatrixinput.cpp:501
 #, kde-format
 msgid "Type on these cells to expand the table"
-msgstr ""
+msgstr "在這些儲存格輸入來展開表格"
 
 #: rkward/plugin/rkmatrixinput.cpp:512
 #, kde-format
 msgid "Empty values are not allowed"
-msgstr ""
+msgstr "不允許空白的值"
 
 #: rkward/plugin/rkmatrixinput.cpp:536
 #, kde-format
 msgid "This column contains illegal values in some of its cells"
-msgstr ""
+msgstr "這個欄位裡某些儲存格包含無效的值。"
 
 #: rkward/plugin/rkoptionset.cpp:51
 #, kde-format
 msgid "Updating status, please wait"
-msgstr ""
+msgstr "正在更新狀態，請稍候"
 
 #: rkward/plugin/rkoptionset.cpp:807
 #, kde-format
 msgid "This row has not yet been processed."
-msgstr ""
+msgstr "這一列還沒有處理。"
 
 #: rkward/plugin/rkoptionset.cpp:808
 #, kde-format
 msgid "This row contains invalid settings."
-msgstr ""
+msgstr "這一列包含無效設定。"
 
 #: rkward/plugin/rkoptionset.cpp:828
 #, kde-format
 msgid "Please wait while settings are being processed"
-msgstr ""
+msgstr "請稍候設定值處理"
 
 #: rkward/plugin/rkoptionset.cpp:831
 #, kde-format
 msgid "One or more rows contain invalid settings."
-msgstr ""
+msgstr "有些列包含無效的設定。"
 
 #: rkward/plugin/rkoptionset.cpp:832
 #, kde-format
 msgid "At least %1 rows have to be defined (if any)"
-msgstr ""
+msgstr "必須至少定義 %1 列（如果有的話）"
 
 #: rkward/plugin/rkoptionset.cpp:833
 #, kde-format
 msgid "At least %1 rows have to be defined"
-msgstr ""
+msgstr "必須至少定義 %1 列"
 
 #: rkward/plugin/rkoptionset.cpp:834
 #, kde-format
 msgid "At most %1 rows may be defined"
-msgstr ""
+msgstr "只能定義最多 %1 列"
 
 #: rkward/plugin/rkoptionset.cpp:835
 #, kde-format
 msgid "This element is not valid for the following reason(s):"
-msgstr ""
+msgstr "這個元素無效，原因如下："
 
 #: rkward/plugin/rkpluginbrowser.cpp:47
 #, kde-format
 msgid "Enter filename"
-msgstr ""
+msgstr "輸入檔案名稱"
 
 #: rkward/plugin/rkpluginbrowser.cpp:48 rkward/windows/rkcodenavigation.cpp:357
 #, kde-format
@@ -3251,22 +3251,22 @@ msgstr "選取"
 #: rkward/plugin/rkpluginbrowser.cpp:127
 #, kde-format
 msgid "The file or directory does not exist."
-msgstr ""
+msgstr "檔案或目錄不存在。"
 
 #: rkward/plugin/rkpluginbrowser.cpp:130
 #, kde-format
 msgid "Only files (not directories) are acceptable, here."
-msgstr ""
+msgstr "在此只接受檔案，不接受目錄。"
 
 #: rkward/plugin/rkpluginbrowser.cpp:133
 #, kde-format
 msgid "Only directories (not files) are acceptable, here."
-msgstr ""
+msgstr "在此只接受目錄，不接受檔案。"
 
 #: rkward/plugin/rkpluginbrowser.cpp:143
 #, kde-format
 msgid "The specified file is not writable."
-msgstr ""
+msgstr "指定的檔案無法寫入。"
 
 #: rkward/plugin/rkpluginbrowser.cpp:146
 #, kde-format
@@ -3322,6 +3322,7 @@ msgid ""
 "There has been an error while trying to parse the description of this plugin "
 "('%1'). Please refer to stdout for details."
 msgstr ""
+"剖析此外掛程式 ('%1') 的描述時發生錯誤。詳細資料請參考標準輸出 (stdout)。"
 
 #: rkward/plugin/rkstandardcomponent.cpp:86
 #, kde-format
@@ -3445,7 +3446,7 @@ msgstr "變數："
 msgid ""
 "<p>Using this object, here, may lead to failures or unexpected results, for "
 "the following reason(s):</p>"
-msgstr ""
+msgstr "<p>使用此物件可能會造成失敗或是非預期的結果。原因如下：</p>"
 
 #: rkward/rbackend/rcommandstack.cpp:268
 #, kde-format
@@ -3494,6 +3495,8 @@ msgid ""
 "RKWard failed to detect an R installation on this system. Either R is not "
 "installed, or not at one of the standard installation locations."
 msgstr ""
+"RKWard 無法在此系統上偵測到已安裝的 R。這代表 R 尚未安裝，或是不是安裝到標準"
+"的位置之一。"
 
 #: rkward/rbackend/rkfrontendtransmitter.cpp:126
 #, kde-format
@@ -3519,7 +3522,7 @@ msgstr "無法啟動後端執行檔。錯誤訊息是：%1"
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
 "token '%2'"
-msgstr ""
+msgstr "與後端程序交換資訊時發生錯誤。預期的權杖是 '%1'，但接收到的權杖是 '%2'"
 
 #: rkward/rbackend/rkfrontendtransmitter.cpp:401
 #, kde-format
@@ -3528,22 +3531,24 @@ msgid ""
 "'%1' while backend is '%2'.\n"
 "Please fix your installation."
 msgstr ""
+"與後端程序交換資訊時發現版本不符。前端版本為 '%1' 而後端版本為 '%2'。\n"
+"這代表您的安裝有問題，請修復它。"
 
 #: rkward/rbackend/rkfrontendtransmitter.cpp:434
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
-msgstr "無法啟動後端行程。請檢查您的安裝。"
+msgstr "無法啟動後端程序。請檢查您的安裝。"
 
 #: rkward/rbackend/rkfrontendtransmitter.cpp:435
 #, kde-format
 msgid "The backend process failed to start with exit code %1, message: '%2'."
-msgstr "後端行程啟動時失敗，結束碼為 %1，訊息：'%2'。"
+msgstr "後端程序啟動時失敗，結束碼為 %1，訊息：'%2'。"
 
 #: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid "Backend process has exited with code %1, message: '%2'."
-msgstr ""
+msgstr "後端程序已退出，結束碼為 %1，訊息：'%2'。"
 
 #: rkward/rbackend/rkrbackend.cpp:504
 #, kde-format
@@ -3910,7 +3915,7 @@ msgstr ""
 #: rkward/rbackend/rpackages/rkward/R/rk.print-functions.R:245
 #, no-c-format, kde-format
 msgid "Printing object of class '%1' is not implemented"
-msgstr ""
+msgstr "尚未實作類別為 '%1' 的物件的列印"
 
 #: rkward/rkconsole.cpp:70
 #, kde-format
@@ -4555,7 +4560,7 @@ msgstr ""
 #: rkward/robjectviewer.cpp:50
 #, kde-format
 msgid "print (x)"
-msgstr ""
+msgstr "print (x)"
 
 #: rkward/robjectviewer.cpp:51
 #, kde-format
@@ -5486,12 +5491,12 @@ msgstr ""
 #: rkward/settings/rksettingsmoduler.cpp:85
 #, kde-format
 msgid "Print warnings later (default)"
-msgstr ""
+msgstr "之後再列印警告（預設）"
 
 #: rkward/settings/rksettingsmoduler.cpp:85
 #, kde-format
 msgid "Print warnings immediately"
-msgstr ""
+msgstr "馬上列印警告"
 
 #: rkward/settings/rksettingsmoduler.cpp:85
 #, kde-format
@@ -5501,22 +5506,22 @@ msgstr ""
 #: rkward/settings/rksettingsmoduler.cpp:90
 #, kde-format
 msgid "Decimal character (only for printing)"
-msgstr ""
+msgstr "小數點字元（僅用於列印）"
 
 #: rkward/settings/rksettingsmoduler.cpp:96
 #, kde-format
 msgid "Output width (characters)"
-msgstr ""
+msgstr "輸出寬度（字元數）"
 
 #: rkward/settings/rksettingsmoduler.cpp:100
 #, kde-format
 msgid "Maximum number of elements shown in print"
-msgstr ""
+msgstr "列印時最多顯示的元素數量"
 
 #: rkward/settings/rksettingsmoduler.cpp:104
 #, kde-format
 msgid "Maximum length of warnings/errors to print"
-msgstr ""
+msgstr "警告/錯誤列印時的最大長度"
 
 #: rkward/settings/rksettingsmoduler.cpp:108
 #, kde-format
@@ -5558,7 +5563,7 @@ msgstr ""
 #: rkward/settings/rksettingsmoduler.cpp:122
 #, kde-format
 msgid "Default decimal precision in print ()"
-msgstr ""
+msgstr "print  () 的預設小數點精準度"
 
 #: rkward/settings/rksettingsmoduler.cpp:126
 #, kde-format
@@ -6601,7 +6606,7 @@ msgstr "套件包"
 #: rkward/windows/rkhtmlwindow.cpp:380
 #, kde-format
 msgid "RKWard output file %1 does not (yet) exist"
-msgstr ""
+msgstr "RKWard 輸出檔案 %1 不存在"
 
 #: rkward/windows/rkhtmlwindow.cpp:512
 #: rkward/windows/rktoplevelwindowgui.cpp:262
@@ -6610,8 +6615,7 @@ msgid "[Active]"
 msgstr "[作用中]"
 
 #: rkward/windows/rkhtmlwindow.cpp:523
-#, fuzzy, kde-format
-#| msgid "Output %1"
+#, kde-format
 msgctxt "noun, the output"
 msgid "Output %1"
 msgstr "輸出 %1"
@@ -6679,10 +6683,9 @@ msgid "&Clear Output"
 msgstr "清除輸出(&C)"
 
 #: rkward/windows/rkhtmlwindow.cpp:677
-#, fuzzy, kde-format
-#| msgid "Unload"
+#, kde-format
 msgid "Reload"
-msgstr "取消載入"
+msgstr "重新載入"
 
 #: rkward/windows/rkhtmlwindow.cpp:681
 #, kde-format
@@ -6807,22 +6810,22 @@ msgstr "另存新檔"
 #: rkward/windows/rkqwebview.cpp:252
 #, kde-format
 msgid "Open link in new tab"
-msgstr ""
+msgstr "在新分頁中開啟連結"
 
 #: rkward/windows/rkqwebview.cpp:265
 #, kde-format
 msgid "Copy link address"
-msgstr ""
+msgstr "複製連結位址"
 
 #: rkward/windows/rktexthints.cpp:34
 #, kde-format
 msgid "The name <i>%1</i> might refer to:<br>"
-msgstr ""
+msgstr "名稱 <i>%1</i> 可能代表：<br>"
 
 #: rkward/windows/rktoolwindowbar.cpp:303
 #, kde-format
 msgid "Attach"
-msgstr ""
+msgstr "附加"
 
 #: rkward/windows/rktoolwindowbar.cpp:306
 #, kde-format
@@ -6852,7 +6855,7 @@ msgstr "底部邊列"
 #: rkward/windows/rktoolwindowbar.cpp:311
 #, kde-format
 msgid "Not shown in sidebar"
-msgstr "未顯示於側邊欄中"
+msgstr "未顯示於邊列中"
 
 #: rkward/windows/rktoplevelwindowgui.cpp:55
 #, kde-format
@@ -6867,7 +6870,7 @@ msgstr "搜尋 R 說明"
 #: rkward/windows/rktoplevelwindowgui.cpp:59
 #, kde-format
 msgid "RKWard Dashboard and Help"
-msgstr ""
+msgstr "RKWard 概覽與說明"
 
 #: rkward/windows/rktoplevelwindowgui.cpp:66
 #, kde-format
@@ -6883,7 +6886,7 @@ msgstr "顯示 R 說明搜尋視窗或將它移到上層"
 #, kde-format
 msgid ""
 "Show the RKWard dashboard with links to important settings and documentation"
-msgstr ""
+msgstr "顯示 RKWard 概覽介面，提供重要設定值與說明文件的連結"
 
 #: rkward/windows/rktoplevelwindowgui.cpp:73
 #, kde-format
@@ -6898,7 +6901,7 @@ msgstr "下一個視窗"
 #: rkward/windows/rktoplevelwindowgui.cpp:82
 #, kde-format
 msgid "Activate Document view"
-msgstr ""
+msgstr "啟用文件檢視"
 
 #: rkward/windows/rktoplevelwindowgui.cpp:133
 #, kde-format
@@ -6915,6 +6918,11 @@ msgid ""
 "Therefore, if you want to configure keyboard shortcuts e.g. for use inside "
 "the script editor, you need to open a script editor window, and activate it."
 msgstr ""
+"由於技術上的原因，以下對話框只能讓您調整 RKWard 目前作用中的部件的鍵盤快捷"
+"鍵。\n"
+"\n"
+"例如，假設您希望調整文稿編輯器的鍵盤快捷鍵，您需要先開啟文稿編輯器視窗然後再"
+"觸發它。"
 
 #: rkward/windows/rktoplevelwindowgui.cpp:146
 #: rkward/windows/rktoplevelwindowgui.cpp:160
@@ -6931,6 +6939,11 @@ msgid ""
 "Therefore, if you want to configure tool buttons e.g. for use inside the "
 "script editor, you need to open a script editor window, and activate it."
 msgstr ""
+"由於技術上的原因，以下對話框只能讓您調整 RKWard 目前作用中的部件的工具列按"
+"鈕。\n"
+"\n"
+"例如，假設您希望調整文稿編輯器的工具按鈕，您需要先開啟文稿編輯器視窗然後再觸"
+"發它。"
 
 #: rkward/windows/rkwindowcatcher.cpp:133
 #, kde-format
