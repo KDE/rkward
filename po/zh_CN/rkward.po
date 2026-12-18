@@ -408,10 +408,9 @@ msgstr "无效名称"
 #: rkward/windows/rkcommandeditorwindowpart.rc:10
 #: rkward/windows/rkcommandlogpart.rc:9 rkward/windows/rkhelpwindow.rc:13
 #: rkward/windows/rkoutputwindow.rc:15 rkward/windows/rkstandardactions.rc:15
-#, fuzzy, kde-format
-#| msgid "Edit"
+#, kde-format
 msgid "&Edit"
-msgstr "编辑"
+msgstr "编辑(&E)"
 
 #: rkward/dataeditor/rkvareditmodel.cpp:273
 #: rkward/dataeditor/rkvareditmodel.cpp:550
@@ -3709,20 +3708,18 @@ msgstr ""
 #: rkward/windows/rkcommandeditorwindowpart.rc:9
 #: rkward/windows/rkhelpwindow.rc:9 rkward/windows/rkoutputwindow.rc:9
 #: rkward/windows/rkstandardactions.rc:12
-#, fuzzy, kde-format
-#| msgid "Files"
+#, kde-format
 msgid "&File"
-msgstr "文件"
+msgstr "文件(&F)"
 
 #. i18n: ectx: Menu (view)
 #: rkward/rkconsolepart.rc:35 rkward/rkconsolepart.rc:60 rkward/rkwardui.rc:60
 #: rkward/windows/detachedwindowcontainer.rc:29
 #: rkward/windows/rkcatchedx11windowpart.rc:34
 #: rkward/windows/rkhelpwindow.rc:22 rkward/windows/rkoutputwindow.rc:28
-#, fuzzy, kde-format
-#| msgid "View"
+#, kde-format
 msgid "&View"
-msgstr "查看  "
+msgstr "视图(&V)"
 
 #. i18n: ectx: Menu (run)
 #: rkward/rkconsolepart.rc:41 rkward/rkwardui.rc:63
@@ -3732,7 +3729,7 @@ msgstr "查看  "
 #: rkward/windows/rkstandardactions.rc:18
 #, kde-format
 msgid "&Run"
-msgstr ""
+msgstr "运行(&R)"
 
 #: rkward/rkward.cpp:303
 #, kde-format
@@ -4151,7 +4148,7 @@ msgstr "[未命名工作空间]"
 #: rkward/rkwardui.rc:13
 #, kde-format
 msgid "&New"
-msgstr ""
+msgstr "新游戏(&N)"
 
 #. i18n: ectx: Menu (open_specific)
 #: rkward/rkwardui.rc:19
@@ -4163,55 +4160,50 @@ msgstr ""
 #: rkward/rkwardui.rc:25
 #, kde-format
 msgid "&Import"
-msgstr ""
+msgstr "导入(&I)"
 
 #. i18n: ectx: Menu (export)
 #: rkward/rkwardui.rc:30
 #, kde-format
 msgid "&Export"
-msgstr ""
+msgstr "导出(&E)"
 
 #. i18n: ectx: Menu (workspace)
 #: rkward/rkwardui.rc:36
-#, fuzzy, kde-format
-#| msgid "Workspace"
+#, kde-format
 msgid "&Workspace"
-msgstr "工作空间"
+msgstr "&工作空间"
 
 #. i18n: ectx: Menu (window)
 #: rkward/rkwardui.rc:75
-#, fuzzy, kde-format
-#| msgid "Next Window"
+#, kde-format
 msgid "&Windows"
-msgstr "下一个窗口"
+msgstr "窗口(&W)"
 
 #. i18n: ectx: Menu (window_activate)
 #: rkward/rkwardui.rc:84 rkward/windows/detachedwindowcontainer.rc:47
 #: rkward/windows/katepluginintegration.rc:10
 #: rkward/windows/rktoplevelwindowgui.rc:15
-#, fuzzy, kde-format
-#| msgid "Active"
+#, kde-format
 msgid "&Activate"
-msgstr "激活"
+msgstr "&激活"
 
 #. i18n: ectx: Menu (settings)
 #: rkward/rkwardui.rc:94 rkward/windows/detachedwindowcontainer.rc:51
 #: rkward/windows/rkcommandeditorwindowpart.rc:23
 #: rkward/windows/rkcommandlogpart.rc:14 rkward/windows/rkstandardactions.rc:28
 #: rkward/windows/rktoplevelwindowgui.rc:26
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgid "&Settings"
-msgstr "设置"
+msgstr "设置(&S)"
 
 #. i18n: ectx: Menu (help)
 #: rkward/rkwardui.rc:102 rkward/windows/detachedwindowcontainer.rc:54
 #: rkward/windows/rkstandardactions.rc:24
 #: rkward/windows/rktoplevelwindowgui.rc:33
-#, fuzzy, kde-format
-#| msgid "Help"
+#, kde-format
 msgid "&Help"
-msgstr "帮助"
+msgstr "帮助(&H)"
 
 #: rkward/robjectviewer.cpp:49
 #, kde-format
@@ -5459,23 +5451,22 @@ msgstr ""
 #: rkward/windows/rkcatchedx11windowpart.rc:9
 #, kde-format
 msgid "&Device"
-msgstr ""
+msgstr "设备(&D)"
 
 #. i18n: ectx: Menu (history)
 #: rkward/windows/detachedwindowcontainer.rc:32
 #: rkward/windows/rkcatchedx11windowpart.rc:19
 #, kde-format
 msgid "&History"
-msgstr ""
+msgstr "&历史"
 
 #. i18n: ectx: Menu (window)
 #: rkward/windows/detachedwindowcontainer.rc:43
 #: rkward/windows/katepluginintegration.rc:9
 #: rkward/windows/rktoplevelwindowgui.rc:10
-#, fuzzy, kde-format
-#| msgid "Next Window"
+#, kde-format
 msgid "&Window"
-msgstr "下一个窗口"
+msgstr "窗口(&W)"
 
 #: rkward/windows/katepluginintegration.cpp:607
 #, kde-format
