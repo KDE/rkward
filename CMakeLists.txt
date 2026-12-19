@@ -92,7 +92,54 @@ ADD_SUBDIRECTORY(rkward)
 ADD_SUBDIRECTORY(doc)
 ADD_SUBDIRECTORY(tests)
 KI18N_INSTALL(po)
-KDOCTOOLS_INSTALL(po)
+# See https://invent.kde.org/graphics/okular/-/merge_requests/1560
+# Cope with KDocTools pre 6.34, which would attempt to install unsupported
+# languages and fail in the process
+# Remove when KF6 >= 6.34 is required
+function(rkward_kdoctools_install podir)
+  file(GLOB lang_dirs "${podir}/*")
+  if (NOT KDE_INSTALL_MANDIR)
+      set(KDE_INSTALL_MANDIR share/man)
+  endif()
+  if (NOT KDE_INSTALL_DOCBUNDLEDIR)
+      set(KDE_INSTALL_DOCBUNDLEDIR share/doc/HTML)
+  endif()
+
+  foreach(lang_dir ${lang_dirs})
+      get_filename_component(lang ${lang_dir} NAME)
+
+      file(GLOB_RECURSE docbooks RELATIVE "${lang_dir}" "${lang_dir}/docs/*.docbook")
+      if (docbooks)
+          string(REPLACE "_" "-" kdoctoolslang ${lang})
+          if (NOT EXISTS ${KDOCTOOLS_DATA_INSTALL_DIR}/kdoctools/customization/${kdoctoolslang}/strings.entities)
+              message(WARNING "This component has doc translations for ${lang} but this KDocTools doesn't support it; skipping ${lang}")
+              continue()
+          endif()
+
+          foreach(docbook ${docbooks})
+              string(REGEX MATCH "\\.([0-9])\\.docbook" match ${docbook})
+              if (match)
+                  kdoctools_create_manpage("${lang_dir}/${docbook}" ${CMAKE_MATCH_1}
+                      INSTALL_DESTINATION ${KDE_INSTALL_MANDIR}/${lang}
+                  )
+              else()
+                  string(REGEX MATCH "^docs/(.*)/index.docbook" match ${docbook})
+                  if (match)
+                      kdoctools_create_handbook("${lang_dir}/${docbook}"
+                          INSTALL_DESTINATION ${KDE_INSTALL_DOCBUNDLEDIR}/${lang}
+                          SUBDIR ${CMAKE_MATCH_1}
+                      )
+                  endif()
+              endif()
+          endforeach()
+      endif()
+  endforeach()
+endfunction()
+if(KF6DocTools_VERSION VERSION_GREATER_EQUAL "6.34.0")
+  KDOCTOOLS_INSTALL(po)
+else()
+  RKWARD_KDOCTOOLS_INSTALL(po)
+endif()
 
 FEATURE_SUMMARY(WHAT ENABLED_FEATURES DISABLED_FEATURES)
 FEATURE_SUMMARY(WHAT PACKAGES_FOUND PACKAGES_NOT_FOUND FATAL_ON_MISSING_REQUIRED_PACKAGES)
