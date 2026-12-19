@@ -207,9 +207,11 @@ void RKFrontendTransmitter::run() {
 			                                                   u"/etc/pki/tls/cacert.pem"_s,
 			                                                   u"/usr/local/share/certs/ca-root-nss.crt "_s,
 			                                                   u"/usr/share/ssl/certs/ca-bundle.crt"_s,
+			                                                   u"/var/lib/ca-certificates/ca-bundle.pem"_s,
 			                                                   u"/usr/share/curl/curl-ca-bundle.crt"_s});
 			for (const auto &candidate : ca_curl_bundle_locations) {
 				if (QFile::exists(candidate)) {
+					RK_DEBUG(RBACKEND, DL_INFO, "Embedded R will use %s for as curl certs. If this is not correct, set CURL_CA_BUNDLE env variable.", qPrintable(candidate));
 					env.insert(u"CURL_CA_BUNDLE"_s, candidate);
 					break;
 				}
