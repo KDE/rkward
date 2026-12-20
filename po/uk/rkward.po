@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:53+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2026-04-11 08:23+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -3842,7 +3842,7 @@ msgstr ""
 "Налаштованого місця встановлення R у <b>%1</b> не існує або там не "
 "зберігається виконуваного файла."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:248
+#: rkward/rbackend/rkfrontendtransmitter.cpp:250
 #, kde-format
 msgid ""
 "The backend executable could not be found. This is likely to be a problem "
@@ -3851,13 +3851,13 @@ msgstr ""
 "Не вдалося знайти виконуваний файл модуля. Ймовірно, це пов’язано із "
 "проблемами зі встановленими компонентами."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:342
+#: rkward/rbackend/rkfrontendtransmitter.cpp:344
 #, kde-format
 msgid "The backend executable could not be started. Error message was: %1"
 msgstr ""
 "Не вдалося запустити виконуваний файл модуля. Повідомлення щодо помилки: %1"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:396
+#: rkward/rbackend/rkfrontendtransmitter.cpp:398
 #, kde-format
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
@@ -3866,7 +3866,7 @@ msgstr ""
 "Під час спроби встановлення зв’язку з процесом основного модуля сталася "
 "помилка. Мало бути отримано жетон «%1», отримано — «%2»."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:401
+#: rkward/rbackend/rkfrontendtransmitter.cpp:403
 #, kde-format
 msgid ""
 "Version mismatch during handshake with backend process. Frontend is version "
@@ -3877,7 +3877,7 @@ msgstr ""
 "основного модуля. Оболонка має версію «%1», основний модуль — «%2».\n"
 "Будь ласка, виправте проблему зі встановленими компонентами."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:434
+#: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
@@ -3885,12 +3885,12 @@ msgstr ""
 "Не вдалося запустити процес модуля. Будь ласка, перевірте, чи встановлено "
 "усе належним чином."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:435
+#: rkward/rbackend/rkfrontendtransmitter.cpp:437
 #, kde-format
 msgid "The backend process failed to start with exit code %1, message: '%2'."
 msgstr "Не вдалося запустити процес модуля. Код виходу %1, повідомлення: «%2»."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:436
+#: rkward/rbackend/rkfrontendtransmitter.cpp:438
 #, kde-format
 msgid "Backend process has exited with code %1, message: '%2'."
 msgstr "Процес модуля завершив роботу з кодом %1, повідомлення: «%2»."

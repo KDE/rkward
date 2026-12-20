@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:53+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -3728,19 +3728,19 @@ msgid ""
 "executable."
 msgstr "<b>%1</b> इत्यत्र विन्यस्तं R संस्थापनं नास्ति अथवा कार्यान्वयनीयं नास्ति ।"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:248
+#: rkward/rbackend/rkfrontendtransmitter.cpp:250
 #, kde-format
 msgid ""
 "The backend executable could not be found. This is likely to be a problem "
 "with your installation."
 msgstr "पृष्ठभागस्य कार्यान्वयनीयं न लब्धम् । एतत् भवतः संस्थापनस्य समस्या भवितुम् अर्हति ।"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:342
+#: rkward/rbackend/rkfrontendtransmitter.cpp:344
 #, kde-format
 msgid "The backend executable could not be started. Error message was: %1"
 msgstr "पृष्ठभागस्य कार्यान्वयनीयं आरभ्यतुं न शक्यते स्म । त्रुटिसन्देशः आसीत्: %1"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:396
+#: rkward/rbackend/rkfrontendtransmitter.cpp:398
 #, kde-format
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
@@ -3748,7 +3748,7 @@ msgid ""
 msgstr ""
 "पृष्ठभागप्रक्रियायाः सह हस्तप्रहारस्य समये त्रुटिः । अपेक्षितं टोकन '%1', प्राप्तं टोकन '%2'."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:401
+#: rkward/rbackend/rkfrontendtransmitter.cpp:403
 #, kde-format
 msgid ""
 "Version mismatch during handshake with backend process. Frontend is version "
@@ -3759,19 +3759,19 @@ msgstr ""
 "तु backend '%2' अस्ति ।\n"
 "कृपया भवतः संस्थापनं समाधातु।"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:434
+#: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
 msgstr "पृष्ठभागप्रक्रिया आरभ्यतुं न शक्यते स्म । कृपया स्वस्य संस्थापनं पश्यन्तु।"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:435
+#: rkward/rbackend/rkfrontendtransmitter.cpp:437
 #, kde-format
 msgid "The backend process failed to start with exit code %1, message: '%2'."
 msgstr ""
 "पृष्ठभागप्रक्रिया निर्गमनसङ्केतेन %1, सन्देशः: '%2' इत्यनेन आरभ्यतुं असफलतां प्राप्तवती ।"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:436
+#: rkward/rbackend/rkfrontendtransmitter.cpp:438
 #, kde-format
 msgid "Backend process has exited with code %1, message: '%2'."
 msgstr "पृष्ठभागप्रक्रिया %1 कोडेन सह निर्गतवती, सन्देशः: '%2' ।"

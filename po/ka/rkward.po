@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:53+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2026-04-11 04:36+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -3743,7 +3743,7 @@ msgid ""
 msgstr ""
 "მორგებული R-ის ფაილები მისამართზე <b>%1</b> არ არსებობს, ან გაშვებადი არაა."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:248
+#: rkward/rbackend/rkfrontendtransmitter.cpp:250
 #, kde-format
 msgid ""
 "The backend executable could not be found. This is likely to be a problem "
@@ -3752,13 +3752,13 @@ msgstr ""
 "უკანაბოლოს გამშვები ფაილი აღმოჩენილი არაა. როგორც ჩანს, პროგრამის ფაილებში "
 "პრობლემაა."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:342
+#: rkward/rbackend/rkfrontendtransmitter.cpp:344
 #, kde-format
 msgid "The backend executable could not be started. Error message was: %1"
 msgstr ""
 "უკანაბოლოს გამშვები ფაილის შესრულება შეუძლებელია. შეცდომის შეტყობინება: %1"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:396
+#: rkward/rbackend/rkfrontendtransmitter.cpp:398
 #, kde-format
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
@@ -3767,7 +3767,7 @@ msgstr ""
 "შეცდომა უკანაბოლოს პროცესთან კომუნიკაციის დაწყებისას. მოველოდი კოდს '%1'. "
 "მივიღე კოდი '%2'"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:401
+#: rkward/rbackend/rkfrontendtransmitter.cpp:403
 #, kde-format
 msgid ""
 "Version mismatch during handshake with backend process. Frontend is version "
@@ -3778,19 +3778,19 @@ msgstr ""
 "'%1', უკანაბოლოსი კი '%2'.\n"
 "გაასწორეთ პროგრამის ფაილები."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:434
+#: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
 msgstr ""
 "უკანაბოლოს პროცესის გაშვება შეუძლებელია. შეამოწმეთ თქვენი პროგრამის ფაილები."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:435
+#: rkward/rbackend/rkfrontendtransmitter.cpp:437
 #, kde-format
 msgid "The backend process failed to start with exit code %1, message: '%2'."
 msgstr "უკანაბოლოს პროცესის გაშვება ჩავარდა კოდით %1, შეტყობინება '%2'."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:436
+#: rkward/rbackend/rkfrontendtransmitter.cpp:438
 #, kde-format
 msgid "Backend process has exited with code %1, message: '%2'."
 msgstr "უკანაბოლოს პროცესი დასრულდა კოდით %1, შეტყობინებით: '%2'."

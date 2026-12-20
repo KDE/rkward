@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:53+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2022-11-14 20:26+0100\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -3707,7 +3707,7 @@ msgstr ""
 "Käsureal määratud R-i täitmisfaili (%1) ei ole olemas või see ei ole "
 "käivitatav."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:248
+#: rkward/rbackend/rkfrontendtransmitter.cpp:250
 #, kde-format
 msgid ""
 "The backend executable could not be found. This is likely to be a problem "
@@ -3716,12 +3716,12 @@ msgstr ""
 "Taustaprogrammi täitmisfaili ei leitud. Põhjus peitub tõenäoliselt sinu "
 "paigalduses."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:342
+#: rkward/rbackend/rkfrontendtransmitter.cpp:344
 #, kde-format
 msgid "The backend executable could not be started. Error message was: %1"
 msgstr "Taustaprogrammi täitmisfaili käivitamine nurjus. Veateade oli: %1"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:396
+#: rkward/rbackend/rkfrontendtransmitter.cpp:398
 #, kde-format
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
@@ -3730,7 +3730,7 @@ msgstr ""
 "Tõrge läbirääkimistel taustaprotsessiga. Oodati pääsmikku \"%1\", saadi "
 "pääsmik \"%2\""
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:401
+#: rkward/rbackend/rkfrontendtransmitter.cpp:403
 #, kde-format
 msgid ""
 "Version mismatch during handshake with backend process. Frontend is version "
@@ -3741,19 +3741,19 @@ msgstr ""
 "versioon on \"%1\", taustaprogrammil \"%2\".\n"
 "Palun paranda oma paigaldus."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:434
+#: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
 msgstr "Taustaprotsessi käivitamine nurjus. Palun kontrolli oma paigaldust."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:435
+#: rkward/rbackend/rkfrontendtransmitter.cpp:437
 #, fuzzy, kde-format
 #| msgid "The backend process failed to start with exit code %1."
 msgid "The backend process failed to start with exit code %1, message: '%2'."
 msgstr "Taustaprotsessi käivitamine nurjus väljumiskoodiga %1."
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:436
+#: rkward/rbackend/rkfrontendtransmitter.cpp:438
 #, fuzzy, kde-format
 #| msgid "Backend process has exited with code %1."
 msgid "Backend process has exited with code %1, message: '%2'."

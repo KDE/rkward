@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:53+0000\n"
+"POT-Creation-Date: 2026-12-20 00:56+0000\n"
 "PO-Revision-Date: 2026-12-08 21:45+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -3505,26 +3505,26 @@ msgid ""
 "executable."
 msgstr "已設定位於 <b>%1</b> 的 R 安裝不存在或者不是可執行檔。"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:248
+#: rkward/rbackend/rkfrontendtransmitter.cpp:250
 #, kde-format
 msgid ""
 "The backend executable could not be found. This is likely to be a problem "
 "with your installation."
 msgstr "找不到後端執行檔。這很可能是您的安裝的問題。"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:342
+#: rkward/rbackend/rkfrontendtransmitter.cpp:344
 #, kde-format
 msgid "The backend executable could not be started. Error message was: %1"
 msgstr "無法啟動後端執行檔。錯誤訊息是：%1"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:396
+#: rkward/rbackend/rkfrontendtransmitter.cpp:398
 #, kde-format
 msgid ""
 "Error during handshake with backend process. Expected token '%1', received "
 "token '%2'"
 msgstr "與後端程序交換資訊時發生錯誤。預期的權杖是 '%1'，但接收到的權杖是 '%2'"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:401
+#: rkward/rbackend/rkfrontendtransmitter.cpp:403
 #, kde-format
 msgid ""
 "Version mismatch during handshake with backend process. Frontend is version "
@@ -3534,18 +3534,18 @@ msgstr ""
 "與後端程序交換資訊時發現版本不符。前端版本為 '%1' 而後端版本為 '%2'。\n"
 "這代表您的安裝有問題，請修復它。"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:434
+#: rkward/rbackend/rkfrontendtransmitter.cpp:436
 #, kde-format
 msgid ""
 "The backend process could not be started. Please check your installation."
 msgstr "無法啟動後端程序。請檢查您的安裝。"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:435
+#: rkward/rbackend/rkfrontendtransmitter.cpp:437
 #, kde-format
 msgid "The backend process failed to start with exit code %1, message: '%2'."
 msgstr "後端程序啟動時失敗，結束碼為 %1，訊息：'%2'。"
 
-#: rkward/rbackend/rkfrontendtransmitter.cpp:436
+#: rkward/rbackend/rkfrontendtransmitter.cpp:438
 #, kde-format
 msgid "Backend process has exited with code %1, message: '%2'."
 msgstr "後端程序已退出，結束碼為 %1，訊息：'%2'。"
