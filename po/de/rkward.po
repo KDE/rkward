@@ -10,20 +10,21 @@
 # SPDX-FileCopyrightText: 2007, 2009-2011 Stefan Rödiger <stefan_roediger@gmx.de>
 # SPDX-FileCopyrightText: 2014-2016, 2018-2021 Burkhard Lück <lueck@hube-lueck.de>
 # SPDX-FileCopyrightText: 2015-2016, 2020, 2022 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 02:44+0000\n"
-"PO-Revision-Date: 2022-07-24 15:13+0200\n"
-"Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
+"PO-Revision-Date: 2026-12-19 22:18+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.07.70\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -53,7 +54,7 @@ msgstr "„%1“ kann nicht bearbeitet werden"
 #: rkward/agents/rkloadagent.cpp:32
 #, kde-format
 msgid "Loading Workspace..."
-msgstr "Arbeitsbereich laden ..."
+msgstr "Arbeitsbereich wird geladen …"
 
 #: rkward/agents/rkloadagent.cpp:62
 #, kde-format
@@ -414,14 +415,14 @@ msgid ""
 ">Configure RKWard->Workspace."
 msgstr ""
 "Das Paket „%1“ (welches Sie wahrscheinlich geladen haben) ist gegenwärtig "
-"für den Erhalt von Strukturinformationen auf die schwarze Liste gesetzt. "
-"Dies bedeutet insbesondere das die Objekte in diesem Paket nicht im "
-"Objektbrowser erscheinen und es wird keine Vervollständigung der Objektnamen "
-"oder Hinweise für Funktionsargumente in diesem Paket geben.\n"
-"Pakete werden typischerweise auf die Sperrliste gesetzt, wenn sie große "
-"Datenmengen enthalten, was zu lang zum Laden benötigen würde. Um dieses "
-"Paket nicht mehr zu listen, gehen Sie zu den Einstellungen -> RKWard "
-"einrichten -> Arbeitsbereich."
+"für den Erhalt von Strukturinformationen auf die Sperrliste gesetzt. Dies "
+"bedeutet insbesondere, dass die Objekte in diesem Paket nicht im "
+"Objektbrowser erscheinen und es keine Vervollständigung der Objektnamen oder "
+"Hinweise für Funktionsargumente in diesem Paket gibt.\n"
+"Pakete werden typischerweise auf die Sperrliste gesetzt, wenn sie sehr große "
+"Datenmengen enthalten, da dies zu sehr langen Ladezeiten führen würde. Sie "
+"können dieses Paket unter „Einstellungen“ → „RKWard "
+"einrichten“ → „Arbeitsbereich“ von der Sperrliste entfernen."
 
 #: rkward/core/robject.cpp:275
 #, kde-format
@@ -604,7 +605,7 @@ msgstr "Sperren"
 #, kde-format
 msgid "Disable editing (to prevent accidental modification of data)"
 msgstr ""
-"Bearbeitung abschalten, um unbeabsichtigtes Ändern von Daten zu verhindern"
+"Bearbeitung deaktivieren, um unbeabsichtigtes Ändern von Daten zu verhindern"
 
 #: rkward/dataeditor/twintable.cpp:144
 #, kde-format
@@ -664,7 +665,7 @@ msgstr "Diese Zeile löschen (%1)"
 #: rkward/dataeditor/twintable.cpp:413
 #, kde-format
 msgid "Inserting clipboard contents..."
-msgstr "Inhalt der Zwischenablage wird eingefügt ..."
+msgstr "Inhalt der Zwischenablage wird eingefügt …"
 
 #: rkward/dialogs/rkerrordialog.cpp:43
 #, kde-format
@@ -1652,7 +1653,7 @@ msgstr ""
 #: rkward/dialogs/rksetupwizard.cpp:133
 #, kde-format
 msgid "<b>Waiting for R backend...</b>"
-msgstr "<b>Es wird auf das R-Backend gewartet ...</b>"
+msgstr "<b>Es wird auf das R-Backend gewartet …</b>"
 
 #: rkward/dialogs/rksetupwizard.cpp:135
 #, kde-format
@@ -2146,7 +2147,7 @@ msgstr ""
 #: rkward/main.cpp:290
 #, kde-format
 msgid "Verbosity of debug messages (0-5)"
-msgstr "Wortfülle der Debugger-Nachricht (0-5)"
+msgstr "Ausführlichkeit der Debugger-Nachrichten (0-5)"
 
 #: rkward/main.cpp:291
 #, kde-format
@@ -2783,12 +2784,12 @@ msgstr "Eltern- (Parent) Objekt wählen"
 #: rkward/misc/rkspecialactions.cpp:20
 #, kde-format
 msgid "Paste special..."
-msgstr "Einfügen Spezial ..."
+msgstr "Spezielles Einfügen …"
 
 #: rkward/misc/rkspecialactions.cpp:64
 #, kde-format
 msgid "Paste Special..."
-msgstr "Einfügen Spezial ..."
+msgstr "Spezielles Einfügen …"
 
 #: rkward/misc/rkspecialactions.cpp:81
 #, kde-format
@@ -3922,10 +3923,10 @@ msgid ""
 "out of open data editors. Quit RKWard after that. Sorry!"
 msgstr ""
 "\n"
-"Das R-Backend wird unmittelbar abgeschaltet. Das bedeutet, dass Sie keine "
-"Funktionen mehr nutzen können, die es voraussetzen. d. h. Sie können fast "
-"nichts tun, auch nicht den Arbeitsbereich speichern (mit etwas Glück hat R "
-"das allerdings bereits getan). Was Sie allerdings tun können, ist geöffnete "
+"Das R-Backend wurde deaktiviert. Das bedeutet, dass Sie keine Funktionen "
+"mehr nutzen können, die es voraussetzen. Sie können also fast nichts mehr "
+"tun, auch nicht den Arbeitsbereich speichern (mit etwas Glück hat R das "
+"allerdings bereits getan). Was Sie allerdings tun können, ist geöffnete "
 "Skript-Dateien oder Ausgaben zu speichern, oder Daten aus bereits geöffneten "
 "Daten-Editoren herauskopieren. Schließen Sie RKWard anschließend."
 
@@ -4072,12 +4073,12 @@ msgstr "Konsole drucken"
 #: rkward/rkconsole.cpp:890
 #, kde-format
 msgid "Import command history..."
-msgstr "Befehlsverlauf importieren ..."
+msgstr "Befehlsverlauf importieren …"
 
 #: rkward/rkconsole.cpp:892
 #, kde-format
 msgid "Export command history..."
-msgstr "Befehlsverlauf exportieren ..."
+msgstr "Befehlsverlauf exportieren …"
 
 #: rkward/rkconsole.cpp:911
 #, kde-format
@@ -4160,7 +4161,7 @@ msgstr ""
 #: rkward/rkward.cpp:316
 #, kde-format
 msgid "Setting up plugins..."
-msgstr "Module einrichten ..."
+msgstr "Module einrichten …"
 
 #: rkward/rkward.cpp:350
 #, kde-format
@@ -4284,18 +4285,17 @@ msgstr ""
 #: rkward/rkward.cpp:494
 #, kde-format
 msgid "Open R Script File..."
-msgstr "R-Skriptdatei öffnen ..."
+msgstr "R-Skriptdatei öffnen …"
 
 #: rkward/rkward.cpp:498
-#, fuzzy, kde-format
-#| msgid "Open R Script File..."
+#, kde-format
 msgid "Open RKWard Output File..."
-msgstr "R-Skriptdatei öffnen ..."
+msgstr "R-Ausgabedatei öffnen …"
 
 #: rkward/rkward.cpp:502
 #, kde-format
 msgid "Open any File..."
-msgstr "Beliebige Datei öffnen ..."
+msgstr "Beliebige Datei öffnen …"
 
 #: rkward/rkward.cpp:507
 #, kde-format
@@ -4318,7 +4318,7 @@ msgstr "Importiert Daten von verschiedenen Dateiformaten"
 #: rkward/rkward.cpp:516
 #, kde-format
 msgid "Open Workspace..."
-msgstr "Arbeitsbereich öffnen ..."
+msgstr "Arbeitsbereich öffnen …"
 
 #: rkward/rkward.cpp:518
 #, kde-format
@@ -4353,7 +4353,7 @@ msgstr "Arbeitsbereich speichern unter"
 #: rkward/rkward.cpp:534
 #, kde-format
 msgid "Saves the actual document as..."
-msgstr "Speichert das aktuelle Dokument als ..."
+msgstr "Speichert das aktuelle Dokument unter …"
 
 #: rkward/rkward.cpp:537
 #, kde-format
@@ -4368,12 +4368,12 @@ msgstr "Alle Befehle unterbrechen"
 #: rkward/rkward.cpp:546
 #, kde-format
 msgid "CC commands to output..."
-msgstr "Befehle in die Standardausgabe kopieren ..."
+msgstr "Befehle in die Ausgabe spiegeln …"
 
 #: rkward/rkward.cpp:550 rkward/rkward.cpp:554
 #, kde-format
 msgid "Manage R packages and plugins..."
-msgstr "R-Pakete und -Module verwalten ..."
+msgstr "R-Pakete und -Module verwalten …"
 
 #: rkward/rkward.cpp:561
 #, kde-format
@@ -4409,17 +4409,17 @@ msgstr "[Für die aktuelle Ansicht sind keine Aktionen verfügbar]"
 #: rkward/rkward.cpp:586
 #, kde-format
 msgid "Open..."
-msgstr "Öffnen ..."
+msgstr "Öffnen …"
 
 #: rkward/rkward.cpp:600
 #, kde-format
 msgid "Create..."
-msgstr "Erstellen ..."
+msgstr "Erstellen …"
 
 #: rkward/rkward.cpp:607
 #, kde-format
 msgid "Save..."
-msgstr "Speichern ..."
+msgstr "Speichern …"
 
 #: rkward/rkward.cpp:629
 #, fuzzy, kde-format
@@ -4484,7 +4484,7 @@ msgstr "R-Backend einrichten"
 #: rkward/rkward.cpp:847
 #, kde-format
 msgid "Exiting..."
-msgstr "Beenden ..."
+msgstr "Beenden …"
 
 #: rkward/rkward.cpp:865
 #, kde-format
@@ -4499,12 +4499,12 @@ msgstr "Geben Sie einen Namen für den Datensatz an"
 #: rkward/rkward.cpp:877
 #, kde-format
 msgid "Opening workspace..."
-msgstr "Arbeitsbereich öffnen ..."
+msgstr "Arbeitsbereich wird geöffnet …"
 
 #: rkward/rkward.cpp:880
 #, kde-format
 msgid "Select workspace to open..."
-msgstr "Wählen Sie den zu ladenden Arbeitsbereich ..."
+msgstr "Wählen Sie den zu öffnenden Arbeitsbereich …"
 
 #: rkward/rkward.cpp:960
 #, kde-format
@@ -4552,10 +4552,9 @@ msgid "Open as text file and force R highlighting"
 msgstr ""
 
 #: rkward/rkward.cpp:1040
-#, fuzzy, kde-format
-#| msgid "Select workspace to open..."
+#, kde-format
 msgid "Select RKWard Output file to open..."
-msgstr "Wählen Sie den zu ladenden Arbeitsbereich ..."
+msgstr "Wählen Sie die zu öffnende RKWard-Ausgabedatei …"
 
 #: rkward/rkward.cpp:1040
 #, fuzzy, kde-format
@@ -6153,7 +6152,7 @@ msgstr "Plot"
 #: rkward/windows/rkcommandeditorwindow.cpp:410
 #, kde-format
 msgid "Disable preview"
-msgstr "Vorschau abschalten"
+msgstr "Vorschau deaktivieren"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:411
 #, kde-format
@@ -6199,12 +6198,12 @@ msgstr ""
 #: rkward/windows/rkcommandeditorwindow.cpp:432
 #, kde-format
 msgid "Save Script..."
-msgstr "Skript speichern ..."
+msgstr "Skript speichern …"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:434
 #, kde-format
 msgid "Save Script As..."
-msgstr "Skript speichern unter ..."
+msgstr "Skript speichern unter …"
 
 #: rkward/windows/rkcommandeditorwindow.cpp:514
 #: rkward/windows/rkcommandeditorwindow.cpp:780
@@ -6432,7 +6431,7 @@ msgstr "Umbenennen"
 #: rkward/windows/rkfilebrowser.cpp:169
 #, kde-format
 msgid "Rename..."
-msgstr "Umbenennen ..."
+msgstr "Umbenennen …"
 
 #: rkward/windows/rkfilebrowser.cpp:169
 #, kde-format
@@ -6501,9 +6500,9 @@ msgid ""
 "loaded, or maybe you mistyped the command. Try using Help->Search R Help for "
 "more options."
 msgstr ""
-"Keine Hilfe gefunden für „%1“. Möglicherweise ist entsprechendes Paket nicht "
-"installiert/geladen, oder vielleicht haben Sie bei dem Befehl vertippt. "
-"Suchen Sie in Hilfe -> Suche in R-Hilfe nach weiteren Optionen."
+"Keine Hilfe für „%1“ gefunden. Möglicherweise ist das entsprechende Paket "
+"nicht installiert/geladen oder Sie haben sich vertippt. Unter "
+"„Hilfe“ → „Suche in R-Hilfe“ finden Sie weitere Optionen."
 
 #: rkward/windows/rkhelpsearchwindow.cpp:160
 #, kde-format
@@ -7114,7 +7113,7 @@ msgstr "Feste Größe 2000x2000 einstellen"
 #: rkward/windows/rkwindowcatcher.cpp:739
 #, kde-format
 msgid "Set specified fixed size..."
-msgstr "Feste Größe einstellen ..."
+msgstr "Feste Größe festlegen …"
 
 #: rkward/windows/rkwindowcatcher.cpp:744
 #, kde-format
@@ -7174,7 +7173,7 @@ msgstr "Zur Ausgabe kopieren"
 #: rkward/windows/rkwindowcatcher.cpp:801
 #, kde-format
 msgid "Store as R object..."
-msgstr "Als R-Objekt speichern ..."
+msgstr "Als R-Objekt speichern …"
 
 #: rkward/windows/rkwindowcatcher.cpp:803
 #, kde-format
@@ -7224,15 +7223,16 @@ msgid ""
 ">Configure RKWard->General.\n"
 "Really edit object?"
 msgstr ""
-"Sie beabsichtigen das Objekt \"%1\" zu ändern, welches sehr groß ist (%2 "
-"Felder). RKWard wurde nicht optimiert um sehr große Objekte im eigenen "
-"Editor zu handhaben. Dies wird viel Speicher benötigen und kann (abhängig "
-"von Ihrem System) zehr langsam sein. Für große Objekte wird empfohlen mit "
+"Sie beabsichtigen das Objekt „%1“ zu ändern, das sehr groß ist (%2 Felder). "
+"RKWard ist nicht dafür optimiert, sehr große Objekte im integrierten Editor "
+"zu verarbeiten. Dies wird viel Arbeitsspeicher benötigen und kann (abhängig "
+"von Ihrem System) sehr langsam sein. Bei großen Objekten wird empfohlen, mit "
 "der Befehlszeile zu arbeiten und die Daten in kleinere Stücke aufzuteilen. "
-"Andererseits, falls Sie genügend Speicher haben oder die Daten recht einfach "
-"sind (numerisch Daten sind einfacher zu handhaben als Faktoren) mag die "
-"Bearbeitung kein Problem sein. Sie können diese Warnung konfigurieren (oder "
-"komplett abschalten) unter Einstellungen -> RKWard einrichten -> Allgemein.\n"
+"Wenn Sie hingegen über ausreichend Arbeitsspeicher verfügen oder die Daten "
+"einfach genug sind (numerische Daten lassen sich leichter verarbeiten als "
+"Faktor-Daten), stellt die Bearbeitung möglicherweise überhaupt kein Problem "
+"dar. Sie können diese Warnung unter „Einstellungen“ -> „RKWard "
+"konfigurieren“ -> „Allgemein“ anpassen (oder ganz deaktivieren).\n"
 "Möchten Sie das Objekt wirklich bearbeiten?"
 
 #: rkward/windows/rkworkplace.cpp:647
