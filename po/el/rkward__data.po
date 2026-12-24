@@ -1,0 +1,989 @@
+# Translation of rkward__data.po into Greek.
+# This file is distributed under the same license as the rkward package.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: rkward\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 20:42+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#. i18n: ectx: <about name="...">
+#: rkward/plugins/data.pluginmap:10
+#, kde-format
+msgid "Data transformation and conversion"
+msgstr "Μετασχηματισμός και μετατροπή δεδομένων"
+
+#. i18n: ectx: <about shortinfo="...">
+#: rkward/plugins/data.pluginmap:10
+#, kde-format
+msgid ""
+"Plugins for transforming, subsetting, recoding, etc. of data. Part of the "
+"official RKWard distribution"
+msgstr ""
+"Πρόσθετα για μετασχηματισμό, επιλογή υποσυνόλων, επανακωδικοποίηση και άλλες "
+"εργασίες σε δεδομένα. Μέρος της επίσημης διανομής του RKWard"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/data.pluginmap:24
+#, kde-format
+msgid "Generate random data"
+msgstr "Δημιουργία τυχαίων δεδομένων"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Sort data) <dialog label="...">
+#: rkward/plugins/data.pluginmap:25 rkward/plugins/data/sort.xml:42
+#, kde-format
+msgid "Sort data"
+msgstr "Ταξινόμηση δεδομένων"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/data.pluginmap:26
+#, kde-format
+msgid "Subset data.frame"
+msgstr "Επιλογή υποσυνόλου πλαισίου δεδομένων"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Loaded from Recode categorical data)
+#. i18n: ectx: (Recode categorical data) <title>
+#. i18n: ectx: (Recode categorical data) <dialog label="...">
+#: rkward/plugins/data.pluginmap:27
+#: rkward/plugins/data/recode_categorical.js:93
+#: rkward/plugins/data/recode_categorical.rkh:8
+#: rkward/plugins/data/recode_categorical.xml:27
+#, kde-format
+msgid "Recode categorical data"
+msgstr "Επανακωδικοποίηση κατηγορικών δεδομένων"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/data.pluginmap:31
+#, kde-format
+msgid "Data"
+msgstr "Δεδομένα"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="...">
+#: rkward/plugins/data/generate_random.xml:19
+#, kde-format
+msgid "Generate random data (normal distribution)"
+msgstr "Δημιουργία τυχαίων δεδομένων (κανονική κατανομή)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:21
+#, kde-format
+msgid "mu (mean)"
+msgstr "μ (μέση τιμή)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:22
+#, kde-format
+msgid "sigma (standard deviation)"
+msgstr "σ (τυπική απόκλιση)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:24
+#, kde-format
+msgid "Length of generated sequence"
+msgstr "Μήκος της παραγόμενης ακολουθίας"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <saveobject label="...">
+#: rkward/plugins/data/generate_random.xml:25
+#, kde-format
+msgid "Save as"
+msgstr "Αποθήκευση ως"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:25
+#, kde-format
+msgctxt "R code comment"
+msgid ""
+"Use as.character() as intermediate data format, to support adding and "
+"dropping levels"
+msgstr ""
+"Ενδιάμεση μετατροπή με as.character() ώστε να είναι δυνατή η προσθήκη και η "
+"αφαίρεση επιπέδων"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:78
+#, kde-format
+msgid "Some input values were specified more than once: "
+msgstr "Ορισμένες τιμές εισόδου ορίστηκαν περισσότερες από μία φορές: "
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:94
+#, kde-format
+msgid "Input variable"
+msgstr "Μεταβλητή εισόδου"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:95
+#, kde-format
+msgid "Output variable"
+msgstr "Μεταβλητή εξόδου"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:96
+#, kde-format
+msgid "Number of differences after recoding"
+msgstr "Πλήθος διαφορών μετά την επανακωδικοποίηση"
+
+#. i18n: ectx: (Recode categorical data) <summary>
+#: rkward/plugins/data/recode_categorical.rkh:11
+#, kde-format
+msgid ""
+"Allows you to recode a vector with categorical data. This plugin also allows "
+"to recode vectors that are coded numerically, but this only makes sense for "
+"numeric vectors with only a limited number of unique values."
+msgstr ""
+"Μπορείτε να επανακωδικοποιήσετε ένα διάνυσμα κατηγορικών δεδομένων. Το "
+"πρόσθετο υποστηρίζει και διανύσματα με αριθμητική κωδικοποίηση, αλλά αυτό "
+"έχει νόημα μόνο αν οι διαφορετικές αριθμητικές τιμές είναι λίγες."
+
+#. i18n: ectx: (Recode categorical data) <usage>
+#: rkward/plugins/data/recode_categorical.rkh:15
+#, kde-format
+msgid ""
+"Select the vector to recode, and where to store the recoded data. Select the "
+"storage mode of the resulting data. Then, on the second tab, specify the "
+"recodings to make."
+msgstr ""
+"Επιλέξτε το διάνυσμα προς επανακωδικοποίηση, πού θα αποθηκευτούν τα νέα "
+"δεδομένα και με ποιον τρόπο. Στη δεύτερη καρτέλα ορίστε τις αντιστοιχίσεις "
+"των τιμών."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Select variable to recode")
+#: rkward/plugins/data/recode_categorical.rkh:21
+#, kde-format
+msgid "Select the vector to recode"
+msgstr "Επιλέξτε διάνυσμα προς επανακωδικοποίηση"
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Save to")
+#: rkward/plugins/data/recode_categorical.rkh:24
+#, kde-format
+msgid ""
+"Select whether to overwrite/replace the input vector with the recoded data, "
+"or save to a different vector."
+msgstr ""
+"Επιλέξτε αν τα νέα δεδομένα θα αντικαταστήσουν το διάνυσμα εισόδου ή θα "
+"αποθηκευτούν σε άλλο διάνυσμα."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Object to save to")
+#: rkward/plugins/data/recode_categorical.rkh:27
+#, kde-format
+msgid "Pick a name (and optionally a container) for the recoded data."
+msgstr ""
+"Επιλέξτε όνομα και, προαιρετικά, περιέκτη για τα επανακωδικοποιημένα "
+"δεδομένα."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Data type after recoding")
+#: rkward/plugins/data/recode_categorical.rkh:30
+#, kde-format
+msgid "Storage mode of the recoded data."
+msgstr "Τρόπος αποθήκευσης των επανακωδικοποιημένων δεδομένων."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/recode_categorical.rkh:33
+#, kde-format
+msgid ""
+"Show a preview of the recoding, as a table with two columns for old and new "
+"values. The preview is limited to the first 500 rows of data, for "
+"performance reasons."
+msgstr ""
+"Προεπισκόπηση της επανακωδικοποίησης σε πίνακα δύο στηλών, με τις παλιές και "
+"τις νέες τιμές. Για λόγους απόδοσης εμφανίζονται μόνο οι πρώτες 500 γραμμές "
+"δεδομένων."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Recodings")
+#: rkward/plugins/data/recode_categorical.rkh:37
+#, kde-format
+msgid ""
+"The upper half of this tab allows you to specify recodings for individual "
+"input values. To add more recodings, click the \"add/+\"-button. To remove "
+"recodings, click the \"remove/x\"-button. For each recoding, select the "
+"following:"
+msgstr ""
+"Στο επάνω μισό της καρτέλας μπορείτε να ορίσετε αντιστοιχίσεις για "
+"μεμονωμένες τιμές εισόδου. Πατήστε «Προσθήκη/+» για να προσθέσετε "
+"αντιστοίχιση ή «Αφαίρεση/x» για να την αφαιρέσετε. Για κάθε αντιστοίχιση "
+"επιλέξτε τα εξής:"
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Old values")
+#: rkward/plugins/data/recode_categorical.rkh:41
+#, kde-format
+msgid ""
+"For each recoding to perform, first select the old value(s) to recode. This "
+"can be either NA/missing, or select non-NA value(s) on the left hand side, "
+"and add them to the values to be recoded by clicking the arrow-button. If "
+"several input values are to be replaced with one output value, you can "
+"select them all at once."
+msgstr ""
+"Για κάθε αντιστοίχιση επιλέξτε πρώτα τις παλιές τιμές που θα "
+"επανακωδικοποιηθούν. Μπορείτε να επιλέξετε NA (ελλείπουσα τιμή) ή να "
+"επιλέξετε τιμές εκτός NA στα αριστερά και να τις προσθέσετε στις τιμές προς "
+"επανακωδικοποίηση με το κουμπί του βέλους. Αν πολλές τιμές εισόδου θα "
+"αντικατασταθούν από την ίδια τιμή εξόδου, μπορείτε να τις επιλέξετε όλες "
+"μαζί."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "New value")
+#: rkward/plugins/data/recode_categorical.rkh:46
+#, kde-format
+msgid ""
+"Enter the new value (or set it to be NA). For factors and character vectors, "
+"values will be quoted, automatically."
+msgstr ""
+"Εισαγάγετε τη νέα τιμή ή ορίστε την ως NA. Για παράγοντες και διανύσματα "
+"χαρακτήρων οι τιμές περικλείονται αυτόματα σε εισαγωγικά."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Any other values")
+#: rkward/plugins/data/recode_categorical.rkh:49
+#, kde-format
+msgid ""
+"Any input values (including NAs) for which no recoding was specified, above, "
+"can either be left unchanged (\"Copy\"), or can be replaced with a specific "
+"value or NA."
+msgstr ""
+"Οι τιμές εισόδου (ακόμη και οι NA) για τις οποίες δεν ορίσατε αντιστοίχιση "
+"παραπάνω μπορούν να παραμείνουν ως έχουν («Αντιγραφή») ή να αντικατασταθούν "
+"με συγκεκριμένη τιμή ή με NA."
+
+#. i18n: ectx: (Recode categorical data) <related>
+#: rkward/plugins/data/recode_categorical.rkh:54
+#, kde-format
+msgid "<link href=\"rkward://rhelp/recode\"/>"
+msgstr "<link href=\"rkward://rhelp/recode\"/>"
+
+#. i18n: ectx: (Recode categorical data) <technical>
+#: rkward/plugins/data/recode_categorical.rkh:61
+#, kde-format
+msgid ""
+"This plugin utilizes the <link href=\"rkward://component/rkward/level_select"
+"\"/> and <link href=\"rkward://component/rkward/multi_input\"/> embeddable "
+"plugins."
+msgstr ""
+"Αυτό το πρόσθετο χρησιμοποιεί τα ενσωματώσιμα πρόσθετα <link href=\"rkward://"
+"component/rkward/level_select\"/> και <link href=\"rkward://component/rkward/"
+"multi_input\"/>."
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="...">
+#: rkward/plugins/data/recode_categorical.xml:28
+#, kde-format
+msgid "Input and output variables"
+msgstr "Μεταβλητές εισόδου και εξόδου"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <varslot label="...">
+#: rkward/plugins/data/recode_categorical.xml:30
+#, kde-format
+msgid "Select variable to recode"
+msgstr "Επιλογή μεταβλητής προς επανακωδικοποίηση"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:32
+#: rkward/plugins/data/sort.xml:55
+#, kde-format
+msgid "Save to"
+msgstr "Αποθήκευση σε"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="Save to"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:33
+#: rkward/plugins/data/sort.xml:56
+#, kde-format
+msgid "Same object"
+msgstr "Ίδιο αντικείμενο"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:34
+#, kde-format
+msgid "Other:"
+msgstr "Άλλο:"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <saveobject label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <saveobject label="...">
+#: rkward/plugins/data/recode_categorical.xml:36
+#: rkward/plugins/data/sort.xml:59
+#, kde-format
+msgid "Object to save to"
+msgstr "Αντικείμενο προορισμού"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="...">
+#: rkward/plugins/data/recode_categorical.xml:38
+#, kde-format
+msgid "Data type after recoding"
+msgstr "Τύπος δεδομένων μετά την επανακωδικοποίηση"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:39
+#, kde-format
+msgid "Character"
+msgstr "Χαρακτήρας"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:40
+#, kde-format
+msgid "Factor"
+msgstr "Παράγοντας"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:41
+#, kde-format
+msgid "Numeric"
+msgstr "Αριθμητικό"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:42
+#, kde-format
+msgid "Logical"
+msgstr "Λογικές"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <preview label="...">
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <preview label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <preview label="...">
+#: rkward/plugins/data/recode_categorical.xml:45
+#: rkward/plugins/data/sort.xml:62 rkward/plugins/data/subset_dataframe.xml:134
+#, kde-format
+msgid "Preview"
+msgstr "Προεπισκόπηση"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="...">
+#: rkward/plugins/data/recode_categorical.xml:47
+#, kde-format
+msgid "Values"
+msgstr "Τιμές"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="...">
+#: rkward/plugins/data/recode_categorical.xml:49
+#, kde-format
+msgid "Recodings"
+msgstr "Αντιστοιχίσεις"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <optioncolumn label="...">
+#: rkward/plugins/data/recode_categorical.xml:68
+#, kde-format
+msgid "Old value(s)"
+msgstr "Παλιά τιμή ή τιμές"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <optioncolumn label="...">
+#: rkward/plugins/data/recode_categorical.xml:72
+#, kde-format
+msgid "New value(s)"
+msgstr "Νέα τιμή ή τιμές"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:80
+#, kde-format
+msgid "Old values"
+msgstr "Παλιές τιμές"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="Old values"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="New value"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:81
+#: rkward/plugins/data/recode_categorical.xml:91
+#: rkward/plugins/data/recode_categorical.xml:104
+#, kde-format
+msgid "NA"
+msgstr "NA"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="Old values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:82
+#, kde-format
+msgid "Select value(s):"
+msgstr "Επιλογή τιμών:"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:90
+#, kde-format
+msgid "New value"
+msgstr "Νέα τιμή"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="New value"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:92
+#, kde-format
+msgid "Value:"
+msgstr "Τιμή:"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <text>
+#: rkward/plugins/data/recode_categorical.xml:95
+#, kde-format
+msgid "(Value will be quoted, automatically)"
+msgstr "(Η τιμή θα μπει αυτόματα σε εισαγωγικά)"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:102
+#, kde-format
+msgid "Any other values"
+msgstr "Όλες οι άλλες τιμές"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:103
+#, kde-format
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:105
+#, kde-format
+msgid "Custom value:"
+msgstr "Προσαρμοσμένη τιμή:"
+
+#. i18n: ectx: (Loaded from Sort data) <summary>
+#: rkward/plugins/data/sort.rkh:8
+#, kde-format
+msgid "Sort data. Currently data.frames, or individual vectors can be sorted."
+msgstr ""
+"Ταξινόμηση δεδομένων. Προς το παρόν υποστηρίζεται η ταξινόμηση πλαισίων "
+"δεδομένων (data.frames) και μεμονωμένων διανυσμάτων."
+
+#. i18n: ectx: (Loaded from Sort data) <usage>
+#: rkward/plugins/data/sort.rkh:11
+#, kde-format
+msgid ""
+"Select the object to be sorted. For data.frames, also specify the column to "
+"sort by. By default the object to be sorted is replaced with the sorted "
+"variant, but you can also specify to save to a separate object."
+msgstr ""
+"Επιλέξτε το αντικείμενο προς ταξινόμηση. Για πλαίσια δεδομένων (data.frames) "
+"ορίστε επίσης τη στήλη ταξινόμησης. Από προεπιλογή το ταξινομημένο "
+"αντικείμενο αντικαθιστά το αρχικό, αλλά μπορείτε να το αποθηκεύσετε και "
+"χωριστά."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Object to be sorted")
+#: rkward/plugins/data/sort.rkh:17
+#, kde-format
+msgid ""
+"The object to sort. If a data.frame editor window is currently active, the "
+"corresponding object name will be filled in as a default."
+msgstr ""
+"Το αντικείμενο προς ταξινόμηση. Αν είναι ενεργό ένα παράθυρο επεξεργασίας "
+"data.frame, συμπληρώνεται από προεπιλογή το όνομα του αντίστοιχου "
+"αντικειμένου."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort by")
+#: rkward/plugins/data/sort.rkh:18
+#, kde-format
+msgid "Only for data.frame objects. Select the column(s) to sort by."
+msgstr ""
+"Μόνο για αντικείμενα data.frame. Επιλέξτε τις στήλες βάσει των οποίων θα "
+"γίνει η ταξινόμηση."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Save to")
+#: rkward/plugins/data/sort.rkh:19
+#, kde-format
+msgid ""
+"Choose \"Same object\" (the default) to replace the object to be sorted with "
+"the sorted variant. If, instead, you want to keep the unsorted object, "
+"choose \"Another object\" to save the sorted object, separately."
+msgstr ""
+"Επιλέξτε «Ίδιο αντικείμενο» (προεπιλογή) για να αντικατασταθεί το αρχικό "
+"αντικείμενο από το ταξινομημένο. Για να διατηρήσετε και το αρχικό "
+"αντικείμενο, επιλέξτε «Άλλο αντικείμενο» και αποθηκεύστε το ταξινομημένο "
+"χωριστά."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Object to save to")
+#: rkward/plugins/data/sort.rkh:20
+#, kde-format
+msgid ""
+"Only, if you selected \"Another object\", above: Specify the object to save "
+"to."
+msgstr ""
+"Μόνο αν επιλέξατε «Άλλο αντικείμενο» παραπάνω, καθορίστε το αντικείμενο "
+"προορισμού."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/sort.rkh:21
+#, kde-format
+msgid ""
+"Show a preview of the sorted data. The preview is limited to 200 rows and 50 "
+"columns of data, for performance reasons."
+msgstr ""
+"Προεπισκόπηση των ταξινομημένων δεδομένων. Για λόγους απόδοσης εμφανίζονται "
+"έως 200 γραμμές και 50 στήλες."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort order")
+#: rkward/plugins/data/sort.rkh:24
+#, kde-format
+msgid "Sort in ascending or descending order."
+msgstr "Ταξινόμηση σε αύξουσα ή φθίνουσα σειρά."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort mode")
+#: rkward/plugins/data/sort.rkh:25
+#, kde-format
+msgid ""
+"Allows to apply conversions, which may affect sort order (when sorting data."
+"frames, this option is available for each column to sort by)."
+msgstr ""
+"Επιτρέπει την εφαρμογή μετατροπών που ενδέχεται να επηρεάσουν τη σειρά "
+"ταξινόμησης. Κατά την ταξινόμηση πλαισίων δεδομένων (data.frames), η επιλογή "
+"διατίθεται για κάθε στήλη βάσει της οποίας γίνεται η ταξινόμηση."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Order")
+#: rkward/plugins/data/sort.rkh:26
+#, kde-format
+msgid ""
+"When sorting data.frames, this option allows to reverse the global sort "
+"order for individual columns."
+msgstr ""
+"Κατά την ταξινόμηση πλαισίων δεδομένων (data.frames), αυτή η επιλογή "
+"επιτρέπει την αντιστροφή της γενικής σειράς ταξινόμησης για μεμονωμένες "
+"στήλες."
+
+#. i18n: ectx: (Loaded from Sort data) <related>
+#: rkward/plugins/data/sort.rkh:28
+#, kde-format
+msgid "<link href=\"rkward://rhelp/order\"/>"
+msgstr "<link href=\"rkward://rhelp/order\"/>"
+
+#. i18n: ectx: (Sort data)
+#: rkward/plugins/data/sort.xml:36
+#, kde-format
+msgid "Sorting this type of object is not supported in this plugin"
+msgstr ""
+"Το πρόσθετο δεν υποστηρίζει την ταξινόμηση αυτού του τύπου αντικειμένου"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="...">
+#: rkward/plugins/data/sort.xml:44
+#, kde-format
+msgid "Basic settings"
+msgstr "Βασικές ρυθμίσεις"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <varslot label="...">
+#: rkward/plugins/data/sort.xml:48
+#, kde-format
+msgid "Object to be sorted"
+msgstr "Αντικείμενο προς ταξινόμηση"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <varslot label="...">
+#: rkward/plugins/data/sort.xml:51
+#, kde-format
+msgid "Sort by"
+msgstr "Ταξινόμηση κατά"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/sort.xml:57
+#, kde-format
+msgid "Another object"
+msgstr "Άλλο αντικείμενο"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="...">
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="...">
+#: rkward/plugins/data/sort.xml:64 rkward/plugins/data/sort.xml:65
+#, kde-format
+msgid "Sort order"
+msgstr "Σειρά ταξινόμησης"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="Sort order"> <option label="...">
+#: rkward/plugins/data/sort.xml:66
+#, kde-format
+msgid "Ascending"
+msgstr "Αύξουσα"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="Sort order"> <option label="...">
+#: rkward/plugins/data/sort.xml:67
+#, kde-format
+msgid "Descending"
+msgstr "Φθίνουσα"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="...">
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:70 rkward/plugins/data/sort.xml:97
+#, kde-format
+msgid "Sort mode"
+msgstr "Τρόπος ταξινόμησης"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:71
+#, kde-format
+msgid "Sort as is"
+msgstr "Ταξινόμηση χωρίς μετατροπή"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:72
+#, kde-format
+msgid "Sort as character"
+msgstr "Ταξινόμηση ως χαρακτήρων"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:73
+#, kde-format
+msgid "Sort as number"
+msgstr "Ταξινόμηση ως αριθμών"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:74
+#, kde-format
+msgid "Sort by custom function:"
+msgstr "Ταξινόμηση με προσαρμοσμένη συνάρτηση:"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <input label="...">
+#: rkward/plugins/data/sort.xml:76
+#, kde-format
+msgid "Function(_X_) to use for sorting"
+msgstr "Συνάρτηση Function(_X_) για την ταξινόμηση"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <checkbox label="...">
+#: rkward/plugins/data/sort.xml:90
+#, kde-format
+msgid "Reverse sort order"
+msgstr "Αντιστροφή σειράς ταξινόμησης"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:94
+#, kde-format
+msgid "Object"
+msgstr "Αντικείμενο"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:95
+#, kde-format
+msgid "Order"
+msgstr "Σειρά"
+
+#. i18n: ectx: (subset_dataframe) <title>
+#: rkward/plugins/data/subset_dataframe.rkh:10
+#, kde-format
+msgid "subset_dataframe"
+msgstr "subset_dataframe"
+
+#. i18n: ectx: (subset_dataframe) <summary>
+#: rkward/plugins/data/subset_dataframe.rkh:13
+#, kde-format
+msgid "Select a subset of rows and / or columns of a data.frame"
+msgstr ""
+"Επιλογή υποσυνόλου γραμμών ή στηλών ή και των δύο από ένα πλαίσιο δεδομένων "
+"(data.frame)"
+
+#. i18n: ectx: (subset_dataframe) <usage>
+#: rkward/plugins/data/subset_dataframe.rkh:16
+#, kde-format
+msgid ""
+"Select the data.frame to subset. Then specify rules to filter by rows / "
+"cases, and / or columns. A data.frame containing only the specified subset "
+"is saved to your workspace."
+msgstr ""
+"Επιλέξτε το πλαίσιο δεδομένων (data.frame) από το οποίο θα πάρετε υποσύνολο. "
+"Ορίστε κανόνες φιλτραρίσματος για γραμμές (παρατηρήσεις), στήλες ή και τα "
+"δύο. Στον χώρο εργασίας σας αποθηκεύεται ένα data.frame που περιέχει μόνο το "
+"υποσύνολο που ορίσατε."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Data (data.frame)")
+#: rkward/plugins/data/subset_dataframe.rkh:23
+#, kde-format
+msgid "Select the data.frame to subset."
+msgstr ""
+"Επιλέξτε το πλαίσιο δεδομένων (data.frame) από το οποίο θα πάρετε υποσύνολο."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/subset_dataframe.rkh:26
+#, kde-format
+msgid ""
+"Preview the resulting subset. Note that the preview is limited to the first "
+"500 rows and 100 columns, for performance reasons."
+msgstr ""
+"Προεπισκόπηση του υποσυνόλου που προκύπτει. Για λόγους απόδοσης εμφανίζονται "
+"μόνο οι πρώτες 500 γραμμές και 100 στήλες."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Filter by variable")
+#: rkward/plugins/data/subset_dataframe.rkh:30
+#, kde-format
+msgid ""
+"Select a column of the data.frame specifying the condition to filter cases "
+"on. Leave empty, if you do not want to filter on a column."
+msgstr ""
+"Επιλέξτε τη στήλη του data.frame στην οποία θα βασιστεί η συνθήκη "
+"φιλτραρίσματος των παρατηρήσεων. Αφήστε το πεδίο κενό αν δεν θέλετε φίλτρο "
+"βάσει στήλης."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Keep cases matching rule")
+#: rkward/plugins/data/subset_dataframe.rkh:33
+#, kde-format
+msgid ""
+"Select the type of condition. Note that depending on the type of the filter "
+"variable, different options are available"
+msgstr ""
+"Επιλέξτε τον τύπο συνθήκης. Οι διαθέσιμες επιλογές εξαρτώνται από τον τύπο "
+"της μεταβλητής φίλτρου"
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Value (pasted as-is, use proper quoting!)")
+#: rkward/plugins/data/subset_dataframe.rkh:36
+#, kde-format
+msgid ""
+"The value to compare against (for condition types equal / not equal, and one "
+"of / not one of). Note that this will be pasted as R code, verbatim. This "
+"means, you can specify any valid R expression, including the name of another "
+"column of the data.frame. However, if you want to compare to fixed strings, "
+"you will have to make sure to quote these. E.g. 'c (\"City A\", \"City B\")'."
+msgstr ""
+"Η τιμή σύγκρισης (για συνθήκες ισότητας, ανισότητας, συμμετοχής ή μη σε "
+"σύνολο). Το περιεχόμενο επικολλάται αυτούσιο ως κώδικας R. Μπορείτε να "
+"δώσετε οποιαδήποτε έγκυρη έκφραση της R, ακόμη και το όνομα άλλης στήλης του "
+"data.frame. Για σύγκριση με σταθερές συμβολοσειρές περικλείστε τες σε "
+"εισαγωγικά, π.χ. 'c (\"City A\", \"City B\")'."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Minimum (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:39
+#, kde-format
+msgid ""
+"For comparing against ranges (condition types in between / not in between), "
+"minimum and / or maximum values can be specified. If either is omitted, only "
+"the other is checked (i.e. greater / smaller than). Note that this will be "
+"pasted as R code, verbatim. This means, you can specify any valid R "
+"expression, including the name of another column of the data.frame."
+msgstr ""
+"Για σύγκριση με διάστημα τιμών (εντός ή εκτός διαστήματος) μπορείτε να "
+"ορίσετε ελάχιστη τιμή, μέγιστη τιμή ή και τις δύο. Αν παραλείψετε το ένα "
+"όριο, ελέγχεται μόνο το άλλο (μεγαλύτερο ή μικρότερο από). Το περιεχόμενο "
+"επικολλάται αυτούσιο ως κώδικας R. Μπορείτε να δώσετε οποιαδήποτε έγκυρη "
+"έκφραση της R, ακόμη και το όνομα άλλης στήλης του data.frame."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Included (>=)")
+#: rkward/plugins/data/subset_dataframe.rkh:42
+#, kde-format
+msgid ""
+"Whether the minimum value is contained in the range to check against (i.e. "
+"compare 'larger or equal (&gt;=)')."
+msgstr ""
+"Αν το διάστημα περιλαμβάνει την ελάχιστη τιμή (σύγκριση «μεγαλύτερο ή ίσο με "
+"(&gt;=)»)."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Maximum (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:45
+#, kde-format
+msgid "See above. Maximum value."
+msgstr "Όπως παραπάνω, για τη μέγιστη τιμή."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Included (<=)")
+#: rkward/plugins/data/subset_dataframe.rkh:48
+#, kde-format
+msgid ""
+"Whether the maximum value is contained in the range to check against (i.e. "
+"compare 'smaller or equal (&lt;=)')."
+msgstr ""
+"Αν το διάστημα περιλαμβάνει τη μέγιστη τιμή (σύγκριση «μικρότερο ή ίσο με "
+"(&lt;=)»)."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Expression (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:52
+#, kde-format
+msgid ""
+"You can also filter rows / cases by a custom R expression. If using this in "
+"combination with filtering by a column (see above), both conditions are "
+"combined by logical 'and' (&amp;). Leave empty, if you do not want to filter "
+"on a custom expression."
+msgstr ""
+"Μπορείτε επίσης να φιλτράρετε γραμμές (παρατηρήσεις) με δική σας έκφραση της "
+"R. Αν χρησιμοποιείτε και φίλτρο βάσει στήλης (δείτε παραπάνω), οι δύο "
+"συνθήκες συνδυάζονται με λογικό «και» (&amp;). Αφήστε το πεδίο κενό αν δεν "
+"θέλετε φίλτρο βάσει έκφρασης."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Only use a subset of variables")
+#: rkward/plugins/data/subset_dataframe.rkh:56
+#, kde-format
+msgid ""
+"Check this, if you want to remove some columns from the resulting data."
+"frame. Otherwise, all columns will be included."
+msgstr ""
+"Επιλέξτε το πλαίσιο για να αφαιρέσετε στήλες από το data.frame που θα "
+"προκύψει. Διαφορετικά θα συμπεριληφθούν όλες οι στήλες."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Selected variables")
+#: rkward/plugins/data/subset_dataframe.rkh:59
+#, kde-format
+msgid "Variables to include in the resulting data.frame"
+msgstr "Μεταβλητές που θα περιληφθούν στο τελικό data.frame"
+
+#. i18n: ectx: (subset_dataframe) <related>
+#: rkward/plugins/data/subset_dataframe.rkh:63
+#, kde-format
+msgid "<link href=\"rkward://rhelp/subset\"/>"
+msgstr "<link href=\"rkward://rhelp/subset\"/>"
+
+#. i18n: ectx: (Subset of data) <dialog label="...">
+#: rkward/plugins/data/subset_dataframe.xml:73
+#, kde-format
+msgid "Subset of data"
+msgstr "Υποσύνολο δεδομένων"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <varselector label="...">
+#: rkward/plugins/data/subset_dataframe.xml:75
+#, kde-format
+msgid "Select data"
+msgstr "Επιλογή δεδομένων"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:77
+#, kde-format
+msgid "Data (data.frame)"
+msgstr "Δεδομένα (data.frame)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="...">
+#: rkward/plugins/data/subset_dataframe.xml:79
+#, kde-format
+msgid "Filter cases"
+msgstr "Φιλτράρισμα παρατηρήσεων"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:81
+#, kde-format
+msgid "Filter rows by variable"
+msgstr "Φιλτράρισμα γραμμών βάσει μεταβλητής"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:82
+#, kde-format
+msgid "Filter by variable"
+msgstr "Φιλτράρισμα βάσει μεταβλητής"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <dropdown label="...">
+#: rkward/plugins/data/subset_dataframe.xml:83
+#: rkward/plugins/data/subset_dataframe.xml:91
+#: rkward/plugins/data/subset_dataframe.xml:96
+#: rkward/plugins/data/subset_dataframe.xml:100
+#, kde-format
+msgid "Keep cases matching rule"
+msgstr "Διατήρηση παρατηρήσεων που ικανοποιούν τον κανόνα"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:84
+#: rkward/plugins/data/subset_dataframe.xml:92
+#, no-c-format, kde-format
+msgid "is one of (%in%)"
+msgstr "είναι μία από τις τιμές (%in%)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:85
+#: rkward/plugins/data/subset_dataframe.xml:93
+#, no-c-format, kde-format
+msgid "is not one of (!%in%)"
+msgstr "δεν είναι καμία από τις τιμές (!%in%)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:86
+#: rkward/plugins/data/subset_dataframe.xml:94
+#: rkward/plugins/data/subset_dataframe.xml:101
+#, kde-format
+msgid "is equal (==)"
+msgstr "ισούται με (==)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:87
+#: rkward/plugins/data/subset_dataframe.xml:102
+#, kde-format
+msgid "is not equal (!=)"
+msgstr "δεν ισούται με (!=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:88
+#: rkward/plugins/data/subset_dataframe.xml:103
+#, kde-format
+msgid "is in between"
+msgstr "είναι εντός διαστήματος"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:89
+#: rkward/plugins/data/subset_dataframe.xml:104
+#, kde-format
+msgid "is not between"
+msgstr "είναι εκτός διαστήματος"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:97
+#, kde-format
+msgid "is TRUE"
+msgstr "είναι TRUE"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:98
+#, kde-format
+msgid "is FALSE"
+msgstr "είναι FALSE"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:106
+#, kde-format
+msgid "Value (pasted as-is, use proper quoting!)"
+msgstr "Τιμή (επικολλάται αυτούσια, προσέξτε τα εισαγωγικά!)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:109
+#, kde-format
+msgid "Minimum (or empty)"
+msgstr "Ελάχιστο (ή κενό)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <checkbox label="...">
+#: rkward/plugins/data/subset_dataframe.xml:110
+#, kde-format
+msgid "Included (>=)"
+msgstr "Περιλαμβάνεται (>=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:113
+#, kde-format
+msgid "Maximum (or empty)"
+msgstr "Μέγιστο (ή κενό)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <checkbox label="...">
+#: rkward/plugins/data/subset_dataframe.xml:114
+#, kde-format
+msgid "Included (<=)"
+msgstr "Περιλαμβάνεται (<=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:118
+#, kde-format
+msgid "Filter rows by expression"
+msgstr "Φιλτράρισμα γραμμών βάσει έκφρασης"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by expression"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:119
+#, kde-format
+msgid "Expression (or empty)"
+msgstr "Έκφραση (ή κενό)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="...">
+#: rkward/plugins/data/subset_dataframe.xml:124
+#, kde-format
+msgid "Filter columns"
+msgstr "Φιλτράρισμα στηλών"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter columns"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:126
+#, kde-format
+msgid "Only use a subset of variables"
+msgstr "Χρήση μόνο υποσυνόλου μεταβλητών"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter columns"> <frame label="Only use a subset of variables"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:127
+#, kde-format
+msgid "Selected variables"
+msgstr "Επιλεγμένες μεταβλητές"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <saveobject label="...">
+#: rkward/plugins/data/subset_dataframe.xml:133
+#, kde-format
+msgid "Save results to workspace"
+msgstr "Αποθήκευση αποτελεσμάτων στον χώρο εργασίας"
+
+#. i18n: ectx: <snippets> <snippet> <author name="...">
+#: rkward/plugins/pluginmap_meta.inc:9
+#, kde-format
+msgctxt "Author name"
+msgid "RKWard Team"
+msgstr "Ομάδα του RKWard"

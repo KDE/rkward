@@ -1,0 +1,3059 @@
+# Translation of rkward__embedded.po into Greek.
+# This file is distributed under the same license as the rkward package.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: rkward\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 23:02+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#. i18n: ectx: (Level selector) <dialog label="...">
+#: rkward/plugins/distributions/../data/level_select.xml:59
+#: rkward/plugins/distributions/../data/multi_input.xml:99
+#, kde-format
+msgid "Level selector"
+msgstr "Επιλογέας επιπέδων"
+
+#. i18n: ectx: (Level selector) <dialog label="Level selector"> <text>
+#: rkward/plugins/distributions/../data/level_select.xml:61
+#, kde-format
+msgid "Note: Some values were cut off."
+msgstr "Σημείωση: Ορισμένες τιμές αποκόπηκαν."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <summary>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:8
+#, kde-format
+msgid ""
+"Generic plugin to limit a single numeric vector to the n largest / smallest "
+"values. This plugin is designed to be embedded into other plugins."
+msgstr ""
+"Πρόσθετο γενικής χρήσης για τον περιορισμό ενός αριθμητικού διανύσματος στις "
+"n μεγαλύτερες ή μικρότερες τιμές του."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <usage>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:12
+#, kde-format
+msgid ""
+"Specify the desired length cutoff and sorting. Note that the result is "
+"always sorted, with the sum of remainder values appended at the end."
+msgstr ""
+"Καθορίστε το επιθυμητό όριο μήκους και την ταξινόμηση. Το αποτέλεσμα είναι "
+"πάντα ταξινομημένο και στο τέλος του προστίθεται το άθροισμα των υπόλοιπων "
+"τιμών."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Limit")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:17
+#, kde-format
+msgid ""
+"Maximum number of regular groups to display. One additional group \"others\" "
+"will be displayed, if appropriate."
+msgstr ""
+"Μέγιστο πλήθος κανονικών ομάδων που θα εμφανιστούν. Αν χρειάζεται, θα "
+"εμφανιστεί και μία επιπλέον ομάδα «Λοιπά»."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Sorting")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:18
+#, kde-format
+msgid ""
+"Should the largest or the lowest values be kept? For most purposes, you will "
+"want to keep the largest values."
+msgstr ""
+"Να διατηρηθούν οι μεγαλύτερες ή οι μικρότερες τιμές; Στις περισσότερες "
+"περιπτώσεις είναι προτιμότερο να διατηρήσετε τις μεγαλύτερες."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Add remainder category")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:19
+#, kde-format
+msgid ""
+"Should a category be added for the remaining value (those which have been "
+"cut off)? Note: This will always be appended to the end of the vector."
+msgstr ""
+"Να προστεθεί κατηγορία για τις υπόλοιπες τιμές (όσες αποκόπηκαν); Η "
+"κατηγορία αυτή προστίθεται πάντα στο τέλος του διανύσματος."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Statistic")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:20
+#, kde-format
+msgid "Statistic to use for summarizing the cut off values."
+msgstr "Στατιστικό μέτρο για τη σύνοψη των τιμών που αποκόπηκαν."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Custom statistic (as function of x)")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:21
+#, kde-format
+msgid ""
+"If you chose to use a custom statistic for summarizing the cut off values, "
+"specify it, here, as a function of <em>x</em>."
+msgstr ""
+"Αν επιλέξατε προσαρμοσμένο στατιστικό μέτρο για τη σύνοψη των τιμών που "
+"αποκόπηκαν, ορίστε το εδώ ως συνάρτηση του <em>x</em>."
+
+#. i18n: ectx: (Loaded from Limit Vector Length) <settings> <setting> (refers to element labelled "Remainder category label")
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:22
+#, kde-format
+msgid ""
+"Label to use for the \"others\" category. Note: If your data is not labeled, "
+"emptying this field will sometimes be preferable."
+msgstr ""
+"Ετικέτα για την κατηγορία «Λοιπά». Σημείωση: Αν τα δεδομένα σας δεν έχουν "
+"ετικέτες, ίσως είναι προτιμότερο να αφήσετε το πεδίο κενό."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"General users may skip this section of help, this is primarily for "
+"developers."
+msgstr ""
+"Αυτή η ενότητα της βοήθειας απευθύνεται κυρίως σε προγραμματιστές. Οι "
+"υπόλοιποι χρήστες μπορούν να την παραλείψουν."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid "The generated code is available from <i>code.calculate</i>."
+msgstr "Ο παραγόμενος κώδικας είναι διαθέσιμος μέσω της <i>code.calculate</i>."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#, kde-format
+msgid ""
+"The following external properties are provided for use in the embedding "
+"plugin."
+msgstr ""
+"Οι παρακάτω εξωτερικές ιδιότητες διατίθενται στο πρόσθετο που ενσωματώνει "
+"αυτό το πρόσθετο."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#, kde-format
+msgid ""
+"<i>invar</i>: Symbol name of the input variable to be limited. Defaults to "
+"'x'."
+msgstr ""
+"<i>invar</i>: Το συμβολικό όνομα της μεταβλητής εισόδου της οποίας θα "
+"περιοριστεί το μήκος. Η προεπιλογή είναι «x»."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#, kde-format
+msgid ""
+"<i>outvar</i>: Symbol name to use for the output variable (the limited "
+"vector). May be identical to <i>invar</i>. Defaults to 'x'."
+msgstr ""
+"<i>outvar</i>: Το συμβολικό όνομα της μεταβλητής εξόδου (του διανύσματος "
+"περιορισμένου μήκους). Μπορεί να είναι ίδιο με το <i>invar</i>. Η προεπιλογή "
+"είναι «x»."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Limit Vector Length) <technical>
+#: rkward/plugins/distributions/../data/limit_vector_length.rkh:25
+#, kde-format
+msgid ""
+"<i>parameters</i>: This property will be set to a string describing the "
+"limitation options, suitable for pasting into the <i>parameters</i> argument "
+"of <b>rk.header()</b>."
+msgstr ""
+"<i>parameters</i>: Η ιδιότητα αυτή παίρνει ως τιμή μια συμβολοσειρά που "
+"περιγράφει τις επιλογές περιορισμού και μπορεί να επικολληθεί στο όρισμα "
+"<i>parameters</i> της <b>rk.header()</b>."
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Limit Vector Length) <dialog label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:26
+#: rkward/plugins/distributions/../embedded.pluginmap:29
+#, kde-format
+msgid "Limit Vector Length"
+msgstr "Περιορισμός μήκους διανύσματος"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <spinbox label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:28
+#, kde-format
+msgid "Limit"
+msgstr "Περιορισμός"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <radio label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:29
+#, kde-format
+msgid "Sorting"
+msgstr "Ταξινόμηση"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <radio label="Sorting"> <option label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:30
+#, kde-format
+msgid "Keep smallest values"
+msgstr "Διατήρηση μικρότερων τιμών"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <radio label="Sorting"> <option label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:31
+#, kde-format
+msgid "Keep largest values"
+msgstr "Διατήρηση μεγαλύτερων τιμών"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:34
+#, kde-format
+msgid "Add remainder category"
+msgstr "Προσθήκη κατηγορίας για τις υπόλοιπες τιμές"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <radio label="...">
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <radio label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:35
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:51
+#, kde-format
+msgid "Statistic"
+msgstr "Στατιστικό μέτρο"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <radio label="Statistic"> <option label="...">
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <radio label="Statistic"> <option label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:36
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:53
+#, kde-format
+msgid "Sum"
+msgstr "Άθροισμα"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <radio label="Statistic"> <option label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:37
+#, kde-format
+msgid "Mean"
+msgstr "Μέσος όρος"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <radio label="Statistic"> <option label="...">
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <radio label="Statistic"> <option label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:38
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:54
+#, kde-format
+msgid "Other:"
+msgstr "Άλλο:"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <input label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:40
+#, kde-format
+msgid "Custom statistic (as function of x)"
+msgstr "Προσαρμοσμένο στατιστικό μέτρο (ως συνάρτηση του x)"
+
+#. i18n: ectx: (Limit Vector Length) <dialog label="Limit Vector Length"> <frame label="Add remainder category"> <input label="...">
+#: rkward/plugins/distributions/../data/limit_vector_length.xml:42
+#, kde-format
+msgid "Remainder category label"
+msgstr "Ετικέτα κατηγορίας υπόλοιπων τιμών"
+
+#. i18n: ectx: (Level selector) <dialog label="Level selector"> <radio label=""> <option label="...">
+#: rkward/plugins/distributions/../data/multi_input.xml:101
+#, kde-format
+msgid "FALSE"
+msgstr "FALSE"
+
+#. i18n: ectx: (Level selector) <dialog label="Level selector"> <radio label=""> <option label="...">
+#: rkward/plugins/distributions/../data/multi_input.xml:102
+#, kde-format
+msgid "TRUE"
+msgstr "TRUE"
+
+#. i18n: ectx: (Loaded from Tabulate) <summary>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:8
+#, kde-format
+msgid ""
+"Generic tabulation plugin (single outcome vector). This plugin is designed "
+"to be embedded into other plugins."
+msgstr ""
+"Πρόσθετο γενικής χρήσης για δημιουργία πινάκων (ένα διάνυσμα απόκρισης). "
+"Έχει σχεδιαστεί για ενσωμάτωση σε άλλα πρόσθετα."
+
+#. i18n: ectx: (Loaded from Tabulate) <usage>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:12
+#, kde-format
+msgid ""
+"Allows to tabulate frequencies, or aggregate a single variable, by the "
+"levels of one or more grouping variables."
+msgstr ""
+"Επιτρέπει τη δημιουργία πίνακα συχνοτήτων ή τη σύνοψη μίας μεταβλητής ανά "
+"επίπεδο μίας ή περισσότερων μεταβλητών ομαδοποίησης."
+
+#. i18n: ectx: (Loaded from Tabulate) <settings> <setting> (refers to element labelled "Grouping factors")
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:17
+#, kde-format
+msgid ""
+"Select the grouping variables. Often, these will be factors. The levels of "
+"each grouping variable will be crossed."
+msgstr ""
+"Επιλέξτε τις μεταβλητές ομαδοποίησης. Συχνά πρόκειται για παράγοντες. Θα "
+"σχηματιστούν όλοι οι συνδυασμοί των επιπέδων τους."
+
+#. i18n: ectx: (Loaded from Tabulate) <settings> <setting> (refers to element labelled "Statistic")
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:18
+#, kde-format
+msgid ""
+"Type of tabulation / statistic to compute. This can be frequency of "
+"occurrence, or a function of a separate vector."
+msgstr ""
+"Τύπος πίνακα ή στατιστικό μέτρο που θα υπολογιστεί. Μπορεί να είναι η "
+"συχνότητα εμφάνισης ή μια συνάρτηση χωριστού διανύσματος."
+
+#. i18n: ectx: (Loaded from Tabulate) <settings> <setting> (refers to element labelled "Values")
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:19
+#, kde-format
+msgid ""
+"When computing a statistic other than frequency, specify the vector "
+"containing the underlying data, here."
+msgstr ""
+"Αν υπολογίζετε στατιστικό μέτρο διαφορετικό από τη συχνότητα, ορίστε εδώ το "
+"διάνυσμα με τα δεδομένα του υπολογισμού."
+
+#. i18n: ectx: (Loaded from Tabulate) <settings> <setting> (refers to element labelled "Custom statistic")
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:20
+#, kde-format
+msgid ""
+"When the statistic is set to \"Other:\", this allows you to specify an "
+"arbitrary function to compute the statistic. The function may take a vector "
+"(a sub-group of the variable selected above) as parameter \"x\", and must "
+"return a single numeric value. Typical examples are \"mean(x)\" or \"sd(x)\"."
+msgstr ""
+"Αν ως στατιστικό μέτρο επιλέξετε «Άλλο:», μπορείτε εδώ να ορίσετε "
+"οποιαδήποτε συνάρτηση για τον υπολογισμό του. Η συνάρτηση μπορεί να δέχεται "
+"ως παράμετρο «x» ένα διάνυσμα (μια υποομάδα της μεταβλητής που επιλέξατε "
+"παραπάνω) και πρέπει να επιστρέφει μία μόνο αριθμητική τιμή. Συνήθη "
+"παραδείγματα είναι οι «mean(x)» και «sd(x)»."
+
+#. i18n: ectx: (Loaded from Tabulate) <related>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:23
+#, kde-format
+msgid "<link href=\"rkward://component/crosstab\"/> and"
+msgstr "<link href=\"rkward://component/crosstab\"/> και"
+
+#. i18n: ectx: (Loaded from Tabulate) <related>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:23
+#, kde-format
+msgid ""
+"<link href=\"rkward://component/crosstab_multi\"/> for tabulation of "
+"frequencies across many variables."
+msgstr ""
+"<link href=\"rkward://component/crosstab_multi\"/> για δημιουργία πινάκων "
+"συχνοτήτων πολλών μεταβλητών."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"The following external properties are provided for use in the embedding "
+"plugin:"
+msgstr ""
+"Οι παρακάτω εξωτερικές ιδιότητες διατίθενται στο πρόσθετο που ενσωματώνει "
+"αυτό το πρόσθετο:"
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"<i>varsource</i>: The tabulation plugin does not show its own varselector by "
+"default. Connect your own to this one (<i>client=\"embedded_id.varsource."
+"selected\" governor=\"myvarselector_id.selected\"</i>)."
+msgstr ""
+"<i>varsource</i>: Το πρόσθετο δημιουργίας πινάκων δεν εμφανίζει από "
+"προεπιλογή τον δικό του επιλογέα μεταβλητών. Συνδέστε τον δικό σας με αυτόν "
+"(<i>client=\"embedded_id.varsource.selected\" governor=\"myvarselector_id."
+"selected\"</i>)."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"<i>outvar</i>: By default, the plugin produces a table in a variable called "
+"\"x\". You can set it to use a different name, here."
+msgstr ""
+"<i>outvar</i>: Από προεπιλογή το πρόσθετο τοποθετεί τον πίνακα σε μια "
+"μεταβλητή με όνομα «x». Εδώ μπορείτε να ορίσετε άλλο όνομα."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"<i>titlevar</i>: If you want the plugin to save a description of the "
+"grouping variables in an R variable, set this to an object name to use. Else "
+"set this to \"\" to disable. Defaults to \"title\""
+msgstr ""
+"<i>titlevar</i>: Για να αποθηκεύσει το πρόσθετο μια περιγραφή των μεταβλητών "
+"ομαδοποίησης σε μεταβλητή της R, δώστε εδώ το όνομα του αντικειμένου που θα "
+"χρησιμοποιηθεί. Για απενεργοποίηση ορίστε την τιμή \"\". Η προεπιλογή είναι "
+"«title»"
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"<i>fun_label</i>: This property will be set to a description of the "
+"statistic."
+msgstr ""
+"<i>fun_label</i>: Η τιμή της ιδιότητας θα είναι μια περιγραφή του "
+"στατιστικού μέτρου."
+
+#. i18n: i18n: Terms inside quotes, <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Tabulate) <technical>
+#: rkward/plugins/distributions/../data/one_var_tabulation.rkh:32
+#, kde-format
+msgid ""
+"<i>parameters</i>: This property will be set to a string describing the "
+"tabulation options, suitable for pasting into the <i>parameters</i> argument "
+"of <b>rk.header()</b>."
+msgstr ""
+"<i>parameters</i>: Η ιδιότητα αυτή παίρνει ως τιμή μια συμβολοσειρά που "
+"περιγράφει τις επιλογές δημιουργίας πίνακα και μπορεί να επικολληθεί στο "
+"όρισμα <i>parameters</i> της <b>rk.header()</b>."
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <checkbox label="...">
+#. i18n: ectx: (Tabulate)
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <radio label="Statistic"> <option label="...">
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:28
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:52
+#: rkward/plugins/distributions/../plots/histogram_options.js:42
+#: rkward/plugins/distributions/../plots/histogram_options.xml:57
+#, kde-format
+msgid "Frequency"
+msgstr "Συχνότητα"
+
+#. i18n: ectx: (Tabulate)
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:32
+#, no-c-format, kde-format
+msgid "Sum of %1"
+msgstr "Άθροισμα του %1"
+
+#. i18n: ectx: (Tabulate)
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:34
+#, no-c-format, kde-format
+msgctxt "(function name) of (object name)"
+msgid "%1 of %2"
+msgstr "%1 από %2"
+
+#. i18n: ectx: (Tabulate)
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:42
+#, kde-format
+msgid "Tabulation groups"
+msgstr "Ομάδες πίνακα"
+
+#. i18n: ectx: (Tabulate)
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:42
+#, kde-format
+msgctxt "Tabulate X by Y [by Z [...]]"
+msgid " by "
+msgstr " ανά "
+
+#. i18n: ectx: (Tabulate)
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:42
+#, kde-format
+msgid "Tabulation statistic"
+msgstr "Στατιστικό μέτρο πίνακα"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Tabulate) <dialog label="...">
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:47
+#: rkward/plugins/distributions/../embedded.pluginmap:28
+#, kde-format
+msgid "Tabulate"
+msgstr "Δημιουργία πίνακα"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <varslot label="...">
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:49
+#, kde-format
+msgid "Grouping factors"
+msgstr "Παράγοντες ομαδοποίησης"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <varslot label="...">
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:57
+#, kde-format
+msgid "Values"
+msgstr "Τιμές"
+
+#. i18n: ectx: (Tabulate) <dialog label="Tabulate"> <input label="...">
+#: rkward/plugins/distributions/../data/one_var_tabulation.xml:58
+#, kde-format
+msgid "Custom statistic"
+msgstr "Προσαρμοσμένο στατιστικό μέτρο"
+
+#. i18n: ectx: <about name="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:10
+#, kde-format
+msgid "Embedded plugins"
+msgstr "Ενσωματωμένα πρόσθετα"
+
+#. i18n: ectx: <about shortinfo="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:10
+#, kde-format
+msgid ""
+"Not for direct use: Utility plugins that can be included by other plugins. "
+"Part of the official RKWard distribution"
+msgstr ""
+"Δεν προορίζονται για άμεση χρήση. Βοηθητικά πρόσθετα που μπορούν να "
+"ενσωματωθούν σε άλλα πρόσθετα. Μέρος της επίσημης διανομής του RKWard"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <embed label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:22
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:39
+#, kde-format
+msgid "Plot Options"
+msgstr "Επιλογές γραφήματος"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:23
+#, kde-format
+msgid "Color Chooser"
+msgstr "Επιλογέας χρωμάτων"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:24
+#, kde-format
+msgid "Step Function plot options"
+msgstr "Επιλογές γραφήματος βηματικής συνάρτησης"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:25
+#, kde-format
+msgid "Histogram Options"
+msgstr "Επιλογές ιστογράμματος"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Barplot Options) <dialog label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:26
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:21
+#, kde-format
+msgid "Barplot Options"
+msgstr "Επιλογές ραβδογράμματος"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:31
+#, kde-format
+msgid "Draw Grid"
+msgstr "Σχεδίαση πλέγματος"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:33
+#, kde-format
+msgid "Select by value"
+msgstr "Επιλογή βάσει τιμής"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:34
+#, kde-format
+msgid "Multi Input"
+msgstr "Πολλαπλή είσοδος"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/distributions/../embedded.pluginmap:38
+#, kde-format
+msgid "Run Code"
+msgstr "Εκτέλεση κώδικα"
+
+#. i18n: ectx: <about name="...">
+#: rkward/plugins/distributions/../menu.pluginmap:10
+#, kde-format
+msgid "Menu structure definition"
+msgstr "Ορισμός δομής μενού"
+
+#. i18n: ectx: <about shortinfo="...">
+#: rkward/plugins/distributions/../menu.pluginmap:10
+#, kde-format
+msgid ""
+"Not for direct use: Defines the names and order of top level menus. Part of "
+"the official RKWard distribution"
+msgstr ""
+"Δεν προορίζεται για άμεση χρήση. Ορίζει τα ονόματα και τη σειρά των μενού "
+"ανώτατου επιπέδου. Μέρος της επίσημης διανομής του RKWard"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/distributions/../menu.pluginmap:24
+#, kde-format
+msgid "Data"
+msgstr "Δεδομένα"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/distributions/../menu.pluginmap:27
+#, kde-format
+msgid "Analysis"
+msgstr "Ανάλυση"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/distributions/../menu.pluginmap:30
+#, kde-format
+msgid "Plots"
+msgstr "Γραφήματα"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/distributions/../menu.pluginmap:33
+#, kde-format
+msgid "Distributions"
+msgstr "Κατανομές"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/distributions/../menu.pluginmap:35
+#, kde-format
+msgid "empty"
+msgstr "άδειο"
+
+#. i18n: ectx: (Loaded from Barplot Options)
+#: rkward/plugins/distributions/../plots/barplot_embed.js:56
+#, kde-format
+msgctxt "R code comment"
+msgid "adjust the range so that the labels will fit"
+msgstr "προσαρμογή του εύρους ώστε να χωρούν οι ετικέτες"
+
+#. i18n: ectx: (Loaded from Barplot Options) <summary>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:8
+#, kde-format
+msgid "Options applicable to bar plots"
+msgstr "Επιλογές για ραβδογράμματα"
+
+#. i18n: ectx: (Loaded from Barplot Options) <usage>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:12
+#, kde-format
+msgid ""
+"Choose if you want stacked bars, legend, and rainbow colors. Also you can "
+"choose if you want to display or not bar values (labels) and in what place."
+msgstr ""
+"Επιλέξτε αν θέλετε σωρευτικές ράβδους, υπόμνημα και χρώματα ουράνιου τόξου. "
+"Μπορείτε επίσης να επιλέξετε αν και πού θα εμφανίζονται οι τιμές των ράβδων "
+"(ετικέτες)."
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Draw Legend")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:17
+#, kde-format
+msgid ""
+"Should a legend be added to the barplot? The row names of the data will be "
+"used to construct the legend, so this option has no effect, if the rows are "
+"not named."
+msgstr ""
+"Να προστεθεί υπόμνημα στο ραβδόγραμμα; Το υπόμνημα δημιουργείται από τα "
+"ονόματα των γραμμών των δεδομένων. Αν οι γραμμές δεν έχουν ονόματα, η "
+"επιλογή δεν έχει αποτέλεσμα."
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Colors")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:18
+#, kde-format
+msgid "Select between grey and rainbow colors."
+msgstr "Επιλέξτε αποχρώσεις του γκρι ή χρώματα ουράνιου τόξου."
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Type")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:19
+#, kde-format
+msgid ""
+"Select a type between juxtaposed bars and stacked bars. This setting is only "
+"meaningful for two-dimensional data. If you choose stacked bars you can not "
+"display bar values, below."
+msgstr ""
+"Επιλέξτε ράβδους σε παράθεση ή σωρευτικές ράβδους. Η ρύθμιση έχει νόημα μόνο "
+"για δισδιάστατα δεδομένα. Αν επιλέξετε σωρευτικές ράβδους, δεν μπορείτε να "
+"ενεργοποιήσετε παρακάτω την εμφάνιση των τιμών τους."
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Display values")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:20
+#, kde-format
+msgid "Select if you want to display bar values (labels)."
+msgstr "Επιλέξτε αν θέλετε να εμφανίζονται οι τιμές των ράβδων (ετικέτες)."
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Placement")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:21
+#, kde-format
+msgid ""
+"If you have selected to display bar values (labels) you can select where "
+"should they be displayed:"
+msgstr ""
+"Αν επιλέξατε να εμφανίζονται οι τιμές των ράβδων (ετικέτες), μπορείτε να "
+"ορίσετε τη θέση τους:"
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Placement")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:21
+#, kde-format
+msgid "Above the bars"
+msgstr "Πάνω από τις ράβδους"
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Placement")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:21
+#, kde-format
+msgid "Beside the bars"
+msgstr "Δίπλα στις ράβδους"
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Placement")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:21
+#, kde-format
+msgid "Inside the bars"
+msgstr "Μέσα στις ράβδους"
+
+#. i18n: ectx: (Loaded from Barplot Options) <settings> <setting> (refers to element labelled "Plot Options")
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:26
+#, kde-format
+msgid ""
+"Generic plot options. See <link href=\"rkward://component/plot_options\"/>."
+msgstr ""
+"Γενικές επιλογές γραφήματος. Δείτε <link href=\"rkward://component/"
+"plot_options\"/>."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Barplot Options) <technical>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:36
+#, kde-format
+msgid ""
+"This plugin is meant to be embedded in other plugins. It does not by itself "
+"provide a means to select input data. When embedding this plugin, you will "
+"be interested in the following properties:"
+msgstr ""
+"Αυτό το πρόσθετο προορίζεται για ενσωμάτωση σε άλλα πρόσθετα. Από μόνο του "
+"δεν επιτρέπει την επιλογή δεδομένων εισόδου. Για την ενσωμάτωσή του θα σας "
+"φανούν χρήσιμες οι παρακάτω ιδιότητες:"
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Barplot Options) <technical>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:36
+#, kde-format
+msgid ""
+"<i>xvar</i>: The name of the data variable. You can connect this to a "
+"varslot, or set it to a fixed string such as \"x\". This is required."
+msgstr ""
+"<i>xvar</i>: Το όνομα της μεταβλητής δεδομένων. Μπορείτε να το συνδέσετε με "
+"μια υποδοχή μεταβλητής (varslot) ή να ορίσετε μια σταθερή συμβολοσειρά όπως "
+"«x». Είναι υποχρεωτικό."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Barplot Options) <technical>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:36
+#, kde-format
+msgid ""
+"<i>code.preprocess</i>: Provides a summary of parameters to be used in a "
+"call to <b>rk.header()</b>, if you have a use for it."
+msgstr ""
+"<i>code.preprocess</i>: Παρέχει σύνοψη παραμέτρων για χρήση σε κλήση της "
+"<b>rk.header()</b>, αν τη χρειάζεστε."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Barplot Options) <technical>
+#: rkward/plugins/distributions/../plots/barplot_embed.rkh:36
+#, kde-format
+msgid ""
+"<i>code.printout</i>: The actual commands needed to construct the barplot."
+msgstr ""
+"<i>code.printout</i>: Οι εντολές που απαιτούνται για τη δημιουργία του "
+"ραβδογράμματος."
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:22
+#, kde-format
+msgid "Draw Legend"
+msgstr "Σχεδίαση υπομνήματος"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:23
+#, kde-format
+msgid "Colors"
+msgstr "Χρώματα"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Colors"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:24
+#, kde-format
+msgid "Default (grayscale)"
+msgstr "Προεπιλογή (κλίμακα του γκρι)"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Colors"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:25
+#, kde-format
+msgid "Rainbow colors"
+msgstr "Χρώματα ουράνιου τόξου"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:27
+#, kde-format
+msgid "Type"
+msgstr "Τύπος"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Type"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:28
+#, kde-format
+msgid "Juxtaposed"
+msgstr "Σε παράθεση"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Type"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:29
+#, kde-format
+msgid "Stacked"
+msgstr "Με στοίβα"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:32
+#, kde-format
+msgid "Display values"
+msgstr "Εμφάνιση τιμών"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:33
+#, kde-format
+msgid "Placement"
+msgstr "Τοποθέτηση"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Placement"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:34
+#, kde-format
+msgid "Above Bars"
+msgstr "Πάνω από τις ράβδους"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Placement"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:35
+#, kde-format
+msgid "Beside Bars"
+msgstr "Δίπλα στις ράβδους"
+
+#. i18n: ectx: (Barplot Options) <dialog label="Barplot Options"> <radio label="Placement"> <option label="...">
+#: rkward/plugins/distributions/../plots/barplot_embed.xml:36
+#, kde-format
+msgid "Inside Bars"
+msgstr "Μέσα στις ράβδους"
+
+#. i18n: ectx: (Loaded from Choose color) <summary>
+#: rkward/plugins/distributions/../plots/color_chooser.rkh:8
+#, kde-format
+msgid "Simple color picker."
+msgstr "Απλός επιλογέας χρώματος."
+
+#. i18n: ectx: (Loaded from Choose color) <usage>
+#: rkward/plugins/distributions/../plots/color_chooser.rkh:12
+#, kde-format
+msgid "Pick a color."
+msgstr "Επιλέξτε χρώμα."
+
+#. i18n: ectx: (Loaded from Choose color) <usage>
+#: rkward/plugins/distributions/../plots/color_chooser.rkh:12
+#, kde-format
+msgid ""
+"This plugin is meant to be used embedded, and you should not really ever see "
+"this help page."
+msgstr ""
+"Το πρόσθετο προορίζεται για ενσωμάτωση σε άλλα πρόσθετα, οπότε κανονικά δεν "
+"θα έπρεπε να βλέπετε αυτή τη σελίδα βοήθειας."
+
+#. i18n: ectx: (Loaded from Choose color) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/color_chooser.rkh:19
+#, kde-format
+msgid "The color to use."
+msgstr "Το χρώμα που θα χρησιμοποιηθεί."
+
+#. i18n: ectx: (Choose color) <dialog label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:22
+#, kde-format
+msgid "Choose color"
+msgstr "Επιλογή χρώματος"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <embed label="...">
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="...">
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Points"> <embed label="...">
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Horizontal Lines"> <embed label="...">
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Vertical lines"> <embed label="...">
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="For y = 0 line"> <embed label="...">
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="For y = 1 line"> <embed label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Border options"> <embed label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Fill options"> <embed label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <embed label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:23
+#: rkward/plugins/distributions/../plots/histogram_options.xml:96
+#: rkward/plugins/distributions/../plots/histogram_options.xml:100
+#: rkward/plugins/distributions/../plots/plot_options.xml:160
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:49
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:54
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:58
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:63
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:66
+#: rkward/plugins/distributions/../x11device/grid.xml:59
+#, kde-format
+msgid "Color"
+msgstr "Χρώμα"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> [...] <dropdown label="Tick label orientation"> <option label="...">
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:24
+#: rkward/plugins/distributions/../plots/plot_options.xml:134
+#: rkward/plugins/distributions/../plots/plot_options.xml:151
+#, kde-format
+msgid "default"
+msgstr "προκαθορισμένο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:25
+#, kde-format
+msgid "Azure"
+msgstr "Γαλανό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:26
+#, kde-format
+msgid "Black"
+msgstr "Μαύρο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:27
+#, kde-format
+msgid "Blue"
+msgstr "Μπλε"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:28
+#, kde-format
+msgid "Blue1"
+msgstr "Μπλε 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:29
+#, kde-format
+msgid "Blue2"
+msgstr "Μπλε 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:30
+#, kde-format
+msgid "Blue3"
+msgstr "Μπλε 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:31
+#, kde-format
+msgid "Blue4"
+msgstr "Μπλε 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:32
+#, kde-format
+msgid "Brown"
+msgstr "Καφέ"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:33
+#, kde-format
+msgid "Cyan"
+msgstr "Κυανό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:34
+#, kde-format
+msgid "Darkviolet"
+msgstr "Σκούρο βιολετί"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:35
+#, kde-format
+msgid "Gold"
+msgstr "Χρυσό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:36
+#, kde-format
+msgid "Gray"
+msgstr "Γκρι"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:37
+#, kde-format
+msgid "Gray1"
+msgstr "Γκρι 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:38
+#, kde-format
+msgid "Gray2"
+msgstr "Γκρι 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:39
+#, kde-format
+msgid "Gray3"
+msgstr "Γκρι 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:40
+#, kde-format
+msgid "Gray4"
+msgstr "Γκρι 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:41
+#, kde-format
+msgid "Green"
+msgstr "Πράσινο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:42
+#, kde-format
+msgid "Green1"
+msgstr "Πράσινο 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:43
+#, kde-format
+msgid "Green2"
+msgstr "Πράσινο 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:44
+#, kde-format
+msgid "Green3"
+msgstr "Πράσινο 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:45
+#, kde-format
+msgid "Green4"
+msgstr "Πράσινο 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:46
+#, kde-format
+msgid "Grey"
+msgstr "Γκρίζο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:47
+#, kde-format
+msgid "Grey1"
+msgstr "Γκρίζο 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:48
+#, kde-format
+msgid "Grey2"
+msgstr "Γκρίζο 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:49
+#, kde-format
+msgid "Grey3"
+msgstr "Γκρίζο 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:50
+#, kde-format
+msgid "Grey4"
+msgstr "Γκρίζο 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:51
+#, kde-format
+msgid "Lawngreen"
+msgstr "Πράσινο του γρασιδιού"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:52
+#, kde-format
+msgid "Limegreen"
+msgstr "Πράσινο του λάιμ"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:53
+#, kde-format
+msgid "Linen"
+msgstr "Λινό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:54
+#, kde-format
+msgid "Magenta"
+msgstr "Ματζέντα"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:55
+#, kde-format
+msgid "Magenta1"
+msgstr "Ματζέντα 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:56
+#, kde-format
+msgid "Magenta2"
+msgstr "Ματζέντα 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:57
+#, kde-format
+msgid "Magenta3"
+msgstr "Ματζέντα 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:58
+#, kde-format
+msgid "Magenta4"
+msgstr "Ματζέντα 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:59
+#, kde-format
+msgid "Mintcream"
+msgstr "Κρεμ μέντας"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:60
+#, kde-format
+msgid "Mistyrose"
+msgstr "Απαλό ροζ"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:61
+#, kde-format
+msgid "Navajowhite"
+msgstr "Λευκό Ναβάχο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:62
+#, kde-format
+msgid "Orange"
+msgstr "Πορτοκαλί"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:63
+#, kde-format
+msgid "Orchid"
+msgstr "Ορχιδέα"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:64
+#, kde-format
+msgid "Palegreen"
+msgstr "Απαλό πράσινο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:65
+#, kde-format
+msgid "Papayawhip"
+msgstr "Κρεμ παπάγιας"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:66
+#, kde-format
+msgid "Peachpuff"
+msgstr "Ροδακινί"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:67
+#, kde-format
+msgid "Pink"
+msgstr "Ροζ"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:68
+#, kde-format
+msgid "Red"
+msgstr "Κόκκινο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:69
+#, kde-format
+msgid "Red1"
+msgstr "Κόκκινο 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:70
+#, kde-format
+msgid "Red2"
+msgstr "Κόκκινο 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:71
+#, kde-format
+msgid "Red3"
+msgstr "Κόκκινο 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:72
+#, kde-format
+msgid "Red4"
+msgstr "Κόκκινο 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:73
+#, kde-format
+msgid "Royalblue"
+msgstr "Βασιλικό μπλε"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:74
+#, kde-format
+msgid "Salmon"
+msgstr "Σομόν"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:75
+#, kde-format
+msgid "Sandybrown"
+msgstr "Καστανό της άμμου"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:76
+#, kde-format
+msgid "Seagreen"
+msgstr "Πράσινο της θάλασσας"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:77
+#, kde-format
+msgid "Sienna"
+msgstr "Σιένα"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:78
+#, kde-format
+msgid "Skyblue"
+msgstr "Γαλάζιο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:79
+#, kde-format
+msgid "Slategrey"
+msgstr "Γκρι του σχιστόλιθου"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:80
+#, kde-format
+msgid "Snow"
+msgstr "Χιονάτο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:81
+#, kde-format
+msgid "Springgreen"
+msgstr "Ανοιξιάτικο πράσινο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:82
+#, kde-format
+msgid "Steelblue"
+msgstr "Μπλε του ατσαλιού"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:83
+#, kde-format
+msgid "Tan"
+msgstr "Καστανό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:84
+#, kde-format
+msgid "Thistle"
+msgstr "Χρώμα γαϊδουράγκαθου"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:85
+#, kde-format
+msgid "Tomato"
+msgstr "Κόκκινο της ντομάτας"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:86
+#, kde-format
+msgid "Violet"
+msgstr "Βιολετί"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:87
+#, kde-format
+msgid "Violetred1"
+msgstr "Ερυθροϊώδες 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:88
+#, kde-format
+msgid "Violetred2"
+msgstr "Ερυθροϊώδες 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:89
+#, kde-format
+msgid "Violetred3"
+msgstr "Ερυθροϊώδες 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:90
+#, kde-format
+msgid "Violetred4"
+msgstr "Ερυθροϊώδες 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:91
+#, kde-format
+msgid "Wheat"
+msgstr "Σταρένιο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:92
+#, kde-format
+msgid "White"
+msgstr "Λευκό"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:93
+#, kde-format
+msgid "Yellow"
+msgstr "Κίτρινο"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:94
+#, kde-format
+msgid "Yellow1"
+msgstr "Κίτρινο 1"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:95
+#, kde-format
+msgid "Yellow2"
+msgstr "Κίτρινο 2"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:96
+#, kde-format
+msgid "Yellow3"
+msgstr "Κίτρινο 3"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:97
+#, kde-format
+msgid "Yellow4"
+msgstr "Κίτρινο 4"
+
+#. i18n: ectx: (Choose color) <dialog label="Choose color"> <dropdown label="Color"> <option label="...">
+#: rkward/plugins/distributions/../plots/color_chooser.xml:98
+#, kde-format
+msgid "Yellowgreen"
+msgstr "Κιτρινοπράσινο"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:18
+#, kde-format
+msgid "Break points"
+msgstr "Όρια κλάσεων"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:21
+#, no-c-format, kde-format
+msgid "Approximately %1 cells"
+msgstr "Περίπου %1 κελιά"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:24
+#, kde-format
+msgid "Integers"
+msgstr "Ακέραιοι"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:27
+#, no-c-format, kde-format
+msgid "Equally spaced vector of length %1"
+msgstr "Διάνυσμα μήκους %1 με ισαπέχουσες τιμές"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:40
+#: rkward/plugins/distributions/../plots/histogram_options.js:42
+#, kde-format
+msgid "Scale"
+msgstr "Κλίμακα"
+
+#. i18n: ectx: (Loaded from Default histogram options)
+#: rkward/plugins/distributions/../plots/histogram_options.js:40
+#, kde-format
+msgid "Density"
+msgstr "Πυκνότητα"
+
+#. i18n: ectx: (Loaded from Default histogram options) <summary>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:8
+#, kde-format
+msgid ""
+"This plugin provides various options for <b>hist</b> or <b>plot.histogram</"
+"b>."
+msgstr ""
+"Το πρόσθετο παρέχει διάφορες επιλογές για τις συναρτήσεις <b>hist</b> και "
+"<b>plot.histogram</b>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <usage>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:11
+#, kde-format
+msgid ""
+"This plugin is mostly used as an embedded plugin. All the GUI elements here "
+"set various parameters to either hist or plot.histogram functions. For "
+"parameter specific help see the respective R references. Few parameter "
+"combinations might not produce any sensible plot, so read the R references "
+"to make a judicious choice of parameters."
+msgstr ""
+"Αυτό το πρόσθετο χρησιμοποιείται κυρίως ενσωματωμένο σε άλλα πρόσθετα. Όλα "
+"τα στοιχεία της γραφικής διεπαφής εδώ ρυθμίζουν παραμέτρους των συναρτήσεων "
+"hist ή plot.histogram. Για βοήθεια σχετικά με κάθε παράμετρο δείτε την "
+"αντίστοιχη τεκμηρίωση της R. Ορισμένοι συνδυασμοί παραμέτρων ενδέχεται να μη "
+"δίνουν χρήσιμο γράφημα, γι’ αυτό συμβουλευτείτε την τεκμηρίωση της R πριν "
+"επιλέξετε παραμέτρους."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Add bars to current plot")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:15
+#, kde-format
+msgid ""
+"Check this box if the histogram is to be added to the current plot. This is "
+"the <i>add</i> parameter."
+msgstr ""
+"Επιλέξτε το πλαίσιο για προσθήκη του ιστογράμματος στο τρέχον γράφημα. "
+"Αντιστοιχεί στην παράμετρο <i>add</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Frequency")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:16
+#, kde-format
+msgid "This is the <i>freq</i> parameter."
+msgstr "Αντιστοιχεί στην παράμετρο <i>freq</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Bar labels")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:17
+#, kde-format
+msgid "This is the <i>label</i> parameter."
+msgstr "Αντιστοιχεί στην παράμετρο <i>label</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Right closed")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:18
+#, kde-format
+msgid "This is the <i>right</i> parameter."
+msgstr "Αντιστοιχεί στην παράμετρο <i>right</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Include in lowest cell")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:19
+#, kde-format
+msgid "This is the <i>include.lowest</i> parameter."
+msgstr "Αντιστοιχεί στην παράμετρο <i>include.lowest</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Method")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:21
+#, kde-format
+msgid ""
+"This is the <i>breaks</i> parameter to <b>hist</b>, unless either 'Integer "
+"numbers' or 'Vector of break points' is chosen. The 'Integer numbers' option "
+"sets the break points as the integers between the minimum and the maximum of "
+"the variable. The 'Vector of break points' option sets equally spaced break "
+"points in the range of the variable. The number of break points in this case "
+"is provided by 'Vector length' (see below)."
+msgstr ""
+"Αντιστοιχεί στην παράμετρο <i>breaks</i> της <b>hist</b>, εκτός αν επιλεγεί "
+"«Ακέραιοι αριθμοί» ή «Διάνυσμα ορίων κλάσεων». Με την επιλογή «Ακέραιοι "
+"αριθμοί» τα όρια των κλάσεων είναι οι ακέραιοι μεταξύ ελάχιστης και μέγιστης "
+"τιμής της μεταβλητής. Με την επιλογή «Διάνυσμα ορίων κλάσεων» τα όρια "
+"ισαπέχουν στο εύρος της μεταβλητής. Το πλήθος τους τότε ορίζεται στο «Μήκος "
+"διανύσματος» (δείτε παρακάτω)."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Suggested cells")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:22
+#, kde-format
+msgid ""
+"If 'A single number' is chosen in the above field, then this provides a "
+"suggestion to the number of cells. This is the <i>breaks</i> parameter with "
+"a single number argument."
+msgstr ""
+"Αν επιλέξατε «Ένας αριθμός» στο παραπάνω πεδίο, εδώ προτείνετε το πλήθος των "
+"κλάσεων. Αντιστοιχεί στην παράμετρο <i>breaks</i> με όρισμα έναν αριθμό."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Vector length")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:23
+#, no-c-format, kde-format
+msgid ""
+"If 'Vector of break points' is chosen in the above field, then this provides "
+"the length of the vector of equally spaced break points in the range of the "
+"variable. This is the <i>breaks</i> parameter with a vector argument. The "
+"actual sequence is calculated by an inline function call (see the generated "
+"code). The range of the variable is extended by 10% before obtaining the "
+"sequence, so that both the minimum and maximum points are included."
+msgstr ""
+"Αν επιλέξατε «Διάνυσμα ορίων κλάσεων» παραπάνω, εδώ ορίζετε το μήκος του "
+"διανύσματος με ισαπέχοντα όρια στο εύρος της μεταβλητής. Αντιστοιχεί στην "
+"παράμετρο <i>breaks</i> με όρισμα ένα διάνυσμα. Η ακολουθία υπολογίζεται με "
+"ενσωματωμένη κλήση συνάρτησης (δείτε τον παραγόμενο κώδικα). Προηγουμένως το "
+"εύρος της μεταβλητής επεκτείνεται κατά 10% ώστε να περιλαμβάνονται και η "
+"ελάχιστη και η μέγιστη τιμή."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Draw border")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:25
+#, kde-format
+msgid ""
+"Whether border to the histogram bars are to be drawn. If unchecked then, "
+"<i>border=FALSE</i> is added to the code. Otherwise a color is provided as "
+"the argument to <i>border</i>."
+msgstr ""
+"Αν θα σχεδιαστεί περίγραμμα στις ράβδους του ιστογράμματος. Αν το πλαίσιο "
+"δεν επιλεγεί, στον κώδικα προστίθεται <i>border=FALSE</i>. Διαφορετικά "
+"δίνεται ένα χρώμα ως όρισμα στην παράμετρο <i>border</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:26
+#, kde-format
+msgid ""
+"This is the <i>border</i> argument which provides the color of the border. "
+"Check the above box to use this option."
+msgstr ""
+"Το όρισμα <i>border</i> καθορίζει το χρώμα του περιγράμματος. Για να το "
+"χρησιμοποιήσετε, επιλέξτε το παραπάνω πλαίσιο."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Line type for histogram")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:28
+#, kde-format
+msgid ""
+"This is the <i>lty</i> parameter. Choosing 'Blank' will not draw any lines, "
+"select a fill color to make a sensible plot. See R reference for further "
+"details."
+msgstr ""
+"Η παράμετρος <i>lty</i>. Αν επιλέξετε «Κενό», δεν θα σχεδιαστούν γραμμές. "
+"Επιλέξτε χρώμα γεμίσματος για να διακρίνονται οι ράβδοι. Για λεπτομέρειες "
+"δείτε την τεκμηρίωση της R."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Density of shading lines")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:29
+#, kde-format
+msgid ""
+"This is the <i>density</i> parameter. See the R reference on 'rect' for more "
+"details."
+msgstr ""
+"Η παράμετρος <i>density</i>. Για λεπτομέρειες δείτε την τεκμηρίωση της R για "
+"τη συνάρτηση «rect»."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Angle of shading lines")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:30
+#, kde-format
+msgid "This is the <i>angle</i> parameter."
+msgstr "Αντιστοιχεί στην παράμετρο <i>angle</i>."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Use Fill color")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:32
+#, kde-format
+msgid "Check this box to use a fill color for the histogram bars."
+msgstr ""
+"Επιλέξτε το πλαίσιο για να γεμίσετε με χρώμα τις ράβδους του ιστογράμματος."
+
+#. i18n: ectx: (Loaded from Default histogram options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:33
+#, kde-format
+msgid ""
+"This is the <i>col</i> parameter. The embedding plugin might set a default "
+"color. If it is empty, then <i>col</i> is not used in the code, otherwise "
+"the chosen color is used to fill the bars."
+msgstr ""
+"Η παράμετρος <i>col</i>. Το πρόσθετο που ενσωματώνει αυτό το στοιχείο μπορεί "
+"να ορίσει προεπιλεγμένο χρώμα. Αν το πεδίο είναι κενό, η <i>col</i> "
+"παραλείπεται από τον κώδικα. Διαφορετικά, οι ράβδοι γεμίζουν με το "
+"επιλεγμένο χρώμα."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"The following external tags are provided for use in the embedding plugin."
+msgstr ""
+"Οι παρακάτω εξωτερικές ετικέτες διατίθενται στο πρόσθετο που ενσωματώνει "
+"αυτό το πρόσθετο."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>code.printout</i>: This contains all the other options determining the "
+"look of the plot."
+msgstr ""
+"<i>code.printout</i>: Περιέχει όλες τις άλλες επιλογές που καθορίζουν την "
+"εμφάνιση του γραφήματος."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"<i>allow_addtoplot</i>: Setting this to \"true\" (\"false\") enables "
+"(disables) the display of the '<label id=\"addtoplot\"/>' check box."
+msgstr ""
+"<i>allow_addtoplot</i>: Με την τιμή \"true\" εμφανίζεται το πλαίσιο ελέγχου "
+"«<label id=\"addtoplot\"/>» και με την τιμή \"false\" αποκρύπτεται."
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid ""
+"<i>varname</i>: For linking to the variable name for which histogram is "
+"being plotted. This is used in the 'Integer numbers' option for breaks."
+msgstr ""
+"<i>varname</i>: Για σύνδεση με το όνομα της μεταβλητής της οποίας "
+"σχεδιάζεται το ιστόγραμμα. Χρησιμοποιείται στην επιλογή «Ακέραιοι αριθμοί» "
+"για τα όρια κλάσεων."
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid ""
+"<i>allow_freq</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of the '<label id=\"freq\"/>' check box."
+msgstr ""
+"<i>allow_freq</i>: Με την τιμή \"true\" εμφανίζεται το πλαίσιο ελέγχου "
+"«<label id=\"freq\"/>» και με την τιμή \"false\" αποκρύπτεται."
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid ""
+"<i>allow_barlabels</i>: Setting this to \"true\" (\"false\") enables "
+"(disables) the display of the '<label id=\"barlabels\"/>' check box."
+msgstr ""
+"<i>allow_barlabels</i>: Με την τιμή \"true\" εμφανίζεται το πλαίσιο ελέγχου "
+"«<label id=\"barlabels\"/>» και με την τιμή \"false\" αποκρύπτεται."
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid ""
+"In order to allow flexible use, the generated options are separated into "
+"three different sections:"
+msgstr ""
+"Για μεγαλύτερη ευελιξία στη χρήση, οι παραγόμενες επιλογές χωρίζονται σε "
+"τρεις ενότητες:"
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid ""
+"<i>code.preprocess</i>: Options suitable for use in a call to <b>rk."
+"header()</b>. These are safe to ignore, if you do not need them."
+msgstr ""
+"<i>code.preprocess</i>: Επιλογές κατάλληλες για κλήση της <b>rk.header()</"
+"b>. Αν δεν τις χρειάζεστε, μπορείτε να τις αγνοήσετε με ασφάλεια."
+
+#. i18n: i18n: "true", "false, and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default histogram options) <technical>
+#: rkward/plugins/distributions/../plots/histogram_options.rkh:43
+#, kde-format
+msgid "<i>code.calculate</i>: This contains only the <i>breaks</i>-option."
+msgstr "<i>code.calculate</i>: Περιέχει μόνο την επιλογή <i>breaks</i>."
+
+#. i18n: ectx: (Default histogram options) <dialog label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:53
+#, kde-format
+msgid "Default histogram options"
+msgstr "Προεπιλεγμένες επιλογές ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:56
+#, kde-format
+msgid "Add bars to current plot"
+msgstr "Προσθήκη ράβδων στο τρέχον γράφημα"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:58
+#, kde-format
+msgid "Bar labels"
+msgstr "Ετικέτες ράβδων"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:60
+#, kde-format
+msgid "Histogram Breakpoints"
+msgstr "Όρια κλάσεων ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:61
+#, kde-format
+msgid "Method"
+msgstr "Μέθοδος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:62
+#, kde-format
+msgid "Sturges"
+msgstr "Sturges"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:63
+#, kde-format
+msgid "Scott"
+msgstr "Scott"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:64
+#, kde-format
+msgid "Friedman-Diaconis"
+msgstr "Friedman-Diaconis"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:65
+#, kde-format
+msgid "A single number"
+msgstr "Ένας αριθμός"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:66
+#, kde-format
+msgid "Integer numbers"
+msgstr "Ακέραιοι αριθμοί"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <radio label="Method"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:67
+#, kde-format
+msgid "Vector of break points"
+msgstr "Διάνυσμα ορίων κλάσεων"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:70
+#, kde-format
+msgid "Suggested cells"
+msgstr "Προτεινόμενα κελιά"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:71
+#, kde-format
+msgid "Vector length"
+msgstr "Μήκος διανύσματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:73
+#, kde-format
+msgid "Right closed"
+msgstr "Κλειστά διαστήματα δεξιά"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:75
+#, kde-format
+msgid "Include in lowest cell"
+msgstr "Συμπερίληψη στην κατώτερη κλάση"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Breakpoints"> <text>
+#: rkward/plugins/distributions/../plots/histogram_options.xml:76
+#, kde-format
+msgid "(For vector valued breaks)"
+msgstr "(Για όρια σε μορφή διανύσματος)"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:81
+#, kde-format
+msgid "Histogram Line options"
+msgstr "Επιλογές γραμμών ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:82
+#, kde-format
+msgid "Line type for histogram"
+msgstr "Τύπος γραμμής ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:83
+#, kde-format
+msgid "Blank (No lines)"
+msgstr "Κενό (χωρίς γραμμές)"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:84
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:39
+#: rkward/plugins/distributions/../x11device/grid.xml:52
+#, kde-format
+msgid "Solid"
+msgstr "Συμπαγές"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:85
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:40
+#: rkward/plugins/distributions/../x11device/grid.xml:53
+#, kde-format
+msgid "Dashed"
+msgstr "Διακεκομμένη"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:86
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:41
+#: rkward/plugins/distributions/../x11device/grid.xml:54
+#, kde-format
+msgid "Dotted"
+msgstr "Με τελείες"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:87
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:42
+#: rkward/plugins/distributions/../x11device/grid.xml:55
+#, kde-format
+msgid "Dot-Dash"
+msgstr "Τελεία και παύλα"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:88
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:43
+#: rkward/plugins/distributions/../x11device/grid.xml:56
+#, kde-format
+msgid "Long-dash"
+msgstr "Με μεγάλες παύλες"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <dropdown label="Line type for histogram"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:89
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:44
+#: rkward/plugins/distributions/../x11device/grid.xml:57
+#, kde-format
+msgid "Two-dash"
+msgstr "Με δύο παύλες"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:91
+#, kde-format
+msgid "Density of shading lines"
+msgstr "Πυκνότητα γραμμών διαγράμμισης"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Line options"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:92
+#, kde-format
+msgid "Angle of shading lines"
+msgstr "Γωνία γραμμών διαγράμμισης"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:94
+#, kde-format
+msgid "Histogram Border options"
+msgstr "Επιλογές περιγράμματος ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Border options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:95
+#, kde-format
+msgid "Draw border"
+msgstr "Σχεδίαση περιγράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:98
+#, kde-format
+msgid "Histogram Fill options"
+msgstr "Επιλογές γεμίσματος ιστογράμματος"
+
+#. i18n: ectx: (Default histogram options) <dialog label="Default histogram options"> <frame label="Histogram Fill options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/histogram_options.xml:99
+#, kde-format
+msgid "Use Fill color"
+msgstr "Χρήση χρώματος γεμίσματος"
+
+#. i18n: ectx: (Loaded from Default plot options) <summary>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:8
+#, kde-format
+msgid ""
+"Generic plot options plugin. More often than not, this plugin is embedded "
+"into other plugins. As a result, not all the features explained here are "
+"available in a specific embedded situation. When a particular feature is "
+"available, it is explained as below."
+msgstr ""
+"Πρόσθετο γενικών επιλογών γραφήματος. Συνήθως ενσωματώνεται σε άλλα "
+"πρόσθετα. Έτσι, σε κάθε συγκεκριμένη χρήση μπορεί να διατίθεται μόνο μέρος "
+"των λειτουργιών που περιγράφονται εδώ. Για κάθε διαθέσιμη λειτουργία ισχύουν "
+"τα παρακάτω."
+
+#. i18n: ectx: (Loaded from Default plot options) <usage>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:12
+#, kde-format
+msgid "Set or change the various graphical parameters to the plot function."
+msgstr "Ορίστε ή αλλάξτε τις παραμέτρους γραφικών της συνάρτησης plot."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Main title (on top). Leave empty for default title")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:18
+#, kde-format
+msgid ""
+"This is the <i>main</i> argument to plot.default. See R reference on <b>plot."
+"default</b>. To achieve a line-break (in a quoted string), enter '\\n'."
+msgstr ""
+"Το όρισμα <i>main</i> της plot.default. Δείτε την τεκμηρίωση της R για την "
+"<b>plot.default</b>. Για αλλαγή γραμμής σε συμβολοσειρά εντός εισαγωγικών "
+"πληκτρολογήστε «\\n»."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Interpret this label as literal (quoted) string")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:19
+#, kde-format
+msgid ""
+"If this box is checked, the <i>main</i> title will be used literally "
+"(quoted). Otherwise is will be interpreted as an R statement"
+msgstr ""
+"Αν επιλεγεί, ο κύριος τίτλος (<i>main</i>) θα χρησιμοποιηθεί ως έχει (σε "
+"εισαγωγικά). Διαφορετικά θα ερμηνευτεί ως εντολή της R"
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Sub-title (at bottom). Leave empty for default title")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:20
+#, kde-format
+msgid ""
+"This is the <i>sub</i> argument to plot.default. See R reference on <b>plot."
+"default</b>. To achieve a line-break (in a quoted string), enter '\\n'."
+msgstr ""
+"Το όρισμα <i>sub</i> της plot.default. Δείτε την τεκμηρίωση της R για την "
+"<b>plot.default</b>. Για αλλαγή γραμμής σε συμβολοσειρά εντός εισαγωγικών "
+"πληκτρολογήστε «\\n»."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Interpret this label as literal (quoted) string")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:21
+#, kde-format
+msgid ""
+"If this box is checked, the <i>sub</i> title will be used literally "
+"(quoted). Otherwise is will be interpreted as an R statement"
+msgstr ""
+"Αν επιλεγεί, ο υπότιτλος (<i>sub</i>) θα χρησιμοποιηθεί ως έχει (σε "
+"εισαγωγικά). Διαφορετικά θα ερμηνευτεί ως εντολή της R"
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Custom margins")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:22
+#, kde-format
+msgid "Enable this option, if you want to customize the margins."
+msgstr "Ενεργοποιήστε αυτή την επιλογή για να προσαρμόσετε τα περιθώρια."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Top")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:23
+#, kde-format
+msgid "Size of top margin. Size is specified in (approximate) line heights."
+msgstr "Μέγεθος επάνω περιθωρίου, κατά προσέγγιση σε ύψη γραμμής."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Bottom")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:24
+#, kde-format
+msgid "Size of bottom margin. Size is specified in (approximate) line heights."
+msgstr "Μέγεθος κάτω περιθωρίου, κατά προσέγγιση σε ύψη γραμμής."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Left")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:25
+#, kde-format
+msgid "Size of left margin. Size is specified in (approximate) line heights."
+msgstr "Μέγεθος αριστερού περιθωρίου, κατά προσέγγιση σε ύψη γραμμής."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Right")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:26
+#, kde-format
+msgid "Size of right margin. Size is specified in (approximate) line heights."
+msgstr "Μέγεθος δεξιού περιθωρίου, κατά προσέγγιση σε ύψη γραμμής."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Draw X axis")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:29
+#, kde-format
+msgid ""
+"Uncheck this box to avoid drawing the X axis. This is the <i>xaxt</i> "
+"argument to par. See R reference on <b>par</b>."
+msgstr ""
+"Αποεπιλέξτε το πλαίσιο για να μη σχεδιαστεί ο άξονας X. Αντιστοιχεί στο "
+"όρισμα <i>xaxt</i> της par. Δείτε την τεκμηρίωση της R για την <b>par</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Draw Y axis")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:30
+#, kde-format
+msgid ""
+"Uncheck this box to avoid drawing the Y axis. This is the <i>yaxt</i> "
+"argument to par. See R reference on <b>par</b>."
+msgstr ""
+"Αποεπιλέξτε το πλαίσιο για να μη σχεδιαστεί ο άξονας Y. Αντιστοιχεί στο "
+"όρισμα <i>yaxt</i> της par. Δείτε την τεκμηρίωση της R για την <b>par</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "X axis logarithmic")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:31
+#, kde-format
+msgid ""
+"This specifies the <i>log</i> argument to plot.default. Check this box to "
+"set <i>log=\"x\"</i>. See R reference on <b>plot.default</b>."
+msgstr ""
+"Ορίζει το όρισμα <i>log</i> της plot.default. Επιλέξτε το πλαίσιο για να "
+"ορίσετε <i>log=\"x\"</i>. Δείτε την τεκμηρίωση της R για την <b>plot."
+"default</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Y axis logarithmic")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:32
+#, kde-format
+msgid ""
+"This specifies the <i>log</i> argument to plot.default. Check this box to "
+"set <i>log=\"y\"</i>. Check both the boxes to set <i>log=\"xy\"</i>. See R "
+"reference on <b>plot.default</b>."
+msgstr ""
+"Ορίζει το όρισμα <i>log</i> της plot.default. Επιλέξτε το πλαίσιο για να "
+"ορίσετε <i>log=\"y\"</i> ή και τα δύο πλαίσια για να ορίσετε <i>log=\"xy\"</"
+"i>. Δείτε την τεκμηρίωση της R για την <b>plot.default</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Labels (leave empty for default)")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:34
+#, kde-format
+msgid ""
+"The X and Y axis labels. These are the <i>xlab</i> and <i>ylab</i> arguments "
+"to <b>plot.default</b>, respectively. The checkboxes enable or disable the "
+"labels being evaluated as literal (quoted) strings. To achieve a line-break "
+"(in a quoted string), enter '\\n'."
+msgstr ""
+"Οι ετικέτες των αξόνων X και Y. Αντιστοιχούν στα ορίσματα <i>xlab</i> και "
+"<i>ylab</i> της <b>plot.default</b> αντίστοιχα. Τα πλαίσια ελέγχου "
+"καθορίζουν αν οι ετικέτες θα χρησιμοποιηθούν ως απλές συμβολοσειρές σε "
+"εισαγωγικά. Για αλλαγή γραμμής σε συμβολοσειρά εντός εισαγωγικών "
+"πληκτρολογήστε «\\n»."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Scale (Minimum/Maximum values for X/Y). Leave blank for automatic")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:35
+#, kde-format
+msgid ""
+"The X and Y axis limits. These are the <i>xlim</i> and <i>ylim</i> arguments "
+"to <b>plot.default</b> respectively. For automatic evaluation of the limits, "
+"leave these blank."
+msgstr ""
+"Τα όρια των αξόνων X και Y. Αντιστοιχούν στα ορίσματα <i>xlim</i> και "
+"<i>ylim</i> της <b>plot.default</b> αντίστοιχα. Αφήστε τα πεδία κενά για "
+"αυτόματο υπολογισμό των ορίων."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Type of points/lines")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:38
+#, kde-format
+msgid ""
+"Choose one of the listed point/line types for the plot. To let the calling "
+"function use its default plotting type, choose the 'default' option. This is "
+"the <i>type</i> argument to <b>plot.default</b>."
+msgstr ""
+"Επιλέξτε από τη λίστα τύπο σημείων ή γραμμών για το γράφημα. Με την "
+"«Προεπιλογή» η καλούσα συνάρτηση χρησιμοποιεί τον δικό της προεπιλεγμένο "
+"τύπο σχεδίασης. Αντιστοιχεί στο όρισμα <i>type</i> της <b>plot.default</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:40
+#, kde-format
+msgid ""
+"Choose one of the listed point/line colors for the plot. To let the calling "
+"function use its default plotting color, choose the 'default' option. This "
+"is the <i>col</i> argument to <b>plot.default</b>."
+msgstr ""
+"Επιλέξτε από τη λίστα χρώμα σημείων ή γραμμών για το γράφημα. Με την "
+"«Προεπιλογή» η καλούσα συνάρτηση χρησιμοποιεί το δικό της προεπιλεγμένο "
+"χρώμα σχεδίασης. Αντιστοιχεί στο όρισμα <i>col</i> της <b>plot.default</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Aspect ratio")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:43
+#, kde-format
+msgid "This is the <i>asp</i> argument to <b>plot.default</b>."
+msgstr "Αντιστοιχεί στο όρισμα <i>asp</i> της <b>plot.default</b>."
+
+#. i18n: ectx: (Loaded from Default plot options) <settings> <setting> (refers to element labelled "Add Grid to the plot")
+#: rkward/plugins/distributions/../plots/plot_options.rkh:46
+#, kde-format
+msgid ""
+"Check this box to add a grid to the current plot. For various grid options "
+"see <link href=\"rkward://component/x11grid\"/>. Note that these options are "
+"not for <b>plot.default</b> but rather for the function <b>grid</b>. For "
+"this to be functional the embedding plugin should implement it internally."
+msgstr ""
+"Επιλέξτε το πλαίσιο για να προσθέσετε πλέγμα στο τρέχον γράφημα. Για τις "
+"επιλογές πλέγματος δείτε <link href=\"rkward://component/x11grid\"/>. Οι "
+"επιλογές αυτές δεν αφορούν τη <b>plot.default</b> αλλά τη συνάρτηση <b>grid</"
+"b>. Για να λειτουργήσει το πλέγμα, το πρόσθετο που ενσωματώνει αυτό το "
+"στοιχείο πρέπει να το υλοποιεί εσωτερικά."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid "<i>xvar</i>: The variable to be used for the x-coordinates."
+msgstr ""
+"<i>xvar</i>: Η μεταβλητή που θα χρησιμοποιηθεί για τις συντεταγμένες x."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid "<i>yvar</i>: The variable to be used for the y-coordinates."
+msgstr ""
+"<i>yvar</i>: Η μεταβλητή που θα χρησιμοποιηθεί για τις συντεταγμένες y."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_pointtype</i>: A string that provides the default point type when "
+"the user chooses 'Default' for '<label id=\"pointtype\"/>'. The "
+"possibilities are p,l,b,o,h,s and S; the options for the <i>type</i> "
+"argument."
+msgstr ""
+"<i>default_pointtype</i>: Συμβολοσειρά που δίνει τον προεπιλεγμένο τύπο "
+"σημείου όταν ο χρήστης επιλέγει «Προεπιλογή» για το «<label id=\"pointtype\"/"
+">». Οι δυνατές τιμές είναι p, l, b, o, h, s και S, δηλαδή οι επιλογές του "
+"ορίσματος <i>type</i>."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_pointcolor</i>: A string that provides the default point color "
+"when the user chooses 'Default' for '<label id=\"pointcolor\"/>'. For "
+"various possibilities see the code color_chooser.xml; the options for the "
+"<i>col</i> argument."
+msgstr ""
+"<i>default_pointcolor</i>: Συμβολοσειρά που δίνει το προεπιλεγμένο χρώμα "
+"σημείου όταν ο χρήστης επιλέγει «Προεπιλογή» για το «<label id=\"pointcolor"
+"\"/>». Για τις δυνατές τιμές δείτε στον κώδικα του color_chooser.xml τις "
+"επιλογές του ορίσματος <i>col</i>."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_main</i>: A string specifying the <i>main</i> argument to <b>plot."
+"default</b>. By default this is \"\" which means that the main title "
+"generated by the plotting function is used. Note: The default is always used "
+"unquoted. If you want to specify a literal string add quotes, explicitly, as "
+"\"&amp;<i>quote;</i>\"."
+msgstr ""
+"<i>default_main</i>: Συμβολοσειρά που καθορίζει το όρισμα <i>main</i> της "
+"<b>plot.default</b>. Η προεπιλογή είναι \"\", οπότε χρησιμοποιείται ο κύριος "
+"τίτλος που δημιουργεί η συνάρτηση σχεδίασης. Σημείωση: Η προεπιλεγμένη τιμή "
+"χρησιμοποιείται πάντα χωρίς εισαγωγικά. Για να ορίσετε μια κυριολεκτική "
+"συμβολοσειρά, προσθέστε ρητά εισαγωγικά ως \"&amp;<i>quote;</i>\"."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_sub</i>: Similar to <i>main</i> above but for the subtitle "
+"argument <i>sub</i>."
+msgstr ""
+"<i>default_sub</i>: Όπως το <i>main</i> παραπάνω, για το όρισμα <i>sub</i> "
+"του υποτίτλου."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_xlab</i>: Similar to <i>main</i> above but for the X-label "
+"argument <i>xlab</i>."
+msgstr ""
+"<i>default_xlab</i>: Όπως το <i>main</i> παραπάνω, για το όρισμα <i>xlab</i> "
+"της ετικέτας του άξονα X."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>default_ylab</i>: Similar to <i>main</i> above but for the Y-label "
+"argument <i>ylab</i>."
+msgstr ""
+"<i>default_ylab</i>: Όπως το <i>main</i> παραπάνω, για το όρισμα <i>ylab</i> "
+"της ετικέτας του άξονα Y."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_log</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of '<label id=\"xlog\"/>' and '<label id=\"ylog\"/>' check boxes."
+msgstr ""
+"<i>allow_log</i>: Με την τιμή \"true\" εμφανίζονται τα πλαίσια ελέγχου "
+"«<label id=\"xlog\"/>» και «<label id=\"ylog\"/>» και με την τιμή \"false\" "
+"αποκρύπτονται."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_xlim</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of '<label id=\"xminvalue\"/>' and '<label id=\"xmaxvalue\"/>' "
+"input boxes."
+msgstr ""
+"<i>allow_xlim</i>: Με την τιμή \"true\" εμφανίζονται τα πεδία εισαγωγής "
+"«<label id=\"xminvalue\"/>» και «<label id=\"xmaxvalue\"/>» και με την τιμή "
+"\"false\" αποκρύπτονται."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_ylim</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of '<label id=\"yminvalue\"/>' and '<label id=\"ymaxvalue\"/>' "
+"input boxes."
+msgstr ""
+"<i>allow_ylim</i>: Με την τιμή \"true\" εμφανίζονται τα πεδία εισαγωγής "
+"«<label id=\"yminvalue\"/>» και «<label id=\"ymaxvalue\"/>» και με την τιμή "
+"\"false\" αποκρύπτονται."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_type</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of the '<label id=\"pointtypepage\"/>' tab."
+msgstr ""
+"<i>allow_type</i>: Με την τιμή \"true\" εμφανίζεται η καρτέλα «<label id="
+"\"pointtypepage\"/>» και με την τιμή \"false\" αποκρύπτεται."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_aspect</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of the '<label id=\"aspectratio\"/>' tab."
+msgstr ""
+"<i>allow_aspect</i>: Με την τιμή \"true\" εμφανίζεται η καρτέλα «<label id="
+"\"aspectratio\"/>» και με την τιμή \"false\" αποκρύπτεται."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>allow_grid</i>: Setting this to \"true\" (\"false\") enables (disables) "
+"the display of the '<label id=\"tab_grid\"/>' tab. If \"true\", the actual "
+"code for grid options can be extracted from code.calculate (see below) which "
+"in turn extracts it from grid_options.code.printout. Specifically, if the "
+"plot options plugin is embedded using an <i>id=\"plot_options\"</i> then the "
+"following call:<br> printIndented (\"\\t\", getRK_val (\"plot_options.code."
+"calculate\"));</br><br> after the plotting function should do the job.</br>"
+msgstr ""
+"<i>allow_grid</i>: Η τιμή \"true\" (\"false\") ενεργοποιεί (απενεργοποιεί) "
+"την εμφάνιση της καρτέλας «<label id=\"tab_grid\"/>». Αν η τιμή είναι \"true"
+"\", ο κώδικας για τις επιλογές πλέγματος μπορεί να εξαχθεί από το code."
+"calculate (δείτε παρακάτω), το οποίο με τη σειρά του τον εξάγει από το "
+"grid_options.code.printout. Συγκεκριμένα, αν το πρόσθετο επιλογών γραφήματος "
+"ενσωματώνεται με <i>id=\"plot_options\"</i>, αρκεί η παρακάτω κλήση:<br> "
+"printIndented (\"\\t\", getRK_val (\"plot_options.code.calculate\"));</"
+"br><br> μετά τη συνάρτηση σχεδίασης.</br>"
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"In order to allow flexible use, the generated options are separated into "
+"different sections:"
+msgstr ""
+"Για μεγαλύτερη ευελιξία στη χρήση, οι παραγόμενες επιλογές χωρίζονται σε "
+"ενότητες:"
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>code.preprocess</i>: Nothing yet, but will hopefully include some <b>par</"
+"b> options."
+msgstr ""
+"<i>code.preprocess</i>: Προς το παρόν δεν περιέχει τίποτα, αλλά αναμένεται "
+"να προστεθούν κάποιες επιλογές της <b>par</b>."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Default plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_options.rkh:58
+#, kde-format
+msgid ""
+"<i>code.calculate</i>: Currently this contains only the <b>grid</b>-options."
+msgstr ""
+"<i>code.calculate</i>: Προς το παρόν περιέχει μόνο τις επιλογές της <b>grid</"
+"b>."
+
+#. i18n: ectx: (Default plot options) <dialog label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:78
+#, kde-format
+msgid "Default plot options"
+msgstr "Προεπιλεγμένες επιλογές γραφήματος"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:80
+#, kde-format
+msgid "Title and margins"
+msgstr "Τίτλος και περιθώρια"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:82
+#, kde-format
+msgid "Main title"
+msgstr "Κύριος τίτλος"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Main title"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:83
+#, kde-format
+msgid "Main title (on top). Leave empty for default title"
+msgstr ""
+"Κύριος τίτλος (επάνω). Αφήστε το πεδίο κενό για τον προεπιλεγμένο τίτλο"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Main title"> <checkbox label="...">
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Subtitle"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:84
+#: rkward/plugins/distributions/../plots/plot_options.xml:88
+#, kde-format
+msgid "Interpret this label as literal (quoted) string"
+msgstr "Ερμηνεία της ετικέτας ως απλής συμβολοσειράς (σε εισαγωγικά)"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:86
+#, kde-format
+msgid "Subtitle"
+msgstr "Υπότιτλος"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Subtitle"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:87
+#, kde-format
+msgid "Sub-title (at bottom). Leave empty for default title"
+msgstr "Υπότιτλος (κάτω). Αφήστε το πεδίο κενό για τον προεπιλεγμένο τίτλο"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:90
+#, kde-format
+msgid "Custom margins"
+msgstr "Προσαρμοσμένα περιθώρια"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Custom margins"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:91
+#, kde-format
+msgid "Top"
+msgstr "Κορυφή"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Custom margins"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:92
+#, kde-format
+msgid "Bottom"
+msgstr "Κάτω"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Custom margins"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:93
+#, kde-format
+msgid "Left"
+msgstr "Αριστερά"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Title and margins"> <frame label="Custom margins"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:94
+#, kde-format
+msgid "Right"
+msgstr "Δεξιά"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:99
+#, kde-format
+msgid "Axes"
+msgstr "Άξονες"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:101
+#, kde-format
+msgid "Axis types"
+msgstr "Τύποι αξόνων"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis types"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:103
+#, kde-format
+msgid "Draw X axis"
+msgstr "Σχεδίαση άξονα X"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis types"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:104
+#, kde-format
+msgid "Draw Y axis"
+msgstr "Σχεδίαση άξονα Y"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis types"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:107
+#, kde-format
+msgid "X axis logarithmic"
+msgstr "Λογαριθμικός άξονας X"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis types"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:108
+#, kde-format
+msgid "Y axis logarithmic"
+msgstr "Λογαριθμικός άξονας Y"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:111
+#, kde-format
+msgid "Labels (leave empty for default)"
+msgstr "Ετικέτες (αφήστε κενές για τις προεπιλεγμένες)"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Labels (leave empty for default)"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:113
+#, kde-format
+msgid "X axis label"
+msgstr "Ετικέτα άξονα X"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Labels (leave empty for default)"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:114
+#, kde-format
+msgid "Y axis label"
+msgstr "Ετικέτα άξονα Y"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Labels (leave empty for default)"> <text>
+#: rkward/plugins/distributions/../plots/plot_options.xml:116
+#, kde-format
+msgid "Interpret these labels as literal (quoted) strings?"
+msgstr "Να ερμηνευτούν οι ετικέτες ως απλές συμβολοσειρές (σε εισαγωγικά);"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Labels (leave empty for default)"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:118
+#: rkward/plugins/distributions/../plots/plot_options.xml:119
+#, kde-format
+msgid "interpret as string"
+msgstr "ερμηνεία ως συμβολοσειράς"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:122
+#, kde-format
+msgid "Scale (Minimum/Maximum values for X/Y). Leave blank for automatic"
+msgstr ""
+"Κλίμακα (ελάχιστες/μέγιστες τιμές X/Y). Αφήστε κενό για αυτόματη επιλογή"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Scale (Minimum/Maximum values for X/Y). Leave blank for automatic"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:124
+#, kde-format
+msgid "Min X value"
+msgstr "Ελάχιστη τιμή X"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Scale (Minimum/Maximum values for X/Y). Leave blank for automatic"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:125
+#, kde-format
+msgid "Min Y value"
+msgstr "Ελάχιστη τιμή Y"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Scale (Minimum/Maximum values for X/Y). Leave blank for automatic"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:128
+#, kde-format
+msgid "Max X value"
+msgstr "Μέγιστη τιμή X"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Scale (Minimum/Maximum values for X/Y). Leave blank for automatic"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:129
+#, kde-format
+msgid "Max Y value"
+msgstr "Μέγιστη τιμή Y"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:132
+#, kde-format
+msgid "Axis Annotations"
+msgstr "Επισημάνσεις αξόνων"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis Annotations"> <dropdown label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:133
+#, kde-format
+msgid "Tick label orientation"
+msgstr "Προσανατολισμός ετικετών υποδιαιρέσεων"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> [...] <dropdown label="Tick label orientation"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:135
+#, kde-format
+msgid "Always parallel to the axis "
+msgstr "Πάντα παράλληλα προς τον άξονα "
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> [...] <dropdown label="Tick label orientation"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:136
+#, kde-format
+msgid "Always horizontal "
+msgstr "Πάντα οριζόντια "
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> [...] <dropdown label="Tick label orientation"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:137
+#, kde-format
+msgid "Always perpendicular to the axis "
+msgstr "Πάντα κάθετα προς τον άξονα "
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> [...] <dropdown label="Tick label orientation"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:138
+#, kde-format
+msgid "Always vertical "
+msgstr "Πάντα κατακόρυφα "
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Axes"> <frame label="Axis Annotations"> <input label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:141
+#, kde-format
+msgid "Tick label scale (relative to cex)"
+msgstr "Κλίμακα ετικετών υποδιαιρέσεων (σε σχέση με το cex)"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:148
+#, kde-format
+msgid "Points / Lines"
+msgstr "Σημεία / γραμμές"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:150
+#, kde-format
+msgid "Type of points/lines"
+msgstr "Τύπος σημείων/γραμμών"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:152
+#, kde-format
+msgid "Plot individual points "
+msgstr "Σχεδίαση μεμονωμένων σημείων"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:153
+#, kde-format
+msgid "Plot lines "
+msgstr "Σχεδίαση γραμμών"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:154
+#, kde-format
+msgid "Plot points connected by lines (both)"
+msgstr "Σχεδίαση σημείων συνδεδεμένων με γραμμές (και τα δύο)"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:155
+#, kde-format
+msgid "Plot points overlaid by lines "
+msgstr "Σχεδίαση σημείων με γραμμές από πάνω"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:156
+#, kde-format
+msgid "Plot vertical lines from points to the zero axis (high-density)"
+msgstr ""
+"Σχεδίαση κατακόρυφων γραμμών από τα σημεία έως τον άξονα του μηδενός (υψηλή "
+"πυκνότητα)"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:157
+#, kde-format
+msgid "Step-function plots: the left edge defines the point"
+msgstr "Γραφήματα βηματικής συνάρτησης: το αριστερό άκρο ορίζει το σημείο"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Points / Lines"> <dropdown label="Type of points/lines"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:158
+#, kde-format
+msgid "Step-function plots: the right edge defines the point"
+msgstr "Γραφήματα βηματικής συνάρτησης: το δεξί άκρο ορίζει το σημείο"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:164
+#, kde-format
+msgid "Aspect ratio y/x"
+msgstr "Λόγος διαστάσεων y/x"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Aspect ratio y/x"> <spinbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:166
+#, kde-format
+msgid "Aspect ratio"
+msgstr "Αναλογία διαστάσεων"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Aspect ratio y/x"> <text>
+#: rkward/plugins/distributions/../plots/plot_options.xml:167
+#, kde-format
+msgid ""
+"Note that if Aspect is a finite positive value then the window is set up so "
+"that one data unit in the x direction is equal in length to asp * one data "
+"unit in the y direction."
+msgstr ""
+"Αν ο λόγος διαστάσεων είναι πεπερασμένος θετικός αριθμός, το παράθυρο "
+"ρυθμίζεται έτσι ώστε το μήκος μίας μονάδας δεδομένων στην κατεύθυνση x να "
+"ισούται με το μήκος μίας μονάδας στην κατεύθυνση y επί asp."
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Aspect ratio y/x"> <text>
+#: rkward/plugins/distributions/../plots/plot_options.xml:168
+#, kde-format
+msgid ""
+"The special case Aspect == 1 produces plots where distances between points "
+"are represented accurately on screen. Values with Aspect > 1 can be used to "
+"produce more accurate maps when using latitude and longitude."
+msgstr ""
+"Στην ειδική περίπτωση που ο λόγος διαστάσεων είναι ίσος με 1, οι αποστάσεις "
+"μεταξύ σημείων αποδίδονται με ακρίβεια στην οθόνη. Με λόγο διαστάσεων "
+"μεγαλύτερο από 1 μπορείτε να δημιουργήσετε ακριβέστερους χάρτες όταν "
+"χρησιμοποιείτε γεωγραφικό πλάτος και μήκος."
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:172
+#, kde-format
+msgid "Grid"
+msgstr "Κάνναβος"
+
+#. i18n: ectx: (Default plot options) <dialog label="Default plot options"> <tab label="Grid"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_options.xml:173
+#, kde-format
+msgid "Add Grid to the plot"
+msgstr "Προσθήκη πλέγματος στο γράφημα"
+
+#. i18n: ectx: (Loaded from Step function plot options) <summary>
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:8
+#, kde-format
+msgid ""
+"Various graphical parameters for <b>plot.stepfun</b>. For detailed "
+"description of the individual parameters see the R reference on 'plot."
+"stepfun'."
+msgstr ""
+"Διάφορες παράμετροι γραφικών για την <b>plot.stepfun</b>. Για αναλυτική "
+"περιγραφή κάθε παραμέτρου δείτε την τεκμηρίωση της R για την «plot.stepfun»."
+
+#. i18n: ectx: (Loaded from Step function plot options) <usage>
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:11
+#, kde-format
+msgid ""
+"This is supposed to be used as an embedded plugin. All the elements are "
+"arguments to the plot.stepfun function. This plugin is useful in "
+"constructing <b>ecdf</b> plots."
+msgstr ""
+"Αυτό το πρόσθετο προορίζεται για ενσωμάτωση σε άλλα πρόσθετα. Όλα τα "
+"στοιχεία είναι ορίσματα της συνάρτησης plot.stepfun. Το πρόσθετο είναι "
+"χρήσιμο για τη δημιουργία γραφημάτων <b>ecdf</b>."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Add to current plot")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:15
+#, kde-format
+msgid ""
+"This is the <i>add</i> argument. This option might be disabled by the "
+"embedding plugin."
+msgstr ""
+"Το όρισμα <i>add</i>. Το πρόσθετο που ενσωματώνει αυτό το στοιχείο μπορεί να "
+"απενεργοποιήσει την επιλογή."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Line type for all lines")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:16
+#, kde-format
+msgid "This is the <i>lty</i> argument."
+msgstr "Αντιστοιχεί στο όρισμα <i>lty</i>."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Draw points")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:17
+#, kde-format
+msgid ""
+"This is the <i>do.points</i> argument. Uncheck this option if points are NOT "
+"to be drawn."
+msgstr ""
+"Το όρισμα <i>do.points</i>. Αποεπιλέξτε το αν ΔΕΝ θέλετε να σχεδιαστούν "
+"σημεία."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:18
+#, kde-format
+msgid ""
+"This is the <i>col.points</i> argument. Leave this as 'default' for using "
+"the standard color settings from par()."
+msgstr ""
+"Το όρισμα <i>col.points</i>. Αφήστε την «Προεπιλογή» για να χρησιμοποιηθούν "
+"οι τυπικές ρυθμίσεις χρώματος της par()."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Horizontal Lines")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:19
+#, kde-format
+msgid "This is the <i>col.hor</i> argument."
+msgstr "Αντιστοιχεί στο όρισμα <i>col.hor</i>."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Draw vertical lines")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:20
+#, kde-format
+msgid ""
+"This is the <i>verticals</i> arguments. Uncheck this option if vertical "
+"lines are NOT to be drawn."
+msgstr ""
+"Το όρισμα <i>verticals</i>. Αποεπιλέξτε το αν ΔΕΝ θέλετε να σχεδιαστούν "
+"κατακόρυφες γραμμές."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:21
+#, kde-format
+msgid "This is the <i>col.vert</i> argument."
+msgstr "Αντιστοιχεί στο όρισμα <i>col.vert</i>."
+
+#. i18n: ectx: (Loaded from Step function plot options) <settings> <setting> (refers to element labelled "For y = 1 line")
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:23
+#, kde-format
+msgid ""
+"The above two options are not for <b>plot.stepfun</b>, but rather for "
+"<b>ecdf</b>. These are visible only in the context of 'ecdf'. They are used "
+"to set the color for the horizontal lines at y = 0 and y = 1 respectively. "
+"Specifically, this is the <i>col.01line</i> argument to <b>ecdf</b>. If only "
+"one is provided (i.e the other is set as 'Default') then both the line are "
+"of the same (specified) color. Otherwise (i.e., when both the colors are "
+"provided) both the colors are provided as a character vector of length two."
+msgstr ""
+"Οι δύο παραπάνω επιλογές δεν αφορούν τη <b>plot.stepfun</b> αλλά την "
+"<b>ecdf</b>. Εμφανίζονται μόνο κατά τη χρήση της «ecdf». Καθορίζουν το χρώμα "
+"των οριζόντιων γραμμών στα y = 0 και y = 1 αντίστοιχα. Συγκεκριμένα, "
+"αντιστοιχούν στο όρισμα <i>col.01line</i> της <b>ecdf</b>. Αν δοθεί μόνο ένα "
+"χρώμα (και για το άλλο παραμείνει η «Προεπιλογή»), χρησιμοποιείται και για "
+"τις δύο γραμμές. Αν δοθούν και τα δύο χρώματα, μεταβιβάζονται ως διάνυσμα "
+"χαρακτήρων μήκους δύο."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"<i>default_dopoints</i>: Setting this to \"true\" (\"false\") toggles the "
+"state of the '<label id=\"do_points\"/>' check box."
+msgstr ""
+"<i>default_dopoints</i>: Η τιμή \"true\" επιλέγει το πλαίσιο «<label id="
+"\"do_points\"/>» και η τιμή \"false\" το αποεπιλέγει."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"<i>default_verticals</i>: Setting this to \"true\" (\"false\") toggles the "
+"state of the '<label id=\"verticals\"/>' check box."
+msgstr ""
+"<i>default_verticals</i>: Η τιμή \"true\" επιλέγει το πλαίσιο «<label id="
+"\"verticals\"/>» και η τιμή \"false\" το αποεπιλέγει."
+
+#. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
+#. i18n: ectx: (Loaded from Step function plot options) <technical>
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.rkh:31
+#, kde-format
+msgid ""
+"<i>allow_col01line</i>: Setting this to \"true\" (\"false\") enables "
+"(disables) the display of the two frames ('<label id=\"frame_col_y0\"/>' and "
+"'<label id=\"frame_col_y0\"/>') for <i>col.01line</i> option to <b>ecdf</b>."
+msgstr ""
+"<i>allow_col01line</i>: Με την τιμή \"true\" εμφανίζονται και με την τιμή "
+"\"false\" αποκρύπτονται τα δύο πλαίσια («<label id=\"frame_col_y0\"/>» και "
+"«<label id=\"frame_col_y0\"/>») για την επιλογή <i>col.01line</i> της "
+"<b>ecdf</b>."
+
+#. i18n: ectx: (Step function plot options) <dialog label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:33
+#, kde-format
+msgid "Step function plot options"
+msgstr "Επιλογές γραφήματος βηματικής συνάρτησης"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:35
+#, kde-format
+msgid "Options"
+msgstr "Επιλογές"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:36
+#, kde-format
+msgid "Add to current plot"
+msgstr "Προσθήκη στο τρέχον γράφημα"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:37
+#, kde-format
+msgid "Line type for all lines"
+msgstr "Τύπος γραμμής για όλες τις γραμμές"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Options"> <dropdown label="Line type for all lines"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="Line type"> <option label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:38
+#: rkward/plugins/distributions/../x11device/grid.xml:51
+#, kde-format
+msgid "Default"
+msgstr "Προκαθορισμένο"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:47
+#, kde-format
+msgid "Points"
+msgstr "Σημεία"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Points"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:48
+#, kde-format
+msgid "Draw points"
+msgstr "Σχεδίαση σημείων"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:53
+#, kde-format
+msgid "Horizontal Lines"
+msgstr "Οριζόντιες γραμμές"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:56
+#, kde-format
+msgid "Vertical lines"
+msgstr "Κατακόρυφες γραμμές"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="Vertical lines"> <checkbox label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:57
+#, kde-format
+msgid "Draw vertical lines"
+msgstr "Σχεδίαση κατακόρυφων γραμμών"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:62
+#, kde-format
+msgid "For y = 0 line"
+msgstr "Για τη γραμμή y = 0"
+
+#. i18n: ectx: (Step function plot options) <dialog label="Step function plot options"> <frame label="...">
+#: rkward/plugins/distributions/../plots/plot_stepfun_options.xml:65
+#, kde-format
+msgid "For y = 1 line"
+msgstr "Για τη γραμμή y = 1"
+
+#. i18n: ectx: <snippets> <snippet> <author name="...">
+#: rkward/plugins/distributions/../pluginmap_meta.inc:9
+#, kde-format
+msgctxt "Author name"
+msgid "RKWard Team"
+msgstr "Ομάδα του RKWard"
+
+#. i18n: ectx: (Internal plugin for automated testing) <dialog label="...">
+#: rkward/plugins/distributions/../testing/run_code.xml:10
+#, kde-format
+msgid "Internal plugin for automated testing"
+msgstr "Εσωτερικό πρόσθετο για αυτοματοποιημένες δοκιμές"
+
+#. i18n: ectx: (Loaded from Grid options) <summary>
+#: rkward/plugins/distributions/../x11device/grid.rkh:8
+#, kde-format
+msgid ""
+"Various parameters for the <b>grid</b>. For detailed description of the "
+"individual parameters see the R reference on 'grid'. Note that this works "
+"only when standard (traditional S) graphics functions (see library(help="
+"\"graphics\")) are used to construct the plot. This does not work for "
+"trellis graphics devices (see <link href=\"rkward://rhelp/Lattice\"/> for "
+"some information)."
+msgstr ""
+"Διάφορες παράμετροι για τη <b>grid</b>. Για αναλυτική περιγραφή κάθε "
+"παραμέτρου δείτε την τεκμηρίωση της R για τη «grid». Η λειτουργία διατίθεται "
+"μόνο για γραφήματα που δημιουργούνται με τις τυπικές συναρτήσεις γραφικών "
+"της παραδοσιακής S (δείτε library(help=\"graphics\")). Δεν λειτουργεί σε "
+"συσκευές γραφικών Trellis (για πληροφορίες δείτε <link href=\"rkward://rhelp/"
+"Lattice\"/>)."
+
+#. i18n: ectx: (Loaded from Grid options) <usage>
+#: rkward/plugins/distributions/../x11device/grid.rkh:11
+#, kde-format
+msgid ""
+"This may or may not be used as an embedded plugin. When used on a trellis "
+"device the produced error message is displayed."
+msgstr ""
+"Το πρόσθετο μπορεί να χρησιμοποιηθεί είτε ενσωματωμένο είτε αυτόνομα. Όταν "
+"χρησιμοποιείται σε συσκευή Trellis, εμφανίζεται το μήνυμα σφάλματος που "
+"προκύπτει."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Number of X cells")
+#: rkward/plugins/distributions/../x11device/grid.rkh:15
+#, kde-format
+msgid ""
+"This is the <i>nx</i> argument. The default is NULL, in which case, the "
+"vertical lines are drawn at the xaxis ticks. Select None to not draw the "
+"vertical lines. Select 'Specify below' to provide a specified (to be "
+"specified below) number of vertical lines in the grid."
+msgstr ""
+"Το όρισμα <i>nx</i>. Η προεπιλογή είναι NULL, οπότε οι κατακόρυφες γραμμές "
+"σχεδιάζονται στις υποδιαιρέσεις του άξονα x. Επιλέξτε «Καμία» για να μη "
+"σχεδιαστούν κατακόρυφες γραμμές ή «Καθορισμός παρακάτω» για να ορίσετε "
+"παρακάτω το πλήθος των κατακόρυφων γραμμών του πλέγματος."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "X Cells")
+#: rkward/plugins/distributions/../x11device/grid.rkh:16
+#, kde-format
+msgid ""
+"This is the <i>nx</i> argument, when 'Specify below' is selected in the "
+"above option list."
+msgstr ""
+"Το όρισμα <i>nx</i> όταν στην παραπάνω λίστα έχετε επιλέξει «Καθορισμός "
+"παρακάτω»."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Number of Y cells")
+#: rkward/plugins/distributions/../x11device/grid.rkh:17
+#, kde-format
+msgid ""
+"This is the <i>ny</i> argument. Similar to <i>nx</i>. See the explanation on "
+"number of x cells above."
+msgstr ""
+"Το όρισμα <i>ny</i>. Είναι ανάλογο του <i>nx</i>. Δείτε παραπάνω την εξήγηση "
+"για το πλήθος κελιών στον άξονα x."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Y Cells")
+#: rkward/plugins/distributions/../x11device/grid.rkh:18
+#, kde-format
+msgid ""
+"This is the <i>ny</i> argument when a specified (by the user) number of y "
+"cells are to be used. Similar to x cells."
+msgstr ""
+"Το όρισμα <i>ny</i> όταν ο χρήστης ορίζει το πλήθος κελιών στον άξονα y. "
+"Ισχύει ό,τι και για τα κελιά στον άξονα x."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Custom Line width")
+#: rkward/plugins/distributions/../x11device/grid.rkh:19
+#, kde-format
+msgid ""
+"Check this option to use a custom line width. In which case, provide the "
+"width below."
+msgstr ""
+"Ενεργοποιήστε αυτή την επιλογή για να ορίσετε δικό σας πάχος γραμμής. Δώστε "
+"το πάχος παρακάτω."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Line width")
+#: rkward/plugins/distributions/../x11device/grid.rkh:20
+#, kde-format
+msgid "This is the <i>lwd</i> argument. Check the above option to use this."
+msgstr ""
+"Το όρισμα <i>lwd</i>. Για να το χρησιμοποιήσετε, ενεργοποιήστε την παραπάνω "
+"επιλογή."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Line type")
+#: rkward/plugins/distributions/../x11device/grid.rkh:21
+#, kde-format
+msgid ""
+"This is the <i>lty</i> argument. Choosing Default will not add any arguments "
+"to the grid function call, hence the default line type will be used."
+msgstr ""
+"Το όρισμα <i>lty</i>. Με την «Προεπιλογή» δεν προστίθεται όρισμα στην κλήση "
+"της grid και χρησιμοποιείται ο προεπιλεγμένος τύπος γραμμής."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Color")
+#: rkward/plugins/distributions/../x11device/grid.rkh:22
+#, kde-format
+msgid ""
+"This is the <i>col</i> argument. The Default option is similar to that of "
+"Line type (see above)."
+msgstr ""
+"Το όρισμα <i>col</i>. Η «Προεπιλογή» λειτουργεί όπως και στον τύπο γραμμής "
+"(δείτε παραπάνω)."
+
+#. i18n: ectx: (Loaded from Grid options) <settings> <setting> (refers to element labelled "Equilogs")
+#: rkward/plugins/distributions/../x11device/grid.rkh:23
+#, kde-format
+msgid ""
+"This is the <i>equilogs</i> argument. Uncheck this option to set "
+"<i>equilogs=FALSE</i>."
+msgstr ""
+"Το όρισμα <i>equilogs</i>. Αποεπιλέξτε το για να ορίσετε <i>equilogs=FALSE</"
+"i>."
+
+#. i18n: ectx: (Grid options) <dialog label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:25
+#, kde-format
+msgid "Grid options"
+msgstr "Επιλογές πλέγματος"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:28
+#, kde-format
+msgid "Number of X cells"
+msgstr "Πλήθος κελιών στον άξονα X"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of X cells"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of Y cells"> <option label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:29
+#: rkward/plugins/distributions/../x11device/grid.xml:37
+#, kde-format
+msgid "At the ticks"
+msgstr "Στις υποδιαιρέσεις"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of X cells"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of Y cells"> <option label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:30
+#: rkward/plugins/distributions/../x11device/grid.xml:38
+#, kde-format
+msgid "None"
+msgstr "Κανένα"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of X cells"> <option label="...">
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="Number of Y cells"> <option label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:31
+#: rkward/plugins/distributions/../x11device/grid.xml:39
+#, kde-format
+msgid "Specify below"
+msgstr "Καθορισμός παρακάτω"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <spinbox label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:33
+#, kde-format
+msgid "X Cells"
+msgstr "Κελιά X"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <radio label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:36
+#, kde-format
+msgid "Number of Y cells"
+msgstr "Πλήθος κελιών στον άξονα Y"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <spinbox label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:41
+#, kde-format
+msgid "Y Cells"
+msgstr "Κελιά Y"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <checkbox label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:45
+#, kde-format
+msgid "Custom Line width"
+msgstr "Προσαρμοσμένο πάχος γραμμής"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <checkbox label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:46
+#, kde-format
+msgid "Equilogs"
+msgstr "Ίσα διαστήματα σε λογαριθμική κλίμακα (equilogs)"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <spinbox label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:49
+#, kde-format
+msgid "Line width"
+msgstr "Πλάτος γραμμής"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <dropdown label="...">
+#: rkward/plugins/distributions/../x11device/grid.xml:50
+#, kde-format
+msgid "Line type"
+msgstr "Τύπος γραμμής"
+
+#. i18n: ectx: (Grid options) <dialog label="Grid options"> <text>
+#: rkward/plugins/distributions/../x11device/grid.xml:63
+#, kde-format
+msgid "Note: Not applicable for Trellis type devices!"
+msgstr "Σημείωση: Δεν ισχύει για συσκευές τύπου Trellis!"
