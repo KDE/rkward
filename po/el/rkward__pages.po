@@ -1,0 +1,3029 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the rkward package.
+#
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: rkward\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 00:10+0000\n"
+"PO-Revision-Date: 2026-12-23 23:20+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
+"Language-Team: Greek <kde-i18n-el@kde.org>\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 25.12.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Πέτρος Βιδάλης"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "pvidalis@gmail.com"
+
+#. i18n: ectx: (RKWard Add-Ons) <title>
+#: rkward/pages/rkward_addons.rkh:8
+#, kde-format
+msgid "RKWard Add-Ons"
+msgstr "Επεκτάσεις του RKWard"
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid ""
+"To offer you the best features, RKWard combines different technologies. "
+"Arguably this can make it a bit confusing on where to find the addon "
+"features you are looking for."
+msgstr ""
+"Για να σας προσφέρει τις καλύτερες δυνατές λειτουργίες, το RKWard συνδυάζει "
+"διαφορετικές τεχνολογίες. Αυτό όμως μπορεί να σας δυσκολέψει λίγο όταν "
+"αναζητάτε κάποια πρόσθετη λειτουργία."
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid "In a nutshell:"
+msgstr "Με λίγα λόγια:"
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid ""
+"<strong>R packages</strong> offer a sheer incredible amount of data "
+"algorithms and tools. This functionality is (mostly) provided in the form of "
+"additional R functions that you can use in scripts, or in the interactive R "
+"console."
+msgstr ""
+"Τα <strong>πακέτα της R</strong> προσφέρουν εντυπωσιακό πλήθος αλγορίθμων "
+"και εργαλείων για την επεξεργασία δεδομένων. Οι δυνατότητες αυτές παρέχονται "
+"κυρίως με τη μορφή πρόσθετων συναρτήσεων της R που μπορείτε να "
+"χρησιμοποιήσετε σε σενάρια ή στη διαδραστική κονσόλα της R."
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid ""
+"<strong>Kate add-ons</strong>: Kate is the engine behind RKWard's script "
+"editor. It comes with powerful add-on features, many of which should come "
+"pre-installed with RKWard. However, due to their sheer number, not all are "
+"activated by default. It can further be extended with custom scripts, or "
+"color-schemes."
+msgstr ""
+"<strong>Πρόσθετα του Kate</strong>: Στο Kate βασίζεται ο επεξεργαστής "
+"σεναρίων του RKWard. Διαθέτει ισχυρές πρόσθετες λειτουργίες, πολλές από τις "
+"οποίες κανονικά εγκαθίστανται μαζί με το RKWard. Λόγω του μεγάλου αριθμού "
+"τους, όμως, δεν ενεργοποιούνται όλες από προεπιλογή. Μπορείτε να επεκτείνετε "
+"περαιτέρω το Kate με δικά σας σενάρια ή χρωματικά θέματα."
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid ""
+"<strong>RKWard plugins</strong>: If you are looking for a graphical dialog "
+"to help you import/convert/analyse/visualize your data, such dialogs are "
+"mostly implemented as plugin-ins in RKWard. Many such plugins are available "
+"for download, separately."
+msgstr ""
+"<strong>Πρόσθετα του RKWard</strong>: Αν αναζητάτε κάποιον γραφικό διάλογο "
+"για την εισαγωγή, μετατροπή, ανάλυση ή οπτικοποίηση των δεδομένων σας, στο "
+"RKWard οι περισσότεροι τέτοιοι διάλογοι υλοποιούνται ως πρόσθετα. Πολλά από "
+"αυτά διατίθενται χωριστά για λήψη."
+
+#. i18n: ectx: (RKWard Add-Ons) <summary>
+#: rkward/pages/rkward_addons.rkh:9
+#, kde-format
+msgid ""
+"The following sections deal with these, in turn, showing you how to find / "
+"install, what you need."
+msgstr ""
+"Οι επόμενες ενότητες παρουσιάζουν διαδοχικά αυτές τις κατηγορίες και εξηγούν "
+"πώς να βρείτε και να εγκαταστήσετε ό,τι χρειάζεστε."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="...">
+#: rkward/pages/rkward_addons.rkh:24
+#, kde-format
+msgid "R packages"
+msgstr "Πακέτα της R"
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="R packages">
+#: rkward/pages/rkward_addons.rkh:24
+#, kde-format
+msgid ""
+"In addition to the regular R command line tools for managing R packages (see "
+"<link href=\"rkward://rhelp/install.packages\"/>), RKWard offers a graphical "
+"dialog to search, install and/or load packages (Settings->Manage R packages "
+"and plugins)."
+msgstr ""
+"Εκτός από τα συνήθη εργαλεία γραμμής εντολών της R για τη διαχείριση πακέτων "
+"(δείτε <link href=\"rkward://rhelp/install.packages\"/>), το RKWard παρέχει "
+"γραφικό διάλογο για αναζήτηση, εγκατάσταση και φόρτωση πακέτων (Ρυθμίσεις-"
+">Διαχείριση πακέτων και προσθέτων της R)."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="R packages">
+#: rkward/pages/rkward_addons.rkh:24
+#, kde-format
+msgid ""
+"Note that, by default, R packages are distributed as compiled binaries on "
+"Windows and MacOS, but not Linux. While for the latter, installation from "
+"source is fully automated, you may still have to install additional "
+"libraries or other software for the compilation."
+msgstr ""
+"Από προεπιλογή, τα πακέτα της R διανέμονται ως μεταγλωττισμένα δυαδικά "
+"αρχεία σε Windows και macOS, αλλά όχι σε Linux. Στο Linux, παρότι η "
+"εγκατάσταση από τον πηγαίο κώδικα είναι πλήρως αυτοματοποιημένη, ίσως "
+"χρειαστεί να εγκαταστήσετε επιπλέον βιβλιοθήκες ή άλλο λογισμικό για τη "
+"μεταγλώττιση."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="...">
+#: rkward/pages/rkward_addons.rkh:32
+#, kde-format
+msgid "Kate Add-ons"
+msgstr "Επεκτάσεις του Kate"
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="Kate Add-ons">
+#: rkward/pages/rkward_addons.rkh:32
+#, kde-format
+msgid ""
+"<link href=\"https://kate.kde.org\">Kate</link> is a very powerful text "
+"editor using the same text editing component that is also used in RKWard. It "
+"also comes with a variety of add-ons, e.g. for creating code snippets, or "
+"for managing projects in a git repository. Some of these - like e.g. the C++ "
+"backtrace navigation tool do not make much sense in the context of RKWard, "
+"but many do. To explore what is available, make sure you have kate "
+"installed, then visit <link href=\"rkward://settings/addons\">Settings-"
+">Addons</link>. Addons shown in bold have been reported to be useful and "
+"work well in RKWard, but feel free to explore the others, too."
+msgstr ""
+"Το <link href=\"https://kate.kde.org\">Kate</link> είναι ένας πολύ ισχυρός "
+"επεξεργαστής κειμένου που χρησιμοποιεί το ίδιο συστατικό επεξεργασίας "
+"κειμένου με το RKWard. Διαθέτει επίσης ποικιλία προσθέτων, π.χ. για τη "
+"δημιουργία αποσπασμάτων κώδικα ή τη διαχείριση έργων σε αποθετήριο Git. "
+"Ορισμένα, όπως το εργαλείο πλοήγησης στο ίχνος στοίβας της C++, έχουν μικρή "
+"χρησιμότητα στο RKWard, πολλά άλλα όμως είναι χρήσιμα. Για να δείτε τι "
+"διατίθεται, βεβαιωθείτε ότι έχετε εγκαταστήσει το Kate και επιλέξτε <link "
+"href=\"rkward://settings/addons\">Ρυθμίσεις->Πρόσθετα</link>. Σύμφωνα με "
+"αναφορές χρηστών, τα πρόσθετα με έντονη γραφή είναι χρήσιμα και λειτουργούν "
+"καλά στο RKWard. Μπορείτε βέβαια να δοκιμάσετε και τα υπόλοιπα."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="...">
+#: rkward/pages/rkward_addons.rkh:39
+#, kde-format
+msgid "RKWard Plugins"
+msgstr "Πρόσθετα του RKWard"
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="RKWard Plugins">
+#: rkward/pages/rkward_addons.rkh:39
+#, kde-format
+msgid ""
+"RKWard plugins can be installed from a variety of sources, but the usual "
+"distribution of add-on packages is via R packages. To look for R packages "
+"that provide RKWard graphical dialogs, use the regular dialog (<link href="
+"\"rkward://actions/rpackage_install\">Settings->Manage R packages and "
+"plugins</link>), and check the option \"Show only packages providing RKWard "
+"dialogs\"."
+msgstr ""
+"Μπορείτε να εγκαταστήσετε πρόσθετα του RKWard από διάφορες πηγές, συνήθως "
+"όμως διανέμονται μέσω πακέτων της R. Για να αναζητήσετε πακέτα της R που "
+"παρέχουν γραφικούς διαλόγους του RKWard, ανοίξτε τον συνηθισμένο διάλογο "
+"(<link href=\"rkward://actions/rpackage_install\">Ρυθμίσεις->Διαχείριση "
+"πακέτων και προσθέτων της R</link>) και επιλέξτε «Εμφάνιση μόνο πακέτων που "
+"παρέχουν διαλόγους για το RKWard»."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="RKWard Plugins">
+#: rkward/pages/rkward_addons.rkh:39
+#, kde-format
+msgid ""
+"Not all RKWard plugins packaged this way will be visible in the R package "
+"installation dialog, as they are not hosted (yet) in the default "
+"repositories, notably, at the time of this writing, the very extensive <link "
+"href=\"https://github.com/rkward-community/rk.Teaching\">rk.Teaching</link> "
+"set of plugins. Many of these are hosted on platforms such as github.com, "
+"and knowing the repository url, can be installed with few clicks, using "
+"<link href=\"rkward://runplugin/rkward::install_from_git/fullURL."
+"text=https://github.com/rkward-community/rk.Teaching.git\">this dialog</"
+"link> (pre-initialized for installation of rk.Teaching)."
+msgstr ""
+"Στον διάλογο εγκατάστασης πακέτων της R δεν εμφανίζονται όλα τα πρόσθετα του "
+"RKWard που διανέμονται με αυτόν τον τρόπο, επειδή ορισμένα δεν φιλοξενούνται "
+"ακόμη στα προεπιλεγμένα αποθετήρια. Χαρακτηριστικό παράδειγμα, τη στιγμή που "
+"γράφονται αυτές οι γραμμές, είναι η εκτενέστατη συλλογή προσθέτων <link href="
+"\"https://github.com/rkward-community/rk.Teaching\">rk.Teaching</link>. "
+"Πολλά τέτοια πρόσθετα φιλοξενούνται σε πλατφόρμες όπως το github.com. Αν "
+"γνωρίζετε τη διεύθυνση URL του αποθετηρίου, μπορείτε να τα εγκαταστήσετε με "
+"λίγα κλικ από <link href=\"rkward://runplugin/rkward::install_from_git/"
+"fullURL.text=https://github.com/rkward-community/rk.Teaching.git\">αυτόν τον "
+"διάλογο</link> (ήδη ρυθμισμένο για την εγκατάσταση του rk.Teaching)."
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="...">
+#: rkward/pages/rkward_addons.rkh:47
+#, kde-format
+msgid "Creating your own RKWard Plugins"
+msgstr "Δημιουργία δικών σας πρόσθετων για το RKWard"
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="Creating your own RKWard Plugins">
+#: rkward/pages/rkward_addons.rkh:47
+#, kde-format
+msgid "Still missing something?"
+msgstr "Εξακολουθεί να σας λείπει κάτι;"
+
+#. i18n: ectx: (RKWard Add-Ons) <section title="Creating your own RKWard Plugins">
+#: rkward/pages/rkward_addons.rkh:47
+#, kde-format
+msgid ""
+"Check out the <link href=\"help:/rkwardplugins/index.html\">Introduction to "
+"Writing Plugins for RKWard</link> (<link href=\"https://rkward.kde.org/doc/"
+"rkwardplugins/\">most recent version online</link>) to learn how easy it is "
+"to enhance RKWard with your custom dialogs. And if you like, how to share "
+"your work with the community of RKWard users. See the <link href=\"rkward://"
+"rhelp/rkward-package\">rkward package overview</link> for RKWard specific "
+"function for development and scripting."
+msgstr ""
+"Διαβάστε την <link href=\"help:/rkwardplugins/index.html\">Εισαγωγή στη "
+"συγγραφή προσθέτων για το RKWard</link> (<link href=\"https://rkward.kde.org/"
+"doc/rkwardplugins/\">πιο πρόσφατη έκδοση στο διαδίκτυο</link>) για να δείτε "
+"πόσο εύκολα μπορείτε να επεκτείνετε το RKWard με δικούς σας διαλόγους και, "
+"αν θέλετε, να μοιραστείτε τη δουλειά σας με την κοινότητα χρηστών του. Για "
+"τις ειδικές συναρτήσεις του RKWard για ανάπτυξη και συγγραφή σεναρίων δείτε "
+"την <link href=\"rkward://rhelp/rkward-package\">επισκόπηση του πακέτου "
+"rkward</link>."
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <title>
+#: rkward/pages/rkward_code_navigation.rkh:8
+#, kde-format
+msgid "Code Navigation and Quick Code Navigation Mode"
+msgstr "Πλοήγηση στον κώδικα και γρήγορη πλοήγηση"
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <summary>
+#: rkward/pages/rkward_code_navigation.rkh:9
+#, kde-format
+msgid ""
+"The code navigation feature in script editor windows allows you to navigate "
+"R code based on its syntactical structure, e.g. quickly jumping to the next "
+"statement outside the current scope or to the previous top level statement. "
+"Several navigation features are deliberately close to debugging in R's <link "
+"href=\"rkward://rhelp/browser\">browser()</link>-command, but importantly "
+"this works entirely without actually running the code."
+msgstr ""
+"Η πλοήγηση στον κώδικα στα παράθυρα του επεξεργαστή σεναρίων σάς επιτρέπει "
+"να μετακινείστε στον κώδικα R με βάση τη συντακτική του δομή. Για "
+"παράδειγμα, μπορείτε να μεταβείτε γρήγορα στην επόμενη εντολή εκτός της "
+"τρέχουσας εμβέλειας ή στην προηγούμενη εντολή ανώτατου επιπέδου. Αρκετές "
+"λειτουργίες πλοήγησης θυμίζουν σκόπιμα την αποσφαλμάτωση με την εντολή <link "
+"href=\"rkward://rhelp/browser\">browser()</link> της R, με τη σημαντική "
+"διαφορά ότι ο κώδικας δεν εκτελείται καθόλου."
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="...">
+#: rkward/pages/rkward_code_navigation.rkh:15
+#, kde-format
+msgid "Available commands"
+msgstr "Διαθέσιμες εντολές"
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="Available commands">
+#: rkward/pages/rkward_code_navigation.rkh:15
+#, kde-format
+msgid ""
+"The code navigation feature is available from the <i>Run</i>-menu, and the "
+"context menu in script (R or R markdown) windows in two variants: The first "
+"option is to simply select individual navigation actions directly from the "
+"menu. Secondly, however, the \"Quick Code Navigation Mode\" (top entry in "
+"the menu; default keyboard shortcut is \"Meta+n\") allows you to navigate "
+"your sources very quickly. Once in this mode, subsequent single key presses "
+"invoke the following actions:"
+msgstr ""
+"Η πλοήγηση στον κώδικα διατίθεται από το μενού <i>Εκτέλεση</i> και από το "
+"μενού περιβάλλοντος στα παράθυρα σεναρίων (R ή R Markdown) με δύο τρόπους. "
+"Μπορείτε να επιλέγετε μεμονωμένες ενέργειες πλοήγησης απευθείας από το "
+"μενού. Εναλλακτικά, με τη «Λειτουργία γρήγορης πλοήγησης στον κώδικα» (πρώτη "
+"επιλογή του μενού, προεπιλεγμένη συντόμευση «Meta+n») μπορείτε να "
+"μετακινείστε πολύ γρήγορα στον πηγαίο σας κώδικα. Αφού την ενεργοποιήσετε, "
+"με το πάτημα ενός μόνο πλήκτρου εκτελείτε τις παρακάτω ενέργειες:"
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="Available commands">
+#: rkward/pages/rkward_code_navigation.rkh:15
+#, kde-format
+msgid ""
+"<table border=\"0\"> <tr><td><tt><b>n / N</b></tt></td><td>Go to the next "
+"(n) or previous (N) statement at the current level, or the next outer level</"
+"td></tr> <tr><td><tt><b>i / I</b></tt></td><td>Like n/N, but also step into "
+"inner contexts (such as the definition of a function)</td></tr> "
+"<tr><td><tt><b>o / O</b></tt></td><td>Jump directly to the next / previous "
+"statement outside the current level (e.g. the first statement after a "
+"function body)</td></tr> <tr><td><tt><b>t / T</b></tt></td><td>Go to the "
+"next / previous statement at the topmost level of the script</td></tr> "
+"<tr><td><tt><b>c / C</b></tt></td><td>(For R Markdown documents, only:) Go "
+"to the next / previous code chunk</td></tr> <tr><td><tt><b>1 / !</b></tt></"
+"td><td>Go to the top / bottom of the document</td></tr> <tr><td><tt><b>s</"
+"b></tt></td><td>Select the current statement</td></tr> <tr><td><tt><b>S</b></"
+"tt></td><td>(For R Markdown documents, only:) Select add code in the current "
+"chunk</td></tr> <tr><td><tt><b>r</b></tt></td><td>Run the current statement "
+"and advance to the next statement (equivalent to the sequence <tt>s - Ctrl"
+"+Return - n</tt>)</td></tr> <tr><td><tt><b>Backspace</b></tt></td><td>Go "
+"back to the position before the latest action</td></tr> <tr><td><tt><b>Esc</"
+"b></tt></td><td>Exit Quick Code Navigation mode, and reset the cursor / "
+"selection to the state before entering it</td></tr> <tr><td><tt><b>Return</"
+"b></tt></td><td>Exit Quick Code Navigation mode, keeping current position/"
+"selection</td></tr> <tr><td/><td>Quick Code Navigation mode will also end, "
+"if you click anywhere else in the script, switch to a different window, or "
+"the script is modified</td></tr> <tr><td colspan=\"2\"> </td></tr> <tr><td "
+"colspan=\"2\">Finally, you can continue to use regular shortcuts, while in "
+"Quick Code Navigation mode. This includes, importantly:</td></tr> "
+"<tr><td><tt><b>Ctrl+Return</b></tt></td><td>Run the current line or "
+"selection</td></tr> </table>"
+msgstr ""
+"<table border=\"0\"> <tr><td><tt><b>n / N</b></tt></td><td>Μετάβαση στην "
+"επόμενη (n) ή την προηγούμενη (N) εντολή του τρέχοντος ή του αμέσως "
+"εξωτερικού επιπέδου</td></tr> <tr><td><tt><b>i / I</b></tt></td><td>Όπως τα "
+"n/N, αλλά με είσοδο και σε εσωτερικά τμήματα (όπως ο ορισμός μιας "
+"συνάρτησης)</td></tr> <tr><td><tt><b>o / O</b></tt></td><td>Άμεση μετάβαση "
+"στην επόμενη ή προηγούμενη εντολή εκτός του τρέχοντος επιπέδου (π.χ. στην "
+"πρώτη εντολή μετά το σώμα μιας συνάρτησης)</td></tr> <tr><td><tt><b>t / T</"
+"b></tt></td><td>Μετάβαση στην επόμενη ή προηγούμενη εντολή στο ανώτατο "
+"επίπεδο του σεναρίου</td></tr> <tr><td><tt><b>c / C</b></tt></td><td>(Μόνο "
+"για έγγραφα R Markdown) Μετάβαση στο επόμενο ή προηγούμενο τμήμα κώδικα</"
+"td></tr> <tr><td><tt><b>1 / !</b></tt></td><td>Μετάβαση στην αρχή ή στο "
+"τέλος του εγγράφου</td></tr> <tr><td><tt><b>s</b></tt></td><td>Επιλογή της "
+"τρέχουσας εντολής</td></tr> <tr><td><tt><b>S</b></tt></td><td>(Μόνο για "
+"έγγραφα R Markdown) Επιλογή όλου του κώδικα στο τρέχον τμήμα</td></tr> "
+"<tr><td><tt><b>r</b></tt></td><td>Εκτέλεση της τρέχουσας εντολής και "
+"μετάβαση στην επόμενη (ισοδυναμεί με την ακολουθία <tt>s - Ctrl+Return - n</"
+"tt>)</td></tr> <tr><td><tt><b>Backspace</b></tt></td><td>Επιστροφή στη θέση "
+"πριν από την τελευταία ενέργεια</td></tr> <tr><td><tt><b>Esc</b></tt></"
+"td><td>Έξοδος από τη γρήγορη πλοήγηση στον κώδικα και επαναφορά του δρομέα ή "
+"της επιλογής στην προηγούμενη κατάσταση</td></tr> <tr><td><tt><b>Return</b></"
+"tt></td><td>Έξοδος από τη γρήγορη πλοήγηση στον κώδικα με διατήρηση της "
+"τρέχουσας θέσης ή επιλογής</td></tr> <tr><td/><td>Η γρήγορη πλοήγηση στον "
+"κώδικα τερματίζεται επίσης αν πατήσετε οπουδήποτε αλλού στο σενάριο, "
+"μεταβείτε σε άλλο παράθυρο ή τροποποιηθεί το σενάριο</td></tr> <tr><td "
+"colspan=\"2\"> </td></tr> <tr><td colspan=\"2\">Τέλος, κατά τη γρήγορη "
+"πλοήγηση στον κώδικα μπορείτε να συνεχίσετε να χρησιμοποιείτε τις συνήθεις "
+"συντομεύσεις. Ιδιαίτερα χρήσιμη είναι η εξής:</td></tr> <tr><td><tt><b>Ctrl"
+"+Return</b></tt></td><td>Εκτέλεση της τρέχουσας γραμμής ή επιλογής</td></tr> "
+"</table>"
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="...">
+#: rkward/pages/rkward_code_navigation.rkh:38
+#, kde-format
+msgid "Notes and Tips"
+msgstr "Σημειώσεις και συμβουλές"
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="Notes and Tips">
+#: rkward/pages/rkward_code_navigation.rkh:38
+#, kde-format
+msgid ""
+"The 'n' action is meant to remind of the corresponding step command in the R "
+"debugger (see <link href=\"rkward://rhelp/browser\"/>), but it is not the "
+"same. The most important difference being that the code navigation, "
+"described here, works on a fully static parsed representation of the script, "
+"and does not attempt to follow control flow, at all. Further, a well formed "
+"syntax is assumed, syntax errors will be skipped over, which may lead to "
+"unexpected behavior."
+msgstr ""
+"Η ενέργεια «n» θυμίζει την αντίστοιχη εντολή βηματικής εκτέλεσης στον "
+"αποσφαλματωτή της R (δείτε <link href=\"rkward://rhelp/browser\"/>), αλλά "
+"διαφέρει. Η σημαντικότερη διαφορά είναι ότι η πλοήγηση που περιγράφεται εδώ "
+"βασίζεται σε μια εντελώς στατική αναπαράσταση του σεναρίου που προκύπτει από "
+"τη συντακτική ανάλυση, χωρίς καμία προσπάθεια παρακολούθησης της ροής "
+"ελέγχου. Επίσης, προϋποθέτει σωστή σύνταξη. Τα συντακτικά σφάλματα "
+"παρακάμπτονται, κάτι που μπορεί να οδηγήσει σε απροσδόκητη συμπεριφορά."
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="Notes and Tips">
+#: rkward/pages/rkward_code_navigation.rkh:38
+#, kde-format
+msgid ""
+"Further, what exactly is a \"statement\", and \"inner\", or and \"outer\" "
+"context may not always be quite clear, and may not always correspond exactly "
+"to the way the R engine sees your code. Instead, these commands are meant to "
+"behave in a way, that we hope makes sense, intuitively. Remember to always "
+"control, visually, what you are doing, before you hit Ctrl+Enter."
+msgstr ""
+"Επιπλέον, δεν είναι πάντα απολύτως σαφές τι ακριβώς συνιστά «εντολή» και τι "
+"«εσωτερικό» ή «εξωτερικό» πλαίσιο. Οι έννοιες αυτές ενδέχεται να μην "
+"αντιστοιχούν ακριβώς στον τρόπο με τον οποίο αντιλαμβάνεται τον κώδικά σας η "
+"μηχανή της R. Σχεδιάσαμε τις εντολές αυτές με στόχο η συμπεριφορά τους να "
+"σας φαίνεται φυσική. Να ελέγχετε πάντα οπτικά τι πρόκειται να εκτελεστεί "
+"πριν πατήσετε Ctrl+Enter."
+
+#. i18n: ectx: (Code Navigation and Quick Code Navigation Mode) <section title="Notes and Tips">
+#: rkward/pages/rkward_code_navigation.rkh:38
+#, kde-format
+msgid ""
+"Most commands show a tendency to move towards outer contexts, so 'n' and 'N' "
+"are not exact opposites. Remember you can undo your last step using "
+"Backspace, if you went past the location you were looking for."
+msgstr ""
+"Οι περισσότερες εντολές τείνουν να σας μετακινούν προς τα εξωτερικά επίπεδα, "
+"οπότε οι «n» και «N» δεν είναι ακριβώς αντίστροφες. Αν προσπεράσετε το "
+"σημείο που αναζητούσατε, θυμηθείτε ότι μπορείτε να αναιρέσετε το τελευταίο "
+"βήμα με το Backspace."
+
+#. i18n: ectx: (Using the RKWard R Console) <title>
+#: rkward/pages/rkward_console.rkh:8
+#, kde-format
+msgid "Using the RKWard R Console"
+msgstr "Χρήση της κονσόλας R του RKWard"
+
+#. i18n: ectx: (Using the RKWard R Console) <summary>
+#: rkward/pages/rkward_console.rkh:9
+#, kde-format
+msgid "Describe features and settings regarding the RKWard R Console."
+msgstr ""
+"Περιγραφή των λειτουργιών και των ρυθμίσεων της κονσόλας της R στο RKWard."
+
+#. i18n: ectx: (Using the RKWard R Console) <summary>
+#: rkward/pages/rkward_console.rkh:9
+#, kde-format
+msgid ""
+"The console can - by default - be found at the bottom of the application "
+"window. Press the tool button labeled \"R Console\" to invoke it."
+msgstr ""
+"Από προεπιλογή, η κονσόλα βρίσκεται στο κάτω μέρος του παραθύρου της "
+"εφαρμογής. Πατήστε το κουμπί εργαλείων «Τερματικό R» για να την εμφανίσετε."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:15
+#, kde-format
+msgid "What is the console?"
+msgstr "Τι είναι η κονσόλα;"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="What is the console?">
+#: rkward/pages/rkward_console.rkh:15
+#, kde-format
+msgid ""
+"RKWard is based on the R language for statistical computing. The console "
+"allows you to enter R commands directly. Obviously, to use this, you need to "
+"know some basics of the R language. Select Help->Help on R for some "
+"introductory information."
+msgstr ""
+"Το RKWard βασίζεται στη γλώσσα R για στατιστικούς υπολογισμούς. Η κονσόλα "
+"σάς επιτρέπει να εισάγετε απευθείας εντολές της R. Για να τη "
+"χρησιμοποιήσετε, χρειάζεται φυσικά να γνωρίζετε τα βασικά της γλώσσας R. "
+"Επιλέξτε Βοήθεια->Βοήθεια R για εισαγωγικές πληροφορίες."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="What is the console?">
+#: rkward/pages/rkward_console.rkh:15
+#, kde-format
+msgid ""
+"The console is meant for interactive use and small commands. For editing "
+"complex commands / scripts, using the Script File Editor (File->New->Script "
+"File) is much more comfortable."
+msgstr ""
+"Η κονσόλα προορίζεται για διαδραστική χρήση και σύντομες εντολές. Για την "
+"επεξεργασία σύνθετων εντολών ή σεναρίων είναι πολύ πιο βολικός ο "
+"επεξεργαστής αρχείων σεναρίων (Αρχείο->Νέο->Αρχείο σεναρίου)."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="What is the console?">
+#: rkward/pages/rkward_console.rkh:15
+#, kde-format
+msgid ""
+"Many console features are available from the context menu. To invoke the "
+"context menu, click the right mouse button inside the console window."
+msgstr ""
+"Πολλές λειτουργίες της κονσόλας διατίθενται στο μενού περιβάλλοντος. Για να "
+"το εμφανίσετε, κάντε δεξί κλικ μέσα στο παράθυρο της κονσόλας."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:23
+#, kde-format
+msgid "Interrupting commands"
+msgstr "Διακοπή εντολών"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Interrupting commands">
+#: rkward/pages/rkward_console.rkh:23
+#, kde-format
+msgid ""
+"To interrupt a running command, press Ctrl+C, or choose \"Interrupt running "
+"command\" from the context menu. Note that the command will not necessarily "
+"end immediately. If there are several other commands running at the same "
+"time (e.g. some action you invoked from the Analysis menu), the console will "
+"only become available again, when the R backend becomes idle."
+msgstr ""
+"Για να διακόψετε μια εντολή που εκτελείται, πατήστε Ctrl+C ή επιλέξτε "
+"«Διακοπή εντολής που εκτελείται» από το μενού περιβάλλοντος. Η εντολή δεν θα "
+"τερματιστεί απαραίτητα αμέσως. Αν εκτελούνται ταυτόχρονα και άλλες εντολές "
+"(π.χ. κάποια ενέργεια που επιλέξατε από το μενού «Ανάλυση»), η κονσόλα θα "
+"γίνει ξανά διαθέσιμη μόνο όταν το σύστημα υποστήριξης της R πάψει να είναι "
+"απασχολημένο."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:27
+#, kde-format
+msgid "Re-running selected commands"
+msgstr "Επανεκτέλεση επιλεγμένων εντολών"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Re-running selected commands">
+#: rkward/pages/rkward_console.rkh:27
+#, kde-format
+msgid ""
+"To re-run (a sequence of) selected commands, select them using the mouse. "
+"Then choose \"Run selection\" from the context menu (default shortcut is Ctrl"
+"+Return). Leading \"> \" and \"+ \" on the selected lines will be removed "
+"automatically."
+msgstr ""
+"Για να εκτελέσετε ξανά μία ή περισσότερες διαδοχικές εντολές, επιλέξτε τες "
+"με το ποντίκι. Στη συνέχεια επιλέξτε «Εκτέλεση της επιλογής» από το μενού "
+"περιβάλλοντος (προεπιλεγμένη συντόμευση Ctrl+Return). Τα «> » και «+ » στην "
+"αρχή των επιλεγμένων γραμμών θα αφαιρεθούν αυτόματα."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:31
+#, kde-format
+msgid "Copying commands / output"
+msgstr "Αντιγραφή εντολών και αποτελεσμάτων"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Copying commands / output">
+#: rkward/pages/rkward_console.rkh:31
+#, kde-format
+msgid ""
+"There are two copy modes available from the context menu (or the Edit menu). "
+"One allows you to copy the selection literally, i.e. including the prompts "
+"\"> \" and \"+ \". In contrast, \"Copy commands, only\" will remove the "
+"prompts from the text copied into the clipboard."
+msgstr ""
+"Το μενού περιβάλλοντος (ή το μενού «Επεξεργασία») προσφέρει δύο τρόπους "
+"αντιγραφής. Με τον πρώτο αντιγράφετε την επιλογή αυτούσια, μαζί με τα "
+"σύμβολα προτροπής «> » και «+ ». Με την «Αντιγραφή μόνο των εντολών» τα "
+"σύμβολα προτροπής αφαιρούνται από το κείμενο που αντιγράφεται στο πρόχειρο."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Copying commands / output">
+#: rkward/pages/rkward_console.rkh:31
+#, kde-format
+msgid ""
+"Note that the customary shortcut for copying text - Ctrl+C - does NOT work "
+"in the console, as Ctrl+C already means interrupting the current command."
+msgstr ""
+"Η συνηθισμένη συντόμευση αντιγραφής κειμένου, Ctrl+C, ΔΕΝ λειτουργεί στην "
+"κονσόλα, καθώς εκεί το Ctrl+C χρησιμοποιείται ήδη για διακοπή της τρέχουσας "
+"εντολής."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:37
+#, kde-format
+msgid "Function reference"
+msgstr "Αναφορά συνάρτησης"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Function reference">
+#: rkward/pages/rkward_console.rkh:37
+#, kde-format
+msgid ""
+"Pressing F2 (or selecting \"Function reference\" from the context menu) will "
+"try to look up the R help page for whichever keyword the cursor is currently "
+"on."
+msgstr ""
+"Πατώντας F2 (ή επιλέγοντας «Αναφορά συνάρτησης» από το μενού περιβάλλοντος) "
+"γίνεται προσπάθεια εύρεσης της σελίδας βοήθειας της R για τη λέξη-κλειδί "
+"στην οποία βρίσκεται ο δρομέας."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid "Navigating the command history"
+msgstr "Πλοήγηση στο ιστορικό εντολών"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Navigating the command history">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid ""
+"The console provides a mechanism to recall recent commands, similar to the "
+"readline functionality offered in R or most shells."
+msgstr ""
+"Η κονσόλα παρέχει μηχανισμό ανάκλησης πρόσφατων εντολών, παρόμοιο με τη "
+"λειτουργία readline της R ή των περισσότερων κελυφών."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Navigating the command history">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid ""
+"To recall the previous command, simply press the up arrow. Press the up "
+"arrow repeatedly to recall the command before that, and so on. Similarly, "
+"pressing the down arrow goes downwards in the command history. Of course, "
+"you can also edit a recalled command line."
+msgstr ""
+"Για να ανακαλέσετε την προηγούμενη εντολή, πατήστε το πάνω βέλος. Πατήστε το "
+"ξανά για να ανακαλέσετε την αμέσως προηγούμενη και ούτω καθεξής. Αντίστοιχα, "
+"με το κάτω βέλος μετακινείστε προς τα κάτω στο ιστορικό εντολών. Φυσικά, "
+"μπορείτε και να επεξεργαστείτε μια γραμμή εντολής που ανακαλέσατε."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Navigating the command history">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid ""
+"It is also possible to search the command history for lines starting with a "
+"specified string. To use this, enter - for example - \"print\" in the "
+"console. Now use Shift+Up / Shift+Down. You will note, that only those "
+"recent command lines that started with \"print\" will be shown."
+msgstr ""
+"Μπορείτε επίσης να αναζητήσετε στο ιστορικό εντολών γραμμές που αρχίζουν με "
+"συγκεκριμένη συμβολοσειρά. Για παράδειγμα, πληκτρολογήστε «print» στην "
+"κονσόλα. Στη συνέχεια πατήστε Shift+Up ή Shift+Down. Θα δείτε ότι "
+"εμφανίζονται μόνο οι πρόσφατες γραμμές εντολών που άρχιζαν με «print»."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Navigating the command history">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid ""
+"It is possible to make the second mode of searching the command history the "
+"default. In this case, pressing Shift+Up/Down will navigate all commands, "
+"while pressing Up/Down without the Shift key will show only matching lines. "
+"(see <link href=\"#settings\">Section settings</link>)."
+msgstr ""
+"Μπορείτε να ορίσετε ως προεπιλογή τον δεύτερο τρόπο αναζήτησης στο ιστορικό "
+"εντολών. Σε αυτή την περίπτωση, με Shift+Up/Down θα περιηγείστε σε όλες τις "
+"εντολές, ενώ με Up/Down χωρίς Shift θα βλέπετε μόνο τις γραμμές που "
+"ταιριάζουν (δείτε την <link href=\"#settings\">ενότητα ρυθμίσεων</link>)."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Navigating the command history">
+#: rkward/pages/rkward_console.rkh:41
+#, kde-format
+msgid ""
+"You can also save / load a command history at any time during your session, "
+"using <i>File->Import / Export command history</i> or the R commands "
+"<i>savehistory()</i> and <i>loadhistory()</i>."
+msgstr ""
+"Μπορείτε επίσης να αποθηκεύσετε ή να φορτώσετε ιστορικό εντολών οποιαδήποτε "
+"στιγμή κατά τη συνεδρία σας, από το μενού <i>Αρχείο->Εισαγωγή / Εξαγωγή "
+"ιστορικού εντολών</i> ή με τις εντολές <i>savehistory()</i> και "
+"<i>loadhistory()</i> της R."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#: rkward/pages/rkward_console.rkh:53
+#, kde-format
+msgid "Filename and Object name completion"
+msgstr "Συμπλήρωση ονομάτων αρχείων και αντικειμένων"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Filename and Object name completion">
+#: rkward/pages/rkward_console.rkh:53
+#, kde-format
+msgid ""
+"Pressing the Tab key while typing the name of an R object will try to "
+"complete the name of that R object. If several objects start with the typed "
+"characters, a list of all those objects will be shown."
+msgstr ""
+"Αν πατήσετε Tab ενώ πληκτρολογείτε το όνομα ενός αντικειμένου της R, θα "
+"γίνει προσπάθεια συμπλήρωσης του ονόματος. Αν τα ονόματα πολλών αντικειμένων "
+"αρχίζουν με τους χαρακτήρες που πληκτρολογήσατε, θα εμφανιστεί λίστα με όλα "
+"αυτά τα αντικείμενα."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Filename and Object name completion">
+#: rkward/pages/rkward_console.rkh:53
+#, kde-format
+msgid ""
+"For an example, enter \"base::pa\" in the console, then press Tab. This will "
+"list all objects from package base starting with \"pa\". Now append an \"s"
+"\", and press Tab again. The word will be changed to \"paste\", as that is "
+"the only matching object name."
+msgstr ""
+"Για παράδειγμα, πληκτρολογήστε «base::pa» στην κονσόλα και πατήστε Tab. Θα "
+"εμφανιστούν όλα τα αντικείμενα του πακέτου base με όνομα που αρχίζει από "
+"«pa». Τώρα προσθέστε ένα «s» και πατήστε ξανά Tab. Η λέξη θα γίνει «paste», "
+"καθώς είναι το μόνο όνομα αντικειμένου που ταιριάζει."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Filename and Object name completion">
+#: rkward/pages/rkward_console.rkh:53
+#, kde-format
+msgid ""
+"Based on some simple heuristics, RKWard will try to complete file names "
+"instead of object names, where appropriate. This is done, when the cursor "
+"seems to be inside a quoted string that does not seem to be part of an "
+"object name."
+msgstr ""
+"Με βάση μερικούς απλούς εμπειρικούς κανόνες, το RKWard θα προσπαθήσει, όπου "
+"ενδείκνυται, να συμπληρώσει ονόματα αρχείων αντί για ονόματα αντικειμένων. "
+"Αυτό συμβαίνει όταν ο δρομέας φαίνεται να βρίσκεται μέσα σε συμβολοσειρά σε "
+"εισαγωγικά που δεν φαίνεται να αποτελεί μέρος ονόματος αντικειμένου."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="...">
+#. i18n: ectx: (Screen device history) <section title="...">
+#. i18n: ectx: (Workspace Browser) <section title="...">
+#: rkward/pages/rkward_console.rkh:61 rkward/pages/rkward_plot_history.rkh:29
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid "Configurable Settings"
+msgstr "Διαθέσιμες ρυθμίσεις"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"To configure the behavior of the console, select <a href=\"rkward://settings/"
+"console\">Settings->Configure RKWard->R Console</a> or \"Configure\" from "
+"the context menu. The following options are configurable:"
+msgstr ""
+"Για να διαμορφώσετε τη συμπεριφορά της κονσόλας, επιλέξτε <a href=\"rkward://"
+"settings/console\">Ρυθμίσεις->Διαμόρφωση RKWard->Τερματικό R</a> ή "
+"«Διαμόρφωση» από το μενού περιβάλλοντος. Μπορείτε να ρυθμίσετε τις εξής "
+"επιλογές:"
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Load/save command history</b>: Whether the <link href=\"#command_history"
+"\">command history</link> is saved when closing RKWard, and reloaded when "
+"next starting RKWard again. If this is not checked, each session of RKWard "
+"will start out with an empty command history."
+msgstr ""
+"<b>Φόρτωση/αποθήκευση ιστορικού εντολών</b>: Καθορίζει αν το <link href="
+"\"#command_history\">ιστορικό εντολών</link> αποθηκεύεται κατά το κλείσιμο "
+"του RKWard και φορτώνεται ξανά στην επόμενη εκκίνηση. Αν δεν ενεργοποιήσετε "
+"την επιλογή, κάθε συνεδρία του RKWard θα ξεκινά με κενό ιστορικό εντολών."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Maximum length of command history</b>: Only this many lines are kept in "
+"the <link href=\"#command_history\">command history</link>."
+msgstr ""
+"<b>Μέγιστο μήκος ιστορικού εντολών</b>: Ορίζει πόσες γραμμές το πολύ "
+"διατηρούνται στο <link href=\"#command_history\">ιστορικό εντολών</link>."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Maximum number of paragraphs/lines to display in the console</b>: No more "
+"than this many total lines (commands and output) will be shown in the "
+"console. When this number of lines is exceeded, lines will be removed at the "
+"top of the console window. To clear the console entirely, choose \"Clear\" "
+"from the context menu or the Edit menu."
+msgstr ""
+"<b>Μέγιστος αριθμός παραγράφων/γραμμών προς εμφάνιση στην κονσόλα</b>: "
+"Ορίζει το ανώτατο όριο των γραμμών που εμφανίζονται συνολικά στην κονσόλα "
+"(εντολές και αποτελέσματα). Αν ξεπεραστεί αυτό το όριο, αφαιρούνται γραμμές "
+"από το πάνω μέρος του παραθύρου της κονσόλας. Για πλήρη εκκαθάριση της "
+"κονσόλας επιλέξτε «Καθαρισμός» από το μενού περιβάλλοντος ή το μενού "
+"«Επεξεργασία»."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Run commands from script editor through the console</b>: Commands coming "
+"from script editors may be sent through the console, i.e. the commands and "
+"their results will be shown in the console. If this option is not checked, "
+"the commands will only be visible in the Command log, but not in the console."
+msgstr ""
+"<b>Εκτέλεση εντολών από τον επεξεργαστή σεναρίων στο τερματικό</b>: Οι "
+"εντολές από τους επεξεργαστές σεναρίων μπορούν να περάσουν από την κονσόλα, "
+"οπότε τόσο οι εντολές όσο και τα αποτελέσματά τους θα εμφανίζονται εκεί. Αν "
+"δεν ενεργοποιήσετε την επιλογή, οι εντολές θα εμφανίζονται μόνο στο αρχείο "
+"καταγραφής εντολών και όχι στην κονσόλα."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Also add those commands to console history</b>: If the above option is "
+"checked, this affects, whether such commands are also added to the console "
+"history. Turning off this option may help to keep the console history \"clean"
+"\"."
+msgstr ""
+"<b>Προσθήκη επίσης αυτών των εντολών στο ιστορικό του τερματικού</b>: Αν η "
+"παραπάνω επιλογή είναι ενεργή, η ρύθμιση αυτή καθορίζει αν οι εντολές αυτές "
+"προστίθενται και στο ιστορικό της κονσόλας. Απενεργοποιώντας τη μπορείτε να "
+"διατηρήσετε το ιστορικό της κονσόλας «καθαρό»."
+
+#. i18n: ectx: (Using the RKWard R Console) <section title="Configurable Settings">
+#: rkward/pages/rkward_console.rkh:61
+#, kde-format
+msgid ""
+"<b>Command history is context-sensitive by default</b>: If this is checked, "
+"the context-sensitive mode of navigating the <link href=\"#command_history"
+"\">command history</link> is the default, i.e. available with Up/Down "
+"without Shift. Else the key binding for this is Shift+Up/Down."
+msgstr ""
+"<b>Ιστορικό εντολών με διάκριση συμφραζομένων από προεπιλογή</b>: Αν "
+"ενεργοποιήσετε την επιλογή, η πλοήγηση στο <link href=\"#command_history"
+"\">ιστορικό εντολών</link> με βάση τα συμφραζόμενα γίνεται η προεπιλεγμένη, "
+"δηλαδή είναι διαθέσιμη με Up/Down χωρίς Shift. Διαφορετικά, η αντίστοιχη "
+"συντόμευση είναι Shift+Up/Down."
+
+#. i18n: ectx: (RKWard for new Users) <title>
+#: rkward/pages/rkward_for_new_users.rkh:8
+#, kde-format
+msgid "RKWard for new Users"
+msgstr "Το RKWard για νέους χρήστες"
+
+#. i18n: ectx: (RKWard for new Users) <summary>
+#: rkward/pages/rkward_for_new_users.rkh:9
+#, kde-format
+msgid ""
+"Provide some starting points for users new to R and RKWard. For a more in "
+"depth guide see <link href=\"rkward://page/rkward_for_r_users\"/>."
+msgstr ""
+"Μερικές αφετηρίες για όσους χρησιμοποιούν πρώτη φορά την R και το RKWard. "
+"Για αναλυτικότερο οδηγό δείτε <link href=\"rkward://page/rkward_for_r_users"
+"\"/>."
+
+#. i18n: ectx: (RKWard for new Users) <section title="...">
+#: rkward/pages/rkward_for_new_users.rkh:14
+#, kde-format
+msgid "Where's my data?"
+msgstr "Πού βρίσκονται τα δεδομένα μου;"
+
+#. i18n: ectx: (RKWard for new Users) <section title="Where's my data?">
+#: rkward/pages/rkward_for_new_users.rkh:14
+#, kde-format
+msgid ""
+"If you have previously used different statistics tools, you may be "
+"accustomed to the idea, that all your data is basically stored in one single "
+"spreadsheet, and that spreadsheet is visible all of the time. While, of "
+"course, R can deal with this sort of data (technically called a \"data.frame"
+"\"), it is much more flexible, and may be slightly confusing at first."
+msgstr ""
+"Αν έχετε χρησιμοποιήσει άλλα εργαλεία στατιστικής, ίσως έχετε συνηθίσει να "
+"αποθηκεύετε όλα τα δεδομένα σας σε ένα μόνο υπολογιστικό φύλλο που είναι "
+"συνεχώς ορατό. Η R φυσικά μπορεί να χειριστεί τέτοια δεδομένα (ο τεχνικός "
+"όρος είναι «data.frame»), αλλά είναι πολύ πιο ευέλικτη και ίσως σας "
+"μπερδέψει λίγο στην αρχή."
+
+#. i18n: ectx: (RKWard for new Users) <section title="Where's my data?">
+#: rkward/pages/rkward_for_new_users.rkh:14
+#, kde-format
+msgid ""
+"R - and hence RKWard - can deal with a large number of different types of "
+"data: The well known spreadsheets, but also single vectors of data (like a "
+"column in a spreadsheet), so called \"list\"s of different vectors or other "
+"objects that may have different lengths, single data points, etc. Even most "
+"of the language itself, the functions, are stored just like data and can "
+"also be edited."
+msgstr ""
+"Η R, και επομένως το RKWard, μπορεί να χειριστεί πολλούς διαφορετικούς "
+"τύπους δεδομένων. Εκτός από τα γνωστά υπολογιστικά φύλλα, υποστηρίζει "
+"μεμονωμένα διανύσματα δεδομένων (όπως μια στήλη σε υπολογιστικό φύλλο), "
+"«λίστες» (list) διαφορετικών διανυσμάτων ή άλλων αντικειμένων με ενδεχομένως "
+"διαφορετικά μήκη, μεμονωμένες τιμές κ.ά. Ακόμη και οι συναρτήσεις, που "
+"αποτελούν το μεγαλύτερο μέρος της ίδιας της γλώσσας, αποθηκεύονται όπως τα "
+"δεδομένα και μπορείτε επίσης να τις επεξεργαστείτε."
+
+#. i18n: ectx: (RKWard for new Users) <section title="Where's my data?">
+#: rkward/pages/rkward_for_new_users.rkh:14
+#, kde-format
+msgid ""
+"At the same time, R is not confined to working with just one piece of data "
+"at a time, but rather you have a \"Workspace\", where all your different "
+"variables, tables, etc. are accessible. You can have many data.frames at "
+"once, and additional data of other types. At the left side of the "
+"application window, there should be an icon labelled \"Workspace\". You can "
+"click on this to see all the objects present in your workspace. All the "
+"objects you create or modify will be visible inside the \".GlobalEnv\". Most "
+"other objects are predefined in libraries, such as \"package:base\". See "
+"<link href=\"rkward://page/rkward_workspace_browser\"/> for details."
+msgstr ""
+"Παράλληλα, στην R μπορείτε να εργάζεστε με πολλά σύνολα δεδομένων "
+"ταυτόχρονα. Έχετε έναν «Χώρο εργασίας» όπου είναι προσβάσιμες όλες οι "
+"μεταβλητές, οι πίνακές σας κτλ. Μπορείτε να έχετε πολλά data.frames "
+"ταυτόχρονα, καθώς και επιπλέον δεδομένα άλλων τύπων. Στα αριστερά του "
+"παραθύρου της εφαρμογής θα πρέπει να υπάρχει ένα εικονίδιο με την ετικέτα "
+"«Χώρος εργασίας». Πατήστε το για να δείτε όλα τα αντικείμενα του χώρου "
+"εργασίας σας. Όσα αντικείμενα δημιουργείτε ή τροποποιείτε θα εμφανίζονται "
+"μέσα στο «.GlobalEnv». Τα περισσότερα από τα υπόλοιπα είναι προκαθορισμένα "
+"σε βιβλιοθήκες όπως η «package:base». Για λεπτομέρειες δείτε <link href="
+"\"rkward://page/rkward_workspace_browser\"/>."
+
+#. i18n: ectx: (RKWard for new Users) <section title="Where's my data?">
+#: rkward/pages/rkward_for_new_users.rkh:14
+#, kde-format
+msgid ""
+"You do not need to worry about all these details. To create a new "
+"spreadsheet (data.frame), choose File->New->Dataset from the menu. All you "
+"need to do is to assign a name to this table, then you can start editing. To "
+"work with pre-existing data, pick the appropriate option from the File-"
+">Import menu."
+msgstr ""
+"Δεν χρειάζεται να σας απασχολούν όλες αυτές οι λεπτομέρειες. Για να "
+"δημιουργήσετε νέο υπολογιστικό φύλλο (data.frame), επιλέξτε από το μενού "
+"Αρχείο->Νέο->Πακέτο δεδομένων. Αρκεί να δώσετε ένα όνομα στον πίνακα και "
+"μπορείτε να αρχίσετε την επεξεργασία. Για να εργαστείτε με υπάρχοντα "
+"δεδομένα, διαλέξτε την κατάλληλη επιλογή από το μενού Αρχείο->Εισαγωγή."
+
+#. i18n: ectx: (RKWard for new Users) <section title="...">
+#: rkward/pages/rkward_for_new_users.rkh:23
+#, kde-format
+msgid "How can I make use of my results in an external application?"
+msgstr "Πώς μπορώ να χρησιμοποιήσω τα αποτελέσματά μου σε εξωτερική εφαρμογή;"
+
+#. i18n: ectx: (RKWard for new Users) <section title="How can I make use of my results in an external application?">
+#: rkward/pages/rkward_for_new_users.rkh:23
+#, kde-format
+msgid ""
+"In this section you will learn about some basic methods how to make use of "
+"your results in external applications."
+msgstr ""
+"Σε αυτή την ενότητα θα μάθετε μερικούς βασικούς τρόπους αξιοποίησης των "
+"αποτελεσμάτων σας σε εξωτερικές εφαρμογές."
+
+#. i18n: ectx: (RKWard for new Users) <section title="How can I make use of my results in an external application?">
+#: rkward/pages/rkward_for_new_users.rkh:23
+#, kde-format
+msgid ""
+"Suppose you produced a textual output from tests you performed. Such will be "
+"presented in the \"output window\" of RKWard. It's easy to keep track on "
+"your work since a standard of RKWard is to show everything in chronological "
+"order together with the date of creation."
+msgstr ""
+"Ας υποθέσουμε ότι οι έλεγχοι που πραγματοποιήσατε παρήγαγαν αποτελέσματα σε "
+"μορφή κειμένου. Αυτά θα εμφανιστούν στο «παράθυρο αποτελεσμάτων» του RKWard. "
+"Μπορείτε εύκολα να παρακολουθείτε την πορεία της εργασίας σας, καθώς το "
+"RKWard εμφανίζει από προεπιλογή τα πάντα με χρονολογική σειρά μαζί με την "
+"ημερομηνία δημιουργίας τους."
+
+#. i18n: ectx: (RKWard for new Users) <section title="How can I make use of my results in an external application?">
+#: rkward/pages/rkward_for_new_users.rkh:23
+#, kde-format
+msgid ""
+"See <link href=\"rkward://page/rkward_output\"/> for details on working with "
+"the output. The easiest method of reusing the output is to select the "
+"relevant portion, and copy and paste them to an office suite."
+msgstr ""
+"Για λεπτομέρειες σχετικά με την εργασία με τα αποτελέσματα δείτε <link href="
+"\"rkward://page/rkward_output\"/>. Ο ευκολότερος τρόπος επαναχρησιμοποίησής "
+"τους είναι να επιλέξετε το τμήμα που σας ενδιαφέρει, να το αντιγράψετε και "
+"να το επικολλήσετε σε μια εφαρμογή γραφείου."
+
+#. i18n: ectx: (RKWard for new Users) <section title="...">
+#: rkward/pages/rkward_for_new_users.rkh:30
+#, kde-format
+msgid "Basic Analyses"
+msgstr "Βασικές αναλύσεις"
+
+#. i18n: ectx: (RKWard for new Users) <section title="Basic Analyses">
+#: rkward/pages/rkward_for_new_users.rkh:30
+#, kde-format
+msgid ""
+"In order to familiarize yourself with RKWard (or with your data), one of the "
+"first things to do might be to choose Analysis->Descriptive Statistics from "
+"the Menu. You will be presented with a dialog that allows you to select one "
+"or more variables to analyse. This looks similar to the workspace browser "
+"introduced above. On the additional tabs you can choose which types of "
+"descriptive statistics should be calculated."
+msgstr ""
+"Για να εξοικειωθείτε με το RKWard ή με τα δεδομένα σας, μπορείτε να "
+"ξεκινήσετε επιλέγοντας Ανάλυση->Περιγραφική στατιστική από το μενού. Θα "
+"εμφανιστεί ένας διάλογος όπου μπορείτε να επιλέξετε μία ή περισσότερες "
+"μεταβλητές για ανάλυση. Μοιάζει με τον περιηγητή χώρου εργασίας που "
+"παρουσιάστηκε παραπάνω. Στις πρόσθετες καρτέλες μπορείτε να επιλέξετε ποια "
+"περιγραφικά στατιστικά μέτρα θα υπολογιστούν."
+
+#. i18n: ectx: (RKWard for new Users) <section title="Basic Analyses">
+#: rkward/pages/rkward_for_new_users.rkh:30
+#, kde-format
+msgid ""
+"At the lower right of the dialog, there is a button labelled \"Code\". Using "
+"this, you can show/hide a text area. If you look at the contents of this "
+"text area (you may have to resize the window to view it more comfortably), "
+"you can see the text changing according to the settings you choose in the "
+"dialog. This text is actually R syntax. It is the code that is needed to "
+"perform these calculations in R. Most of RKWard is based on generating this "
+"code for you, and then running it inside R. Later, when you feel more "
+"comfortable, have specific needs not covered by RKWard, or you want to "
+"automate repetitive tasks, you can use this syntax to literally program your "
+"analyses. Note that the code is divided into up to three sections: "
+"\"Preprocess\" for loading required libraries or defining helper functions, "
+"\"Calculate\" to perform the actual calculations, and \"Printout\" to "
+"generate output in RKWard's output window."
+msgstr ""
+"Κάτω δεξιά στον διάλογο υπάρχει ένα κουμπί με την ετικέτα «Κώδικας». Με αυτό "
+"εμφανίζετε ή αποκρύπτετε μια περιοχή κειμένου. Αν παρατηρήσετε το "
+"περιεχόμενό της (ίσως χρειαστεί να αλλάξετε το μέγεθος του παραθύρου για να "
+"το βλέπετε πιο άνετα), θα δείτε ότι το κείμενο αλλάζει ανάλογα με τις "
+"ρυθμίσεις που επιλέγετε στον διάλογο. Το κείμενο αυτό είναι στην "
+"πραγματικότητα γραμμένο στη γλώσσα R. Είναι ο κώδικας που απαιτείται για να "
+"γίνουν αυτοί οι υπολογισμοί στην R. Μεγάλο μέρος της λειτουργίας του RKWard "
+"βασίζεται στη δημιουργία αυτού του κώδικα για λογαριασμό σας και κατόπιν "
+"στην εκτέλεσή του στην R. Αργότερα, όταν εξοικειωθείτε περισσότερο, αν έχετε "
+"ειδικές ανάγκες που δεν καλύπτει το RKWard ή θέλετε να αυτοματοποιήσετε "
+"επαναλαμβανόμενες εργασίες, μπορείτε με αυτή τη σύνταξη να προγραμματίσετε "
+"κυριολεκτικά τις αναλύσεις σας. Ο κώδικας χωρίζεται σε έως τρεις ενότητες: "
+"«Προεπεξεργασία» για τη φόρτωση των απαραίτητων βιβλιοθηκών ή τον ορισμό "
+"βοηθητικών συναρτήσεων, «Υπολογισμός» για τους ίδιους τους υπολογισμούς και "
+"«Εκτύπωση» για την παραγωγή αποτελεσμάτων στο παράθυρο αποτελεσμάτων του "
+"RKWard."
+
+#. i18n: ectx: (RKWard for new Users) <section title="Basic Analyses">
+#: rkward/pages/rkward_for_new_users.rkh:30
+#, kde-format
+msgid ""
+"For now, just click submit, once you've made your choices, and watch the "
+"results show up in a new window."
+msgstr ""
+"Προς το παρόν, αφού κάνετε τις επιλογές σας, πατήστε απλώς «Υποβολή» και "
+"δείτε τα αποτελέσματα να εμφανίζονται σε νέο παράθυρο."
+
+#. i18n: ectx: (RKWard for new Users) <section title="...">
+#: rkward/pages/rkward_for_new_users.rkh:38
+#, kde-format
+msgid "So much more"
+msgstr "Και πολλά ακόμη"
+
+#. i18n: ectx: (RKWard for new Users) <section title="So much more">
+#: rkward/pages/rkward_for_new_users.rkh:38
+#, kde-format
+msgid ""
+"The purpose of RKWard is to make the power of the R language easily "
+"accessible to the user, without having to learn a full programming language, "
+"first. However, for advanced needs, you may want to make use of the full "
+"flexibility of the R language. RKWard offers a lot of tools to make this "
+"easier, both for users new to R, and R experts. Read on in <link href="
+"\"rkward://page/rkward_for_r_users\"/> for more on this."
+msgstr ""
+"Σκοπός του RKWard είναι να κάνει εύκολα προσιτές τις δυνατότητες της R χωρίς "
+"να χρειάζεται πρώτα να μάθετε μια ολόκληρη γλώσσα προγραμματισμού. Για πιο "
+"σύνθετες ανάγκες όμως ίσως θέλετε να αξιοποιήσετε όλη την ευελιξία της R. Το "
+"RKWard προσφέρει πολλά εργαλεία που διευκολύνουν τόσο τους νέους όσο και "
+"τους έμπειρους χρήστες της R. Για περισσότερα συνεχίστε την ανάγνωση στο "
+"<link href=\"rkward://page/rkward_for_r_users\"/>."
+
+#. i18n: ectx: (RKWard for new Users) <section title="So much more">
+#: rkward/pages/rkward_for_new_users.rkh:38
+#, kde-format
+msgid ""
+"Also, you may want to select Help->Help on R from the menu for some starting "
+"points in learning R."
+msgstr ""
+"Επίσης, για να δείτε από πού μπορείτε να ξεκινήσετε την εκμάθηση της R, "
+"επιλέξτε Βοήθεια->Βοήθεια R από το μενού."
+
+#. i18n: ectx: (RKWard for R Users) <title>
+#: rkward/pages/rkward_for_r_users.rkh:8
+#, kde-format
+msgid "RKWard for R Users"
+msgstr "Το RKWard για χρήστες της R"
+
+#. i18n: ectx: (RKWard for R Users) <summary>
+#: rkward/pages/rkward_for_r_users.rkh:9
+#, kde-format
+msgid ""
+"Briefly explains the main components of RKWard, assuming the user is already "
+"familiar with basic concepts of R."
+msgstr ""
+"Σύντομη παρουσίαση των κύριων συστατικών του RKWard για χρήστες που "
+"γνωρίζουν ήδη τις βασικές έννοιες της R."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid "The Console"
+msgstr "Η κονσόλα"
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid ""
+"First things first: An emulation of the standard R console can be found at "
+"the bottom on the screen. There you will notice several buttons, one of "
+"which is labelled \"R Console\" and has a console icon."
+msgstr ""
+"Ας αρχίσουμε από τα βασικά. Στο κάτω μέρος της οθόνης θα βρείτε μια "
+"εξομοίωση της τυπικής κονσόλας της R. Εκεί θα δείτε διάφορα κουμπιά, ένα από "
+"τα οποία έχει την ετικέτα «Τερματικό R» και εικονίδιο κονσόλας."
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid ""
+"This console works almost exactly like the regular R text console, so you "
+"can start working right away. Differences include:"
+msgstr ""
+"Η κονσόλα αυτή λειτουργεί σχεδόν ακριβώς όπως η κανονική κονσόλα κειμένου "
+"της R, οπότε μπορείτε να αρχίσετε να εργάζεστε αμέσως. Ορισμένες διαφορές "
+"είναι οι εξής:"
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid "Syntax highlighting"
+msgstr "Συντακτική επισήμανση"
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid ""
+"While typing function calls, a list of arguments to that function is shown "
+"in a box (argument hinting)"
+msgstr ""
+"Καθώς πληκτρολογείτε μια κλήση συνάρτησης, σε ένα πλαίσιο εμφανίζεται λίστα "
+"με τα ορίσματα της συνάρτησης (υποδείξεις ορισμάτων)"
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid ""
+"While the cursor is on an R symbol or function, pressing F2 will search the "
+"R help for that symbol. Also available from the Help menu, or the right "
+"mouse button menu"
+msgstr ""
+"Όταν ο δρομέας βρίσκεται πάνω σε σύμβολο ή συνάρτηση της R, πατήστε F2 για "
+"να αναζητήσετε το σύμβολο στη βοήθεια της R. Η λειτουργία διατίθεται και από "
+"το μενού «Βοήθεια» ή το μενού που εμφανίζεται με δεξί κλικ"
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid ""
+"You can easily create a transcript of the commands you run in the console "
+"using Run->CC commands to output..."
+msgstr ""
+"Μπορείτε εύκολα να καταγράψετε τις εντολές που εκτελείτε στην κονσόλα "
+"επιλέγοντας Εκτέλεση->Αντιγραφή εντολών στα αποτελέσματα..."
+
+#. i18n: ectx: (RKWard for R Users) <section title="The Console">
+#: rkward/pages/rkward_for_r_users.rkh:12
+#, kde-format
+msgid "See <link href=\"rkward://page/rkward_console\"/> for more details."
+msgstr ""
+"Για περισσότερες λεπτομέρειες δείτε <link href=\"rkward://page/rkward_console"
+"\"/>."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:26
+#, kde-format
+msgid "Script Editors"
+msgstr "Επεξεργαστές σεναρίων"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Script Editors">
+#: rkward/pages/rkward_for_r_users.rkh:26
+#, kde-format
+msgid ""
+"Often it is more convenient to write scripts in a separate file, instead of "
+"typing them directly in the console. To open a new script editor (with "
+"syntax highlighting, and many more features), choose File->New->Script File, "
+"or open an already existing Script file using File->Open R Script File."
+msgstr ""
+"Συχνά είναι πιο βολικό να γράφετε σενάρια σε χωριστό αρχείο αντί να τα "
+"πληκτρολογείτε απευθείας στην κονσόλα. Για να ανοίξετε νέο επεξεργαστή "
+"σεναρίων (με επισήμανση σύνταξης και πολλές ακόμη δυνατότητες), επιλέξτε "
+"Αρχείο->Νέο->Αρχείο σεναρίου ή ανοίξτε υπάρχον αρχείο σεναρίου από το μενού "
+"Αρχείο->Άνοιγμα αρχείου σεναρίου R."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Script Editors">
+#: rkward/pages/rkward_for_r_users.rkh:26
+#, kde-format
+msgid ""
+"You will note that the editor opens in a new window in the main workplace "
+"(the area of the window, that you are most likely reading this text, in). "
+"You can open any number of script editor windows at the same time."
+msgstr ""
+"Ο επεξεργαστής ανοίγει σε νέο παράθυρο στην κύρια επιφάνεια εργασίας (την "
+"περιοχή του παραθύρου όπου πιθανότατα διαβάζετε αυτό το κείμενο). Μπορείτε "
+"να ανοίξετε ταυτόχρονα όσα παράθυρα επεξεργασίας σεναρίων θέλετε."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Script Editors">
+#: rkward/pages/rkward_for_r_users.rkh:26
+#, kde-format
+msgid ""
+"To run the code in a script editor window, either copy and paste it to the "
+"console, or choose one of the actions in the Run menu, such as Run All or "
+"Run Selection. Note: The contents of the menus may change according to the "
+"type of active window. Hence, if you look at the Run menu while reading "
+"this, there will be no entries."
+msgstr ""
+"Για να εκτελέσετε τον κώδικα ενός παραθύρου επεξεργασίας σεναρίου, "
+"αντιγράψτε τον και επικολλήστε τον στην κονσόλα ή επιλέξτε μια ενέργεια από "
+"το μενού «Εκτέλεση», όπως «Εκτέλεση όλων» ή «Εκτέλεση της επιλογής». "
+"Σημείωση: Το περιεχόμενο των μενού μπορεί να αλλάζει ανάλογα με τον τύπο του "
+"ενεργού παραθύρου. Έτσι, αν ανοίξετε το μενού «Εκτέλεση» ενώ διαβάζετε αυτό "
+"το κείμενο, θα το βρείτε κενό."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:33
+#, kde-format
+msgid "Workspace View"
+msgstr "Προβολή χώρου εργασίας"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Workspace View">
+#: rkward/pages/rkward_for_r_users.rkh:33
+#, kde-format
+msgid ""
+"RKWard comes with a \"workspace view\" or \"object browser\". By default "
+"this is available by clicking on \"Workspace\" on the left side of the "
+"application window. This allows you to examine and manipulate all objects in "
+"the R workspace. By default, only the \".GlobalEnv\" environment is shown "
+"(where you'll typically do your work; see <link href=\"rkward://rhelp/."
+"GlobalEnv\"/>). But, checking \"Show All Environments\", you can easily "
+"explore data and functions in loaded R libraries (and even in package "
+"namespaces)."
+msgstr ""
+"Το RKWard διαθέτει «προβολή χώρου εργασίας» ή «περιηγητή αντικειμένων». Από "
+"προεπιλογή ανοίγει πατώντας «Χώρος εργασίας» στα αριστερά του παραθύρου της "
+"εφαρμογής. Σας επιτρέπει να εξετάζετε και να χειρίζεστε όλα τα αντικείμενα "
+"του χώρου εργασίας της R. Αρχικά εμφανίζεται μόνο το περιβάλλον «."
+"GlobalEnv» (όπου συνήθως εργάζεστε. Δείτε <link href=\"rkward://rhelp/."
+"GlobalEnv\"/>). Αν όμως επιλέξετε «Προβολή όλων των περιβαλλόντων», μπορείτε "
+"εύκολα να εξερευνήσετε δεδομένα και συναρτήσεις των φορτωμένων βιβλιοθηκών "
+"της R, ακόμη και των namespaces των πακέτων."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Workspace View">
+#: rkward/pages/rkward_for_r_users.rkh:33
+#, kde-format
+msgid ""
+"The object browser provides function to select which types of object are "
+"shown (on the top). Hovering the mouse over an item will show some "
+"additional information on the symbol. Right-clicking on an item will show "
+"available actions. See <link href=\"rkward://page/rkward_workspace_browser\"/"
+"> for details."
+msgstr ""
+"Στο πάνω μέρος του περιηγητή αντικειμένων μπορείτε να επιλέξετε ποιοι τύποι "
+"αντικειμένων εμφανίζονται. Αφήστε τον δείκτη του ποντικιού πάνω από ένα "
+"στοιχείο για να δείτε επιπλέον πληροφορίες για το σύμβολο. Με δεξί κλικ σε "
+"ένα στοιχείο εμφανίζονται οι διαθέσιμες ενέργειες. Για λεπτομέρειες δείτε "
+"<link href=\"rkward://page/rkward_workspace_browser\"/>."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:38
+#, kde-format
+msgid "R Help"
+msgstr "Βοήθεια για την R"
+
+#. i18n: ectx: (RKWard for R Users) <section title="R Help">
+#: rkward/pages/rkward_for_r_users.rkh:38
+#, kde-format
+msgid ""
+"By default R help pages are shown as HTML, inside RKWard. You can invoke the "
+"help in the usual way by running e.g. \"?print\" or \"help (print)\" or "
+"\"help.start ()\" in the console. Additionally, there is a tool window to "
+"search your installed R help pages. This is accessible using a button "
+"located at the bottom of the window (next to the console button). To view a "
+"help page found using this tool, double-click on it."
+msgstr ""
+"Από προεπιλογή οι σελίδες βοήθειας της R εμφανίζονται ως HTML μέσα στο "
+"RKWard. Για να ανοίξετε τη βοήθεια με τον συνηθισμένο τρόπο, εκτελέστε π.χ. "
+"«?print», «help (print)» ή «help.start ()» στην κονσόλα. Υπάρχει επίσης ένα "
+"παράθυρο εργαλείων για αναζήτηση στις εγκατεστημένες σελίδες βοήθειας της R. "
+"Για να το ανοίξετε, πατήστε το κουμπί στο κάτω μέρος του παραθύρου, δίπλα "
+"στο κουμπί της κονσόλας. Για να δείτε μια σελίδα που βρήκατε με αυτό το "
+"εργαλείο, κάντε διπλό κλικ πάνω της."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:41
+#, kde-format
+msgid "Managing installed and loaded Libraries"
+msgstr "Διαχείριση εγκατεστημένων και φορτωμένων βιβλιοθηκών"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Managing installed and loaded Libraries">
+#: rkward/pages/rkward_for_r_users.rkh:41
+#, kde-format
+msgid ""
+"RKWard provides an advanced dialog to have installation, updating, and "
+"loading of packages. This is available from Settings->Manage R Packages."
+msgstr ""
+"Το RKWard παρέχει έναν διάλογο με προηγμένες δυνατότητες για εγκατάσταση, "
+"ενημέρωση και φόρτωση πακέτων. Θα τον βρείτε στο μενού Ρυθμίσεις->Διαχείριση "
+"πακέτων της R."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:44
+#, kde-format
+msgid "Window management"
+msgstr "Διαχείριση παραθύρων"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Window management">
+#: rkward/pages/rkward_for_r_users.rkh:44
+#, kde-format
+msgid ""
+"All windows shown in the main view area can be detached to a separate top "
+"level window using Windows->Detach. Similarly, detached windows can be "
+"attached to the main workplace using Window->Attach to main window."
+msgstr ""
+"Μπορείτε να αποσυνδέσετε οποιοδήποτε παράθυρο της κύριας περιοχής προβολής "
+"ώστε να γίνει ανεξάρτητο παράθυρο ανώτατου επιπέδου, επιλέγοντας Παράθυρα-"
+">Αποσύνδεση. Αντίστοιχα, μπορείτε να επαναφέρετε τα αποσυνδεδεμένα παράθυρα "
+"στην κύρια επιφάνεια εργασίας επιλέγοντας Παράθυρο->Επισύναψη στο κύριο "
+"παράθυρο."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Window management">
+#: rkward/pages/rkward_for_r_users.rkh:44
+#, kde-format
+msgid ""
+"Windows can be closed using Windows->Close (Ctrl+W by default). Ctrl+Tab and "
+"Ctrl+Shift+Tab cycle through all active document / tool windows in your "
+"session."
+msgstr ""
+"Για να κλείσετε ένα παράθυρο επιλέξτε Παράθυρα->Κλείσιμο (από προεπιλογή Ctrl"
+"+W). Με Ctrl+Tab και Ctrl+Shift+Tab μετακινείστε κυκλικά μεταξύ όλων των "
+"ενεργών παραθύρων εγγράφων και εργαλείων της συνεδρίας σας."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Window management">
+#: rkward/pages/rkward_for_r_users.rkh:44
+#, kde-format
+msgid ""
+"Tool windows (e.g. the R Console) can be detached and re-attached using the "
+"arrow-icon in their window border."
+msgstr ""
+"Μπορείτε να αποσυνδέετε και να επανασυνδέετε παράθυρα εργαλείων (π.χ. το "
+"Τερματικό R) με το εικονίδιο βέλους στο περίγραμμα του παραθύρου."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:51
+#, kde-format
+msgid "Editing data"
+msgstr "Επεξεργασία δεδομένων"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Editing data">
+#: rkward/pages/rkward_for_r_users.rkh:51
+#, kde-format
+msgid ""
+"RKWard provides a built-in editor for data.frames. In fact, you can edit "
+"many data.frames at the same time, and even while running lengthy "
+"calculations. Still the data is stored as a regular data.frame in R. To "
+"explore the data editor, either choose File->New->Dataset, or right-click a "
+"data.frame in the Workspace browser, and choose Edit from the menu."
+msgstr ""
+"Το RKWard διαθέτει ενσωματωμένο επεξεργαστή για data.frames. Μπορείτε "
+"μάλιστα να επεξεργάζεστε πολλά data.frames ταυτόχρονα, ακόμη και όσο "
+"εκτελούνται χρονοβόροι υπολογισμοί. Τα δεδομένα εξακολουθούν να "
+"αποθηκεύονται στην R ως κανονικό data.frame. Για να γνωρίσετε τον "
+"επεξεργαστή δεδομένων, επιλέξτε Αρχείο->Νέο->Πακέτο δεδομένων ή κάντε δεξί "
+"κλικ σε ένα data.frame στον περιηγητή χώρου εργασίας και επιλέξτε "
+"«Επεξεργασία» από το μενού."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Editing data">
+#: rkward/pages/rkward_for_r_users.rkh:51
+#, kde-format
+msgid ""
+"Support for adding other types of data, esp. single vectors is planned, but "
+"not currently supported."
+msgstr ""
+"Σχεδιάζεται η προσθήκη υποστήριξης και για άλλους τύπους δεδομένων, ιδίως "
+"μεμονωμένα διανύσματα, αλλά προς το παρόν δεν υποστηρίζονται."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:56
+#, kde-format
+msgid "Graphics"
+msgstr "Γραφικά"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Graphics">
+#: rkward/pages/rkward_for_r_users.rkh:56
+#, kde-format
+msgid ""
+"R has a few immensely powerful graphics systems (although not interactive) "
+"provided by various packages such as <b>graphics</b> and <b>lattice</b>. "
+"RKWard wraps around the standard platform-dependent screen device to provide "
+"a uniform experience. In additional to the standard functionality of these "
+"packages, RKWard provides a screen device history mechanism to store and "
+"browse your plots. See <link href=\"rkward://page/rkward_plot_history\"/> "
+"for details."
+msgstr ""
+"Η R διαθέτει ορισμένα εξαιρετικά ισχυρά, αν και μη διαδραστικά, συστήματα "
+"γραφικών που παρέχονται από διάφορα πακέτα, όπως τα <b>graphics</b> και "
+"<b>lattice</b>. Το RKWard παρέχει ενιαίο τρόπο χρήσης της τυπικής συσκευής "
+"οθόνης κάθε πλατφόρμας. Πέρα από τις συνήθεις λειτουργίες αυτών των πακέτων, "
+"διαθέτει μηχανισμό ιστορικού συσκευής οθόνης για την αποθήκευση των "
+"γραφημάτων σας και την περιήγηση σε αυτά. Για λεπτομέρειες δείτε <link href="
+"\"rkward://page/rkward_plot_history\"/>."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:59
+#, kde-format
+msgid "Utility functions"
+msgstr "Βοηθητικές συναρτήσεις"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Utility functions">
+#: rkward/pages/rkward_for_r_users.rkh:59
+#, kde-format
+msgid ""
+"RKWard provides various utility functions which are listed in the index of "
+"the <link href=\"rkward://rhelp/rkward-package\">rkward package overview</"
+"link>."
+msgstr ""
+"Το RKWard διαθέτει διάφορες βοηθητικές συναρτήσεις που παρατίθενται στο "
+"ευρετήριο της <link href=\"rkward://rhelp/rkward-package\">επισκόπησης του "
+"πακέτου rkward</link>."
+
+#. i18n: ectx: (RKWard for R Users) <section title="...">
+#: rkward/pages/rkward_for_r_users.rkh:62
+#, kde-format
+msgid "Everything else"
+msgstr "Όλες οι άλλες δυνατότητες"
+
+#. i18n: ectx: (RKWard for R Users) <section title="Everything else">
+#: rkward/pages/rkward_for_r_users.rkh:62
+#, kde-format
+msgid ""
+"You will notice that RKWard provides a lot of further menu options. These "
+"provide access to functionality in R. In fact, they do so by generating R "
+"syntax from settings made in a graphical dialog. For instance, select "
+"Analysis->Descriptive Statistics. You will notice a small window at the "
+"bottom (can be toggled on or off using the \"Code\" button) that contains "
+"the R code needed to generate these statistics. This way, even if you prefer "
+"to script your code by hand, you can use dialogs to gain usage examples or "
+"snippets of code for functions you are less familiar with in R."
+msgstr ""
+"Θα παρατηρήσετε ότι το RKWard διαθέτει πολλές ακόμη επιλογές μενού. Μέσω "
+"αυτών έχετε πρόσβαση σε λειτουργίες της R. Συγκεκριμένα, δημιουργείται "
+"κώδικας R από τις ρυθμίσεις που επιλέγετε σε έναν γραφικό διάλογο. Για "
+"παράδειγμα, επιλέξτε Ανάλυση->Περιγραφική στατιστική. Στο κάτω μέρος θα "
+"δείτε ένα μικρό παράθυρο (το εμφανίζετε ή το αποκρύπτετε με το κουμπί "
+"«Κώδικας») με τον κώδικα R που απαιτείται για τον υπολογισμό αυτών των "
+"στατιστικών μέτρων. Έτσι, ακόμη κι αν προτιμάτε να γράφετε μόνοι σας τα "
+"σενάριά σας, μπορείτε να χρησιμοποιείτε τους διαλόγους για να παίρνετε "
+"παραδείγματα χρήσης ή αποσπάσματα κώδικα για συναρτήσεις της R που δεν "
+"γνωρίζετε τόσο καλά."
+
+#. i18n: ectx: (RKWard for R Users) <section title="Everything else">
+#: rkward/pages/rkward_for_r_users.rkh:62
+#, kde-format
+msgid ""
+"Also, all commands that are executed get shown in the Command Log, available "
+"as a tool window next to the R Console."
+msgstr ""
+"Επίσης, όλες οι εντολές που εκτελούνται εμφανίζονται στο «Αρχείο καταγραφής "
+"εντολών», ένα παράθυρο εργαλείων δίπλα στο «Τερματικό R»."
+
+#. i18n: ectx: (RKWard for R Users) <related>
+#: rkward/pages/rkward_for_r_users.rkh:68
+#, kde-format
+msgid ""
+"<link href=\"rkward://page/rkward_for_new_users\"/> For an introduction to "
+"some more basic concepts"
+msgstr ""
+"<link href=\"rkward://page/rkward_for_new_users\"/> Για μια εισαγωγή σε "
+"μερικές ακόμη βασικές έννοιες"
+
+#. i18n: ectx: (Version incompatibilities) <title>
+#: rkward/pages/rkward_incompatible_version.rkh:8
+#, kde-format
+msgid "Version incompatibilities"
+msgstr "Ασυμβατότητες εκδόσεων"
+
+#. i18n: ectx: (Version incompatibilities) <summary>
+#: rkward/pages/rkward_incompatible_version.rkh:9
+#, kde-format
+msgid ""
+"While RKWard tries to support a large number of different R versions, some "
+"of the time, a new version of R will not be compatible with RKWard out of "
+"the box. In these cases you will have to install a new version of RKWard. "
+"Quite often, this does not actually have to be a <i>new</i> version, but "
+"simply one that was compiled against your new version of R."
+msgstr ""
+"Παρότι το RKWard επιδιώκει να υποστηρίζει πολλές διαφορετικές εκδόσεις της "
+"R, μερικές φορές μια νέα έκδοση της R δεν είναι εξαρχής συμβατή με το "
+"RKWard. Σε αυτές τις περιπτώσεις θα χρειαστεί να εγκαταστήσετε νέα έκδοση "
+"του RKWard. Πολύ συχνά, δεν χρειάζεται να είναι πραγματικά <i>νέα</i> "
+"έκδοση, αρκεί να έχει μεταγλωττιστεί με τη νέα σας έκδοση της R."
+
+#. i18n: ectx: (Version incompatibilities) <summary>
+#: rkward/pages/rkward_incompatible_version.rkh:9
+#, kde-format
+msgid ""
+"If you have installed RKWard using the package manager of your Linux "
+"distribution, but no updated package is available, please contact your "
+"distribution maintainer or file a bug report, there."
+msgstr ""
+"Αν εγκαταστήσατε το RKWard μέσω του διαχειριστή πακέτων της διανομής Linux "
+"που χρησιμοποιείτε και δεν υπάρχει ενημερωμένο πακέτο, επικοινωνήστε με τον "
+"συντηρητή της διανομής σας ή υποβάλετε εκεί αναφορά σφάλματος."
+
+#. i18n: ectx: (Version incompatibilities) <summary>
+#: rkward/pages/rkward_incompatible_version.rkh:9
+#, kde-format
+msgid ""
+"For more information about available versions, and more troubleshooting "
+"information, see <link href=\"https://rkward.kde.org\">the project homepage</"
+"link>."
+msgstr ""
+"Για περισσότερες πληροφορίες σχετικά με τις διαθέσιμες εκδόσεις και την "
+"αντιμετώπιση προβλημάτων δείτε την <link href=\"https://rkward.kde.org"
+"\">αρχική σελίδα του έργου</link>."
+
+#. i18n: ectx: (Version incompatibilities) <section title="...">
+#: rkward/pages/rkward_incompatible_version.rkh:17
+#, kde-format
+msgid "Graphics Engine Version Mismatch"
+msgstr "Ασυμφωνία έκδοσης της μηχανής γραφικών"
+
+#. i18n: ectx: (Version incompatibilities) <section title="Graphics Engine Version Mismatch">
+#: rkward/pages/rkward_incompatible_version.rkh:17
+#, kde-format
+msgid ""
+"This is the most common kind of version incompatibility. The same advice "
+"applies as above, i.e. please install an updated version of RKWard. However, "
+"if no update appears to be immediately available, and you are desparate to "
+"continue working, set <link href=\"rkward://settings/graphics\">Settings-&gt;"
+"Onscreen Graphics</link>-&gt;\"Integration of R standard device\" to \"No "
+"integration\". Then you can use the vanille onscreen devices (X11() or "
+"Windows() or Quartz()), for plotting."
+msgstr ""
+"Αυτή είναι η συνηθέστερη ασυμβατότητα εκδόσεων. Ισχύει η ίδια συμβουλή με "
+"παραπάνω, δηλαδή να εγκαταστήσετε μια ενημερωμένη έκδοση του RKWard. Αν δεν "
+"υπάρχει άμεσα διαθέσιμη ενημέρωση και πρέπει να συνεχίσετε την εργασία σας, "
+"στη διαδρομή <link href=\"rkward://settings/graphics\">Ρυθμίσεις-&gt;Γραφικά "
+"στην οθόνη</link>-&gt;«Ενσωμάτωση της τυπικής συσκευής της R» επιλέξτε "
+"«Χωρίς ενσωμάτωση». Μπορείτε πλέον να σχεδιάζετε γραφήματα με τις τυπικές "
+"συσκευές οθόνης (X11() ή Windows() ή Quartz())."
+
+#. i18n: ectx: (RKWard Output) <title>
+#: rkward/pages/rkward_output.rkh:8
+#, kde-format
+msgid "RKWard Output"
+msgstr "Αποτελέσματα του RKWard"
+
+#. i18n: ectx: (RKWard Output) <summary>
+#: rkward/pages/rkward_output.rkh:9
+#, kde-format
+msgid ""
+"The RKWard output window, or, more generally, RKWard output files (.rko) are "
+"intended as an easy way to keep a log of the work on your data. By default, "
+"one output file is always available. Depending on your configuration (<link "
+"href=\"rkward://settings/output\">Settings->Configure RKWard->Output</"
+"link>), this output file may or may not be shared across different "
+"workspaces."
+msgstr ""
+"Το παράθυρο αποτελεσμάτων του RKWard και γενικότερα τα αρχεία αποτελεσμάτων "
+"του (.rko) σάς επιτρέπουν να τηρείτε εύκολα αρχείο της εργασίας σας με τα "
+"δεδομένα. Από προεπιλογή υπάρχει πάντα διαθέσιμο ένα αρχείο αποτελεσμάτων. "
+"Ανάλογα με τις ρυθμίσεις σας (<link href=\"rkward://settings/output"
+"\">Ρυθμίσεις->Διαμόρφωση RKWard->Αποτελέσματα</link>), το αρχείο αυτό μπορεί "
+"να είναι κοινό για διαφορετικούς χώρους εργασίας."
+
+#. i18n: ectx: (RKWard Output) <summary>
+#: rkward/pages/rkward_output.rkh:9
+#, kde-format
+msgid ""
+"RKWard output can be saved and opened like regular files. To direct output "
+"to a specific output file, you will have to \"activate\" it. Closing an "
+"output window does not discard the modifications, but on closing RKWard you "
+"will be prompted to save (or discard) any pending changes."
+msgstr ""
+"Μπορείτε να αποθηκεύετε και να ανοίγετε τα αποτελέσματα του RKWard όπως τα "
+"συνηθισμένα αρχεία. Για να στείλετε τα αποτελέσματα σε συγκεκριμένο αρχείο, "
+"πρέπει να το «ενεργοποιήσετε». Το κλείσιμο του παραθύρου αποτελεσμάτων δεν "
+"διαγράφει τις τροποποιήσεις. Όταν όμως κλείσετε το RKWard, θα σας ζητηθεί να "
+"αποθηκεύσετε ή να απορρίψετε τυχόν εκκρεμείς αλλαγές."
+
+#. i18n: ectx: (RKWard Output) <section title="...">
+#: rkward/pages/rkward_output.rkh:16
+#, kde-format
+msgid "Producing RKWard output from R"
+msgstr "Παραγωγή αποτελεσμάτων του RKWard από την R"
+
+#. i18n: ectx: (RKWard Output) <section title="Producing RKWard output from R">
+#: rkward/pages/rkward_output.rkh:16
+#, kde-format
+msgid ""
+"To write to the active RKWard output file from custom R code, refer to <link "
+"href=\"rkward://rhelp/rk.print\"/>, and the functions linked from there."
+msgstr ""
+"Για εγγραφή στο ενεργό αρχείο αποτελεσμάτων του RKWard από δικό σας κώδικα "
+"R, δείτε την <link href=\"rkward://rhelp/rk.print\"/> και τις συναρτήσεις "
+"στις οποίες παραπέμπει."
+
+#. i18n: ectx: (RKWard Output) <section title="Producing RKWard output from R">
+#: rkward/pages/rkward_output.rkh:16
+#, kde-format
+msgid ""
+"To load / save / switch between output files, etc., refer to <link href="
+"\"rkward://rhelp/rk.output\"/>."
+msgstr ""
+"Για φόρτωση, αποθήκευση, εναλλαγή μεταξύ αρχείων αποτελεσμάτων κτλ., δείτε "
+"<link href=\"rkward://rhelp/rk.output\"/>."
+
+#. i18n: ectx: (RKWard Output) <section title="...">
+#: rkward/pages/rkward_output.rkh:22
+#, kde-format
+msgid "Using the output in an office suite"
+msgstr "Χρήση των αποτελεσμάτων σε σουίτα γραφείου"
+
+#. i18n: ectx: (RKWard Output) <section title="Using the output in an office suite">
+#: rkward/pages/rkward_output.rkh:22
+#, kde-format
+msgid ""
+"The easiest way to get output into your office suite, is to first select the "
+"relevant portions, copy them (Edit->Copy), then paste them. This works well, "
+"at least in OpenOffice or LibreOffice. You can also drag and drop images "
+"from the output to an OpenOffice or LibreOffice document."
+msgstr ""
+"Ο ευκολότερος τρόπος για να μεταφέρετε αποτελέσματα στη σουίτα γραφείου σας "
+"είναι να επιλέξετε τα τμήματα που σας ενδιαφέρουν, να τα αντιγράψετε "
+"(Επεξεργασία->Αντιγραφή) και έπειτα να τα επικολλήσετε. Αυτό λειτουργεί καλά "
+"τουλάχιστον στο OpenOffice και στο LibreOffice. Μπορείτε επίσης να σύρετε "
+"εικόνες από τα αποτελέσματα και να τις αποθέσετε σε έγγραφο του OpenOffice ή "
+"του LibreOffice."
+
+#. i18n: ectx: (RKWard Output) <section title="Using the output in an office suite">
+#: rkward/pages/rkward_output.rkh:22
+#, kde-format
+msgid ""
+"Internally, RKWard output files are currently simply based on HTML. If you "
+"need access to the raw HTML and image files, a .rko-file is just a zip'ed "
+"folder. You can unzip it using standard tools, or open it in RKWard, and "
+"retrieve the files from the \".rkward\" of your home directory (location "
+"configurable in Settings->Configure RKWard->General)."
+msgstr ""
+"Εσωτερικά, τα αρχεία αποτελεσμάτων του RKWard βασίζονται προς το παρόν σε "
+"απλή HTML. Αν χρειάζεστε πρόσβαση στα ίδια τα αρχεία HTML και εικόνων, ένα "
+"αρχείο .rko είναι απλώς ένας φάκελος συμπιεσμένος σε μορφή zip. Μπορείτε να "
+"τον αποσυμπιέσετε με τα συνήθη εργαλεία ή να τον ανοίξετε στο RKWard και να "
+"ανακτήσετε τα αρχεία από τον φάκελο «.rkward» του προσωπικού σας καταλόγου "
+"(η θέση ρυθμίζεται από το μενού Ρυθμίσεις->Διαμόρφωση RKWard->Γενικά)."
+
+#. i18n: ectx: (RKWard Output) <section title="...">
+#: rkward/pages/rkward_output.rkh:28
+#, kde-format
+msgid "RKWard output vs. R Markdown"
+msgstr "Αποτελέσματα του RKWard και R Markdown"
+
+#. i18n: ectx: (RKWard Output) <section title="RKWard output vs. R Markdown">
+#: rkward/pages/rkward_output.rkh:28
+#, kde-format
+msgid ""
+"RKWard also assists you in writing RMarkdown (Rmd) documents. In particular "
+"there is a powerful preview feature for .Rmd scripts. While RMarkdown is "
+"great for writing interactive \"reports\", the RKWard Output is very easy to "
+"use for ad-hoc documentation while exploring your data."
+msgstr ""
+"Το RKWard σάς βοηθά επίσης στη συγγραφή εγγράφων RMarkdown (Rmd). "
+"Ειδικότερα, διαθέτει ισχυρή λειτουργία προεπισκόπησης για σενάρια .Rmd. Το "
+"RMarkdown είναι εξαιρετικό για τη συγγραφή διαδραστικών «αναφορών», ενώ τα "
+"αποτελέσματα του RKWard είναι πολύ εύχρηστα για την άμεση τεκμηρίωση της "
+"εργασίας σας καθώς εξερευνάτε τα δεδομένα σας."
+
+#. i18n: ectx: (Screen device history) <title>
+#: rkward/pages/rkward_plot_history.rkh:8
+#, kde-format
+msgid "Screen device history"
+msgstr "Ιστορικό συσκευής οθόνης"
+
+#. i18n: ectx: (Screen device history) <summary>
+#: rkward/pages/rkward_plot_history.rkh:10
+#, kde-format
+msgid ""
+"The screen device history provides an interface to flip through your plots, "
+"similar a web browser. The current implementation understands most function "
+"calls from the graphics and lattice packages. Adding other graphical engines "
+"is planned for future. See the Technical Details section below for more "
+"information."
+msgstr ""
+"Το ιστορικό συσκευής οθόνης σάς επιτρέπει να ξεφυλλίζετε τα γραφήματά σας "
+"όπως τις σελίδες σε έναν περιηγητή ιστού. Η τρέχουσα υλοποίηση αναγνωρίζει "
+"τις περισσότερες κλήσεις συναρτήσεων των πακέτων graphics και lattice. Στο "
+"μέλλον σχεδιάζεται η προσθήκη και άλλων μηχανών γραφικών. Για περισσότερες "
+"πληροφορίες δείτε την ενότητα «Τεχνικές λεπτομέρειες» παρακάτω."
+
+#. i18n: ectx: (Screen device history) <summary>
+#: rkward/pages/rkward_plot_history.rkh:10
+#, kde-format
+msgid ""
+"The screen device history is only accessible from an open screen device, "
+"under the <i>History</i> menu. It is available on most screen device "
+"windows. Such devices are called \"managed\" devices for the purpose of this "
+"help page. File devices, such as png, pdf, etc. are not, obviously, affected "
+"by this screen history implementation, and hence they are not managed. In "
+"addition, \"preview\" devices, which are available on some of the plugins "
+"are not managed either."
+msgstr ""
+"Το ιστορικό συσκευής οθόνης είναι προσβάσιμο μόνο από ανοιχτή συσκευή "
+"οθόνης, μέσω του μενού <i>Ιστορικό</i>. Διατίθεται στα περισσότερα παράθυρα "
+"συσκευών οθόνης. Σε αυτή τη σελίδα βοήθειας ονομάζουμε τις συσκευές αυτές "
+"«διαχειριζόμενες». Οι συσκευές αρχείων, όπως png, pdf κτλ., προφανώς δεν "
+"επηρεάζονται από αυτή την υλοποίηση του ιστορικού οθόνης και συνεπώς δεν "
+"είναι διαχειριζόμενες. Το ίδιο ισχύει και για τις συσκευές «προεπισκόπησης» "
+"που διαθέτουν ορισμένα πρόσθετα."
+
+#. i18n: ectx: (Screen device history) <section title="...">
+#. i18n: ectx: (Workspace Browser) <section title="...">
+#: rkward/pages/rkward_plot_history.rkh:16
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid "Available actions"
+msgstr "Διαθέσιμες ενέργειες"
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"Several actions are available either from the <i>History</i> menu or from "
+"the toolbar icons on a managed device. The displayed icons on the toolbar "
+"can be configured from the device window's Settings->Configure Toolbars menu "
+"item."
+msgstr ""
+"Διάφορες ενέργειες είναι διαθέσιμες είτε από το μενού <i>Ιστορικό</i> είτε "
+"από τα εικονίδια της γραμμής εργαλείων μιας διαχειριζόμενης συσκευής. "
+"Μπορείτε να ρυθμίσετε ποια εικονίδια εμφανίζονται στη γραμμή εργαλείων "
+"επιλέγοντας Ρυθμίσεις->Διαμόρφωση γραμμών εργαλείων στο παράθυρο της "
+"συσκευής."
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>Go to plot</b>: This provides a drop-down list of _all_ the plots stored "
+"in the history; giving an easily accessible \"jumping\" action. RKWard tries "
+"hard to identify the appropriate plot calls, but this is not always "
+"feasible. In such cases a further attempt is made to identify the <i>X "
+"label</i>, <i>Y label</i> and the <i>Main</i> titles of the plot and the "
+"displayed string looks like \"<b>X:</b> <i>xlab</i>; <b>Y:</b> <i>ylab</i>; "
+"<i>main</i>\". Sometimes even that is not possible (indicated by <b>&lt;"
+"Unknown&gt;</b>). Plots which are pending to be saved are indicated by "
+"<b>&lt;Unsaved plot&gt;</b>. The displayed strings are prepended with their "
+"corresponding position in the history. For the usual \"linear browsing\" see "
+"first / previous / next / last actions below."
+msgstr ""
+"<b>Μετάβαση σε γράφημα</b>: Εμφανίζει μια αναπτυσσόμενη λίστα με _όλα_ τα "
+"γραφήματα που έχουν αποθηκευτεί στο ιστορικό για να μεταβαίνετε απευθείας σε "
+"όποιο θέλετε. Το RKWard προσπαθεί να εντοπίσει τις αντίστοιχες κλήσεις "
+"σχεδίασης, αλλά αυτό δεν είναι πάντα εφικτό. Τότε προσπαθεί να βρει την "
+"<i>ετικέτα X</i>, την <i>ετικέτα Y</i> και τον <i>κύριο</i> τίτλο του "
+"γραφήματος και εμφανίζει ένα κείμενο της μορφής «<b>X:</b> <i>xlab</i>· <b>Y:"
+"</b> <i>ylab</i>· <i>main</i>». Αν ούτε αυτό είναι εφικτό, εμφανίζεται η "
+"ένδειξη <b>&lt;Άγνωστο&gt;</b>. Τα γραφήματα που δεν έχουν αποθηκευτεί ακόμη "
+"επισημαίνονται με την ένδειξη <b>&lt;Μη αποθηκευμένο γράφημα&gt;</b>. Στην "
+"αρχή κάθε κειμένου εμφανίζεται η αντίστοιχη θέση στο ιστορικό. Για τη συνήθη "
+"διαδοχική περιήγηση δείτε παρακάτω τις ενέργειες πρώτο / προηγούμενο / "
+"επόμενο / τελευταίο."
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>First, Previous, Next, and Last plot</b>: Obvious browsing (or replaying) "
+"actions. These will try to save any unsaved/pending plot before displaying/"
+"replaying the intended (first / previous / next / last) plot. This should be "
+"very helpful for browsing to an already stored in the history and update it. "
+"For example, a base graphics plot modified by, say, <code>abline(h=0, v=0)</"
+"code> will automatically get stored \"in-place\" in the history."
+msgstr ""
+"<b>Πρώτο, προηγούμενο, επόμενο και τελευταίο γράφημα</b>: Οι αντίστοιχες "
+"ενέργειες περιήγησης ή επανεμφάνισης. Πριν εμφανίσουν ξανά το επιθυμητό "
+"γράφημα (πρώτο, προηγούμενο, επόμενο ή τελευταίο), προσπαθούν να "
+"αποθηκεύσουν τυχόν μη αποθηκευμένο γράφημα που εκκρεμεί. Αυτό διευκολύνει "
+"ιδιαίτερα τη μετάβαση σε ένα ήδη αποθηκευμένο γράφημα του ιστορικού και την "
+"ενημέρωσή του. Για παράδειγμα, ένα γράφημα του βασικού συστήματος γραφικών "
+"που τροποποιήσατε με την <code>abline(h=0, v=0)</code> θα αποθηκευτεί "
+"αυτόματα «στην ίδια θέση» στο ιστορικό."
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>Append this plot</b>: This action is provided to forcefully append the "
+"displayed plot to the end of the history, irrespective of its status "
+"(saved / unsaved) and type (graphics / lattice / ...). In cases when a plot "
+"does not automatically get stored in the history, this action should come in "
+"handy. But this flexibility comes at the cost of not being able to identify "
+"the plot call."
+msgstr ""
+"<b>Προσθήκη αυτού του γραφήματος</b>: Προσθέτει υποχρεωτικά το εμφανιζόμενο "
+"γράφημα στο τέλος του ιστορικού, ανεξάρτητα από την κατάστασή του "
+"(αποθηκευμένο ή μη) και τον τύπο του (graphics, lattice κ.ά.). Η ενέργεια "
+"είναι χρήσιμη όταν ένα γράφημα δεν αποθηκεύεται αυτόματα στο ιστορικό. Αυτή "
+"η ευελιξία όμως έχει ένα τίμημα, καθώς δεν είναι δυνατή η αναγνώριση της "
+"κλήσης που δημιούργησε το γράφημα."
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>Remove this plot</b>: This will remove the currently displayed from the "
+"history (if it is stored) and replay the next \"available\" plot. When "
+"multiple devices are displaying the same plot (to be precise, same position "
+"in the history), then removing a plot from one device will not remove it "
+"from other devices; instead it will set the status of this plot on the other "
+"devices as new / pending. Thus, if you happen to remove one by mistake, and "
+"if it happens to be displayed on a second device, then you can re-add it to "
+"the history from the second device."
+msgstr ""
+"<b>Αφαίρεση αυτού του γραφήματος</b>: Αφαιρεί από το ιστορικό το "
+"εμφανιζόμενο γράφημα (αν είναι αποθηκευμένο) και εμφανίζει ξανά το επόμενο "
+"«διαθέσιμο» γράφημα. Όταν πολλές συσκευές εμφανίζουν το ίδιο γράφημα (για "
+"την ακρίβεια, την ίδια θέση στο ιστορικό), η αφαίρεσή του από μία συσκευή "
+"δεν το αφαιρεί από τις άλλες. Εκεί το γράφημα χαρακτηρίζεται νέο ή σε "
+"εκκρεμότητα. Έτσι, αν αφαιρέσετε κατά λάθος ένα γράφημα που εμφανίζεται και "
+"σε δεύτερη συσκευή, μπορείτε να το προσθέσετε ξανά στο ιστορικό από τη "
+"δεύτερη συσκευή."
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>Clear history</b>: As the name suggests, this action will clear the "
+"plotting history. But the plots currently displayed on the devices, upon "
+"further action, will get added back to the history. To completely reset the "
+"screen device history close all open devices and call <code>rk.clear.plot."
+"history()</code>"
+msgstr ""
+"<b>Καθαρισμός ιστορικού</b>: Όπως υποδηλώνει το όνομα, η ενέργεια αυτή "
+"καθαρίζει το ιστορικό γραφημάτων. Ωστόσο, τα γραφήματα που εμφανίζονται "
+"εκείνη τη στιγμή στις συσκευές θα προστεθούν ξανά στο ιστορικό με την "
+"επόμενη ενέργεια. Για πλήρη επαναφορά του ιστορικού συσκευής οθόνης κλείστε "
+"όλες τις ανοιχτές συσκευές και καλέστε την <code>rk.clear.plot.history()</"
+"code>"
+
+#. i18n: ectx: (Screen device history) <section title="Available actions">
+#: rkward/pages/rkward_plot_history.rkh:16
+#, kde-format
+msgid ""
+"<b>Plot properties</b>: This shows some additional information such as the "
+"size of the displayed plot as stored in the memory, the position of the "
+"current plot in the history, and, whenever possible the complete plot call."
+msgstr ""
+"<b>Ιδιότητες γραφήματος</b>: Εμφανίζει πρόσθετες πληροφορίες, όπως το "
+"μέγεθος που καταλαμβάνει στη μνήμη το εμφανιζόμενο γράφημα, τη θέση του στο "
+"ιστορικό και, όταν είναι δυνατόν, την πλήρη κλήση που το δημιούργησε."
+
+#. i18n: ectx: (Screen device history) <section title="Configurable Settings">
+#: rkward/pages/rkward_plot_history.rkh:29
+#, kde-format
+msgid ""
+"Some default settings for the Screen device history can be configured from "
+"<a href=\"rkward://settings/graphics\">Settings->Configure RKWard->Onscreen "
+"Graphics</a>:"
+msgstr ""
+"Μπορείτε να διαμορφώσετε ορισμένες προεπιλογές του ιστορικού συσκευής οθόνης "
+"από το μενού <a href=\"rkward://settings/graphics\">Ρυθμίσεις->Διαμόρφωση "
+"RKWard->Γραφικά οθόνης</a>:"
+
+#. i18n: ectx: (Screen device history) <section title="Configurable Settings">
+#: rkward/pages/rkward_plot_history.rkh:29
+#, kde-format
+msgid ""
+"<b>Screen device history</b>: Enables / disables the recording of plots "
+"globally. You can toggle this from within a running RKWard session, which "
+"will affect all currently open and future screen devices. When unchecked, "
+"RKWard will not store any further plots in the history; although, the ones "
+"already stored are not lost! You can access the stored plots by re-enabling "
+"this. When toggling this, RKWard tries to save any unsaved plots, but be "
+"careful especially when the maximum history length is small (see below). You "
+"may want to disable this when the implemented history behavior seems non-"
+"intuitive or when dealing with large plots."
+msgstr ""
+"<b>Ιστορικό συσκευής οθόνης</b>: Ενεργοποιεί ή απενεργοποιεί συνολικά την "
+"καταγραφή γραφημάτων. Μπορείτε να αλλάξετε τη ρύθμιση κατά τη διάρκεια μιας "
+"συνεδρίας του RKWard. Η αλλαγή επηρεάζει όλες τις ανοιχτές συσκευές οθόνης "
+"και όσες ανοίξετε στο εξής. Αν αποεπιλέξετε το πλαίσιο, το RKWard θα "
+"σταματήσει να αποθηκεύει νέα γραφήματα στο ιστορικό, χωρίς να χαθούν όσα "
+"έχουν ήδη αποθηκευτεί! Για να αποκτήσετε πρόσβαση σε αυτά ενεργοποιήστε ξανά "
+"τη ρύθμιση. Όταν την αλλάζετε, το RKWard προσπαθεί να αποθηκεύσει όσα "
+"γραφήματα δεν έχουν ακόμη αποθηκευτεί, αλλά χρειάζεται προσοχή, ιδίως αν το "
+"μέγιστο μήκος του ιστορικού είναι μικρό (δείτε παρακάτω). Ίσως θελήσετε να "
+"απενεργοποιήσετε τη ρύθμιση αν η συμπεριφορά του ιστορικού σάς φαίνεται "
+"παράξενη ή αν εργάζεστε με μεγάλα γραφήματα."
+
+#. i18n: ectx: (Screen device history) <section title="Configurable Settings">
+#: rkward/pages/rkward_plot_history.rkh:29
+#, kde-format
+msgid ""
+"<b>Maximum number of recorded plots</b>: Controls the maximum number of "
+"plots that can be stored in the history. When this limit is reached, plots "
+"from the beginning of the history will get removed one by one, much like a "
+"push-pop stack. A warning dialog is shown when this happens. Be careful when "
+"setting this below the number of already stored plots. In that case an "
+"appropriate number of plots from the beginning of the history stack will get "
+"removed, which may not be desirable."
+msgstr ""
+"<b>Μέγιστος αριθμός καταγεγραμμένων γραφημάτων</b>: Καθορίζει πόσα γραφήματα "
+"μπορούν να αποθηκευτούν στο ιστορικό. Όταν συμπληρωθεί το όριο, τα γραφήματα "
+"αφαιρούνται ένα προς ένα από την αρχή του ιστορικού, περίπου όπως σε μια "
+"στοίβα με λειτουργίες εισαγωγής και εξαγωγής. Όταν συμβαίνει αυτό, "
+"εμφανίζεται προειδοποιητικός διάλογος. Προσέξτε αν ορίσετε τιμή μικρότερη "
+"από το πλήθος των ήδη αποθηκευμένων γραφημάτων. Τότε θα αφαιρεθούν από την "
+"αρχή του ιστορικού όσα γραφήματα περισσεύουν, κάτι που ίσως δεν επιθυμείτε."
+
+#. i18n: ectx: (Screen device history) <section title="Configurable Settings">
+#: rkward/pages/rkward_plot_history.rkh:29
+#, kde-format
+msgid ""
+"<b>Maximum size of a single recorded plot</b>: Controls the maximum allowed "
+"size (in KB) of a single plot that can be stored in the history. For a plot "
+"larger than this specified size, a dialog box, to save or to ignore the "
+"plot, will be presented. Unlike the above length restriction, this setting "
+"will affect only the future plots (that is, will not remove any already "
+"stored, yet large, plots)."
+msgstr ""
+"<b>Μέγιστο μέγεθος ανά καταγεγραμμένο γράφημα</b>: Καθορίζει το μέγιστο "
+"επιτρεπόμενο μέγεθος (σε KB) κάθε γραφήματος που μπορεί να αποθηκευτεί στο "
+"ιστορικό. Αν ένα γράφημα υπερβαίνει αυτό το όριο, θα εμφανιστεί διάλογος για "
+"να επιλέξετε αν θα το αποθηκεύσετε ή θα το αγνοήσετε. Σε αντίθεση με το "
+"παραπάνω όριο πλήθους, η ρύθμιση αυτή επηρεάζει μόνο τα μελλοντικά γραφήματα "
+"(δεν θα αφαιρεθούν ήδη αποθηκευμένα γραφήματα όσο μεγάλα κι αν είναι)."
+
+#. i18n: ectx: (Screen device history) <section title="...">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid "Technical Details"
+msgstr "Τεχνικές λεπτομέρειες"
+
+#. i18n: ectx: (Screen device history) <section title="Technical Details">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid "Some assorted technical details:"
+msgstr "Μερικές ακόμη τεχνικές λεπτομέρειες:"
+
+#. i18n: ectx: (Screen device history) <section title="Technical Details">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid ""
+"<code>rk.plot.history.summary(which,type)</code>: this helper function "
+"provides some summaries about the screen device history. Here, <code>which</"
+"code> is a \"device id\" (default is <i>NULL</i>: summaries about all "
+"managed devices) and <code>type</code> is either <i>devices</i> (returns "
+"device specific information) or <i>history</i> (returns information on all "
+"the saved plots in the history)."
+msgstr ""
+"<code>rk.plot.history.summary(which,type)</code>: Αυτή η βοηθητική συνάρτηση "
+"δίνει συνοπτικές πληροφορίες για το ιστορικό συσκευής οθόνης. Εδώ το "
+"<code>which</code> είναι το «αναγνωριστικό συσκευής» (προεπιλογή <i>NULL</i> "
+"για σύνοψη όλων των διαχειριζόμενων συσκευών) και το <code>type</code> "
+"παίρνει είτε την τιμή <i>devices</i> (επιστρέφει πληροφορίες ανά συσκευή) "
+"είτε την τιμή <i>history</i> (επιστρέφει πληροφορίες για όλα τα αποθηκευμένα "
+"γραφήματα του ιστορικού)."
+
+#. i18n: ectx: (Screen device history) <section title="Technical Details">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid ""
+"Technically speaking, function calls that pass through either "
+"<code>graphics::plot.new()</code> or <code>graphics::persp()</code> or "
+"<code>lattice::print.trellis()</code> are captured."
+msgstr ""
+"Από τεχνική άποψη, καταγράφονται οι κλήσεις συναρτήσεων που περνούν από την "
+"<code>graphics::plot.new()</code>, την <code>graphics::persp()</code> ή την "
+"<code>lattice::print.trellis()</code>."
+
+#. i18n: ectx: (Screen device history) <section title="Technical Details">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid ""
+"The base graphics plots are recorded and replayed using <code>recordPlot()</"
+"code> and <code>replayPlot()</code>."
+msgstr ""
+"Τα γραφήματα του βασικού συστήματος γραφικών καταγράφονται και εμφανίζονται "
+"ξανά με τις <code>recordPlot()</code> και <code>replayPlot()</code> "
+"αντίστοιχα."
+
+#. i18n: ectx: (Screen device history) <section title="Technical Details">
+#: rkward/pages/rkward_plot_history.rkh:39
+#, kde-format
+msgid ""
+"The lattice plots are added to the history using a custom <code>print."
+"trellis()</code> function set by <code>lattice.options(\"print.function\")</"
+"code>. So, you are warned against resetting or modifying this from a running "
+"RKWard session. Similarly, you are very strongly advised against using the "
+"<code>plot</code> method on a trellis object since it will not pass through "
+"<code>print.trellis()</code> and hence not be stored in the history. This "
+"may seem innocuous, but it will have irreparable consequences when trying to "
+"use <code>trellis.last.object()</code>, thereafter. You have been warned!"
+msgstr ""
+"Τα γραφήματα lattice προστίθενται στο ιστορικό με μια προσαρμοσμένη "
+"συνάρτηση <code>print.trellis()</code> που ορίζεται μέσω της <code>lattice."
+"options(\"print.function\")</code>. Επομένως, αποφύγετε την επαναφορά ή την "
+"τροποποίηση αυτής της ρύθμισης στη διάρκεια μιας συνεδρίας του RKWard. "
+"Αντίστοιχα, σας συνιστούμε ιδιαίτερα να αποφεύγετε τη χρήση της μεθόδου "
+"<code>plot</code> σε αντικείμενο trellis, επειδή δεν θα περάσει από την "
+"<code>print.trellis()</code> και επομένως το γράφημα δεν θα αποθηκευτεί στο "
+"ιστορικό. Αυτό μπορεί να φαίνεται αθώο, αλλά θα έχει ανεπανόρθωτες συνέπειες "
+"αν στη συνέχεια δοκιμάσετε να χρησιμοποιήσετε την <code>trellis.last."
+"object()</code>. Σας προειδοποιήσαμε!"
+
+#. i18n: ectx: (Screen device history) <related>
+#: rkward/pages/rkward_plot_history.rkh:49
+#, kde-format
+msgid "<link href=\"rkward://rhelp/lattice.options\"/> (needs lattice)"
+msgstr "<link href=\"rkward://rhelp/lattice.options\"/> (απαιτεί το lattice)"
+
+#. i18n: ectx: (Screen device history) <related>
+#: rkward/pages/rkward_plot_history.rkh:49
+#, kde-format
+msgid "<link href=\"rkward://rhelp/trellis.last.object\"/> (needs lattice)"
+msgstr ""
+"<link href=\"rkward://rhelp/trellis.last.object\"/> (απαιτεί το lattice)"
+
+#. i18n: ectx: (RKWard Shortcut keys) <title>
+#: rkward/pages/rkward_shortcuts.rkh:8
+#, kde-format
+msgid "RKWard Shortcut keys"
+msgstr "Πλήκτρα συντόμευσης του RKWard"
+
+#. i18n: ectx: (RKWard Shortcut keys) <summary>
+#: rkward/pages/rkward_shortcuts.rkh:9
+#, kde-format
+msgid ""
+"You can control RKWard in many situations without using a mouse device, "
+"using only the keyboard. The easiest way to find out about shortcuts of "
+"interest is to browse the menu. Shortcuts are listed next to their action in "
+"the menu."
+msgstr ""
+"Σε πολλές περιπτώσεις μπορείτε να χειριστείτε το RKWard μόνο με το "
+"πληκτρολόγιο, χωρίς ποντίκι. Ο ευκολότερος τρόπος να βρείτε τις συντομεύσεις "
+"που σας ενδιαφέρουν είναι να περιηγηθείτε στα μενού. Οι συντομεύσεις "
+"αναγράφονται δίπλα στις αντίστοιχες ενέργειες."
+
+#. i18n: ectx: (RKWard Shortcut keys) <summary>
+#: rkward/pages/rkward_shortcuts.rkh:9
+#, kde-format
+msgid ""
+"Another possibility is to use the heads-up display (HUD). The HUD menu is a "
+"search field that allows fuzzy searching in the menus. The HUD was "
+"introduced in current KDE applications and is therefore not yet available in "
+"older RKWard versions. The HUD can be called up using Ctrl+Alt+i. This is "
+"particularly useful if you are looking for a function, the shortcut of a "
+"function or something in the menus, but do not want to go through each menu "
+"individually to find it."
+msgstr ""
+"Μια άλλη δυνατότητα είναι η χρήση της προβολής HUD (heads-up display). Το "
+"μενού HUD είναι ένα πεδίο που επιτρέπει αναζήτηση κατά προσέγγιση στα μενού. "
+"Η λειτουργία HUD εισήχθη στις σύγχρονες εφαρμογές του KDE και έτσι δεν "
+"διατίθεται σε παλαιότερες εκδόσεις του RKWard. Μπορείτε να την εμφανίσετε με "
+"Ctrl+Alt+i. Είναι ιδιαίτερα χρήσιμη όταν αναζητάτε μια λειτουργία, τη "
+"συντόμευσή της ή κάποιο στοιχείο των μενού χωρίς να θέλετε να ψάξετε σε κάθε "
+"μενού χωριστά."
+
+#. i18n: ectx: (RKWard Shortcut keys) <summary>
+#: rkward/pages/rkward_shortcuts.rkh:9
+#, kde-format
+msgid ""
+"Most shortcuts are configurable, using Settings->Configure Shortcuts. For "
+"technical reasons, only the shortcuts of those components will be listed "
+"that are active at that time. Hence, for example, if you want to edit the "
+"shortcuts for the data editor, first open a data editor, then select "
+"Settings->Configure Shortcuts. Most shortcuts for the script editor are "
+"managed separately using Settings->Configure Editor->Shortcuts."
+msgstr ""
+"Μπορείτε να διαμορφώσετε τις περισσότερες συντομεύσεις επιλέγοντας Ρυθμίσεις-"
+">Διαμόρφωση συντομεύσεων. Για τεχνικούς λόγους εμφανίζονται μόνο οι "
+"συντομεύσεις των συστατικών που είναι ενεργά εκείνη τη στιγμή. Επομένως, αν "
+"θέλετε π.χ. να επεξεργαστείτε τις συντομεύσεις του επεξεργαστή δεδομένων, "
+"ανοίξτε πρώτα έναν επεξεργαστή δεδομένων και κατόπιν επιλέξτε Ρυθμίσεις-"
+">Διαμόρφωση συντομεύσεων. Η διαχείριση των περισσότερων συντομεύσεων του "
+"επεξεργαστή σεναρίων γίνεται χωριστά από το μενού Ρυθμίσεις->Διαμόρφωση "
+"επεξεργαστή->Συντομεύσεις."
+
+#. i18n: ectx: (RKWard Shortcut keys) <summary>
+#: rkward/pages/rkward_shortcuts.rkh:9
+#, kde-format
+msgid ""
+"On most systems, you can also configure shortcuts by right-clicking on the "
+"respective menu item."
+msgstr ""
+"Στα περισσότερα συστήματα μπορείτε επίσης να διαμορφώσετε τις συντομεύσεις "
+"με δεξί κλικ στο αντίστοιχο στοιχείο μενού."
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="...">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid "RKWard Default Shortcut keys"
+msgstr "Προεπιλεγμένες συντομεύσεις του RKWard"
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="RKWard Default Shortcut keys">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid "To point out some of the less discoverable or more important shortcuts:"
+msgstr ""
+"Ακολουθούν μερικές από τις σημαντικότερες συντομεύσεις ή εκείνες που είναι "
+"πιο δύσκολο να ανακαλύψετε:"
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="RKWard Default Shortcut keys">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid ""
+"To cycle between document / tool windows inside RKWard, use Ctrl+Tab and Ctrl"
+"+Shift+Tab"
+msgstr ""
+"Για κυκλική εναλλαγή μεταξύ παραθύρων εγγράφων και εργαλείων μέσα στο "
+"RKWard, χρησιμοποιήστε Ctrl+Tab και Ctrl+Shift+Tab"
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="RKWard Default Shortcut keys">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid ""
+"To run code from scripts / help pages / the console, select it, and use Ctrl"
+"+Enter"
+msgstr ""
+"Για να εκτελέσετε κώδικα από σενάρια, σελίδες βοήθειας ή την κονσόλα, "
+"επιλέξτε τον και πατήστε Ctrl+Enter"
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="RKWard Default Shortcut keys">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid ""
+"F2 to search the R help for the symbol under the cursor in scripts and the "
+"console"
+msgstr ""
+"Με F2 αναζητάτε στη βοήθεια της R το σύμβολο κάτω από τον δρομέα στα σενάρια "
+"και στην κονσόλα"
+
+#. i18n: ectx: (RKWard Shortcut keys) <section title="RKWard Default Shortcut keys">
+#: rkward/pages/rkward_shortcuts.rkh:19
+#, kde-format
+msgid ""
+"Meta+n to bring up <link href=\"rkward://rkward_code_navigation\">Code "
+"Navigation</link> mode in script windows"
+msgstr ""
+"Με Meta+n ενεργοποιείτε τη λειτουργία <link href=\"rkward://"
+"rkward_code_navigation\">πλοήγησης στον κώδικα</link> στα παράθυρα σεναρίων"
+
+#. i18n: ectx: (Split views) <title>
+#: rkward/pages/rkward_split_views.rkh:8
+#, kde-format
+msgid "Split views"
+msgstr "Διαιρεμένες προβολές"
+
+#. i18n: ectx: (Split views) <summary>
+#: rkward/pages/rkward_split_views.rkh:10
+#, kde-format
+msgid ""
+"Split views can be used to partition the main window into several view areas."
+msgstr ""
+"Με τις διαιρεμένες προβολές μπορείτε να χωρίσετε το κύριο παράθυρο σε πολλές "
+"περιοχές προβολής."
+
+#. i18n: ectx: (Split views) <summary>
+#: rkward/pages/rkward_split_views.rkh:10
+#, kde-format
+msgid ""
+"They can be used to make better use of screen space, but also to view far-"
+"apart portions of a single file, simultaneously."
+msgstr ""
+"Έτσι μπορείτε να αξιοποιήσετε καλύτερα τον χώρο της οθόνης, αλλά και να "
+"βλέπετε ταυτόχρονα τμήματα του ίδιου αρχείου που απέχουν πολύ μεταξύ τους."
+
+#. i18n: ectx: (Split views) <section title="...">
+#: rkward/pages/rkward_split_views.rkh:16
+#, kde-format
+msgid "Splitting views"
+msgstr "Διαίρεση προβολών"
+
+#. i18n: ectx: (Split views) <section title="Splitting views">
+#: rkward/pages/rkward_split_views.rkh:16
+#, kde-format
+msgid ""
+"Splitting views is currently supported for the main window, only. Use Window-"
+">Split Vertical or Window->Split Horizontal to split the current view area "
+"vertically, or horizontally. For windows that support it (e.g. scripts, help "
+"pages), the newly created view area will contain a copy of the current "
+"window. When splitting other windows (such as onscreen graphics devices), "
+"the new view area will be initialized to show this help page."
+msgstr ""
+"Προς το παρόν η διαίρεση προβολών υποστηρίζεται μόνο στο κύριο παράθυρο. "
+"Επιλέξτε Παράθυρο->Κατακόρυφη διαίρεση ή Παράθυρο->Οριζόντια διαίρεση για να "
+"χωρίσετε την τρέχουσα περιοχή προβολής κατακόρυφα ή οριζόντια. Για παράθυρα "
+"που το υποστηρίζουν (π.χ. σενάρια, σελίδες βοήθειας), η νέα περιοχή προβολής "
+"θα περιέχει αντίγραφο του τρέχοντος παραθύρου. Όταν διαιρείτε άλλα παράθυρα "
+"(όπως συσκευές γραφικών οθόνης), στη νέα περιοχή προβολής θα εμφανιστεί "
+"αρχικά αυτή η σελίδα βοήθειας."
+
+#. i18n: ectx: (Split views) <section title="Splitting views">
+#: rkward/pages/rkward_split_views.rkh:16
+#, kde-format
+msgid ""
+"To add further files to a view area, simply open them the normal way (from "
+"\"File Browser\" window, the menu, or from the \"R Console\" window). Simply "
+"make sure that the view area where you want them new window to open has "
+"focus / is active."
+msgstr ""
+"Για να προσθέσετε άλλα αρχεία σε μια περιοχή προβολής, ανοίξτε τα με τον "
+"συνηθισμένο τρόπο (από το παράθυρο «Περιηγητής αρχείων», το μενού ή το "
+"παράθυρο «Τερματικό R»). Αρκεί να βεβαιωθείτε ότι η περιοχή προβολής όπου "
+"θέλετε να ανοίξει το νέο παράθυρο έχει την εστίαση, δηλαδή είναι ενεργή."
+
+#. i18n: ectx: (Split views) <section title="...">
+#: rkward/pages/rkward_split_views.rkh:22
+#, kde-format
+msgid "Closing split views"
+msgstr "Κλείσιμο διαιρεμένων προβολών"
+
+#. i18n: ectx: (Split views) <section title="Closing split views">
+#: rkward/pages/rkward_split_views.rkh:22
+#, kde-format
+msgid "To remove a view area, simply close all windows inside it."
+msgstr ""
+"Για να αφαιρέσετε μια περιοχή προβολής, κλείστε όλα τα παράθυρα που περιέχει."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <title>
+#: rkward/pages/rkward_trouble_shooting.rkh:8
+#, kde-format
+msgid "Trouble Shooting / FAQ"
+msgstr "Αντιμετώπιση προβλημάτων / συχνές ερωτήσεις"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <summary>
+#: rkward/pages/rkward_trouble_shooting.rkh:9
+#, kde-format
+msgid ""
+"This page will try to cover some common issues you may encounter when using "
+"RKWard. See also <link href=\"https://rkward.kde.org/faq\">the online FAQ</"
+"link>."
+msgstr ""
+"Αυτή η σελίδα επιχειρεί να καλύψει ορισμένα συνηθισμένα προβλήματα που "
+"μπορεί να αντιμετωπίσετε κατά τη χρήση του RKWard. Δείτε επίσης τις <link "
+"href=\"https://rkward.kde.org/faq\">συχνές ερωτήσεις στο διαδίκτυο</link>."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:12
+#, kde-format
+msgid "The \"Analysis\" menu is missing, or shows up as \"(no label)\""
+msgstr "Το μενού «Ανάλυση» λείπει ή εμφανίζεται ως «(χωρίς ετικέτα)»"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:12
+#, kde-format
+msgid "Missing menu items"
+msgstr "Λείπουν στοιχεία μενού"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="The \"Analysis\" menu is missing, or shows up as \"(no label)\"">
+#: rkward/pages/rkward_trouble_shooting.rkh:12
+#, kde-format
+msgid ""
+"This problem will often occur, when moving an RKWard installation to a "
+"different path, esp. on Windows and Mac. You may have to visit Settings-"
+">Configure RKWard->Plugins and re-add the relevant \".pluginmap\"-files. "
+"Starting with version 0.6.3, RKWard should detect a changed installation "
+"path, and adjust paths, automatically."
+msgstr ""
+"Αυτό το πρόβλημα παρουσιάζεται συχνά όταν μετακινείτε μια εγκατάσταση του "
+"RKWard σε διαφορετική διαδρομή, ιδίως σε Windows και Mac. Ίσως χρειαστεί να "
+"επιλέξετε Ρυθμίσεις->Διαμόρφωση RKWard->Πρόσθετα και να προσθέσετε ξανά τα "
+"αντίστοιχα αρχεία «.pluginmap». Από την έκδοση 0.6.3 και μετά, το RKWard "
+"κανονικά εντοπίζει την αλλαγή της διαδρομής εγκατάστασης και προσαρμόζει "
+"αυτόματα τις διαδρομές."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:17
+#, kde-format
+msgid "The R backend crashed or failed to start"
+msgstr "Το σύστημα υποστήριξης της R κατέρρευσε ή δεν ξεκίνησε"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:17
+#, kde-format
+msgid "Crashed backend"
+msgstr "Κατάρρευση του συστήματος υποστήριξης"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="The R backend crashed or failed to start">
+#: rkward/pages/rkward_trouble_shooting.rkh:17
+#, kde-format
+msgid ""
+"At times the R backend will fail to start due to a configuration or "
+"installation problem. Common causes are changed paths, or an update to R. "
+"Usually, in these cases, the setup dialog is shown when starting RKWard, and "
+"this allows to select a different installation of R. (Note: You will be "
+"offered a selection of installations found a common paths, but you can also "
+"specify a non-detected installation, manually.)"
+msgstr ""
+"Μερικές φορές το σύστημα υποστήριξης της R δεν ξεκινά λόγω προβλήματος "
+"ρυθμίσεων ή εγκατάστασης. Συνηθισμένες αιτίες είναι οι αλλαγές διαδρομών ή "
+"μια ενημέρωση της R. Σε αυτές τις περιπτώσεις συνήθως εμφανίζεται κατά την "
+"εκκίνηση του RKWard ο διάλογος ρύθμισης, όπου μπορείτε να επιλέξετε "
+"διαφορετική εγκατάσταση της R. (Σημείωση: Θα σας προταθούν οι εγκαταστάσεις "
+"που βρέθηκαν σε συνηθισμένες διαδρομές, αλλά μπορείτε να καθορίσετε και "
+"χειροκίνητα μια εγκατάσταση που δεν εντοπίστηκε.)"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="The R backend crashed or failed to start">
+#: rkward/pages/rkward_trouble_shooting.rkh:17
+#, kde-format
+msgid ""
+"In many cases, it will \"just work\" to select a version of R other than "
+"what has been used at compile time. Should you run into trouble, it is "
+"advised to use the same, or a similar version of R to what was available "
+"during compilation, however."
+msgstr ""
+"Σε πολλές περιπτώσεις, αν επιλέξετε διαφορετική έκδοση της R από εκείνη που "
+"χρησιμοποιήθηκε κατά τη μεταγλώττιση, όλα θα λειτουργήσουν χωρίς άλλη "
+"παρέμβαση. Αν όμως αντιμετωπίσετε δυσκολίες, συνιστάται να χρησιμοποιήσετε "
+"την ίδια ή παρόμοια έκδοση της R με εκείνη που ήταν διαθέσιμη κατά τη "
+"μεταγλώττιση."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="The R backend crashed or failed to start">
+#: rkward/pages/rkward_trouble_shooting.rkh:17
+#, kde-format
+msgid ""
+"You can manually change the R backend at any time, using Settings->Check "
+"installation. Be sure to save your data, before changing the backend! You "
+"can also use the command-line option --r-executable in order to start a "
+"session using a specific installation of R."
+msgstr ""
+"Μπορείτε να αλλάξετε χειροκίνητα το σύστημα υποστήριξης της R ανά πάσα "
+"στιγμή επιλέγοντας Ρυθμίσεις->Έλεγχος εγκατάστασης. Φροντίστε να "
+"αποθηκεύσετε τα δεδομένα σας πριν από την αλλαγή! Μπορείτε επίσης να "
+"χρησιμοποιήσετε την επιλογή γραμμής εντολών --r-executable για να ξεκινήσετε "
+"μια συνεδρία με συγκεκριμένη εγκατάσταση της R."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:28
+#, kde-format
+msgid "Why shouldn't I use R bundled inside the RKWard AppImage"
+msgstr ""
+"Γιατί να μη χρησιμοποιήσω την R που περιλαμβάνεται στο AppImage του RKWard"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:28
+#, kde-format
+msgid "AppImage"
+msgstr "AppImage"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="Why shouldn't I use R bundled inside the RKWard AppImage">
+#: rkward/pages/rkward_trouble_shooting.rkh:28
+#, kde-format
+msgid ""
+"The AppImage includes an installation of R for convenience, but this "
+"installation is not, and cannot technically be made fully functional. "
+"Importantly, you will not generally be able to install R packages (other "
+"than ones implemented purely in R). Also, you may run into conflicts between "
+"the R installation inside the AppImage, and R packages that are installed "
+"system-wide. This may cause subtle and surprising bugs."
+msgstr ""
+"Για ευκολία, το AppImage περιλαμβάνει εγκατάσταση της R, η οποία όμως για "
+"τεχνικούς λόγους δεν μπορεί να είναι πλήρως λειτουργική. Το σημαντικότερο "
+"είναι ότι γενικά δεν θα μπορείτε να εγκαταστήσετε πακέτα της R (εκτός από "
+"όσα έχουν υλοποιηθεί αποκλειστικά σε R). Επίσης, ενδέχεται να υπάρξουν "
+"συγκρούσεις μεταξύ της εγκατάστασης της R μέσα στο AppImage και πακέτων της "
+"R εγκατεστημένων σε όλο το σύστημα. Αυτό μπορεί να προκαλέσει απροσδόκητα "
+"σφάλματα που εντοπίζονται δύσκολα."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:33
+#, kde-format
+msgid ""
+"Sometimes I enter a command short after the start of RKWard but it is not "
+"processed. What's wrong?"
+msgstr ""
+"Μερικές φορές εισάγω μια εντολή λίγο μετά την εκκίνηση του RKWard, αλλά δεν "
+"γίνεται επεξεργασία της. Τι συμβαίνει;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:33
+#, kde-format
+msgid "Commands not processing"
+msgstr "Οι εντολές δεν εκτελούνται"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="Sometimes I enter a command short after the start of RKWard but it is not processed. What's wrong?">
+#: rkward/pages/rkward_trouble_shooting.rkh:33
+#, kde-format
+msgid ""
+"This happens because RKWard starts first and subsequent R is started in the "
+"background. Depending on the speed of your machine it can take some time to "
+"start R. In any case you can check the state of R within RKWard. Just look "
+"at the little box on the right bottom corner of RKWard. If it is green you "
+"can go ahead."
+msgstr ""
+"Αυτό συμβαίνει επειδή πρώτα ξεκινά το RKWard και στη συνέχεια ξεκινά η R στο "
+"παρασκήνιο. Ανάλογα με την ταχύτητα του υπολογιστή σας, η εκκίνηση της R "
+"μπορεί να πάρει λίγο χρόνο. Σε κάθε περίπτωση μπορείτε να ελέγξετε την "
+"κατάσταση της R μέσα από το RKWard. Κοιτάξτε το μικρό πλαίσιο στην κάτω "
+"δεξιά γωνία του RKWard. Αν είναι πράσινο, μπορείτε να προχωρήσετε."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="Sometimes I enter a command short after the start of RKWard but it is not processed. What's wrong?">
+#: rkward/pages/rkward_trouble_shooting.rkh:33
+#, kde-format
+msgid ""
+"You can start submitting commands while the backend has not yet started, or "
+"while another lengthy calculation is still taking place. In this case your "
+"commands will be placed into a queue, first, and executed as soon as the "
+"backend becomes available, again."
+msgstr ""
+"Μπορείτε να αρχίσετε να υποβάλλετε εντολές πριν ακόμη ξεκινήσει το σύστημα "
+"υποστήριξης ή ενώ εκτελείται άλλος χρονοβόρος υπολογισμός. Σε αυτή την "
+"περίπτωση οι εντολές σας θα μπουν πρώτα σε ουρά και θα εκτελεστούν μόλις το "
+"σύστημα υποστήριξης γίνει ξανά διαθέσιμο."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:38
+#, kde-format
+msgid ""
+"RKWard says it needs a package. Was the installation of RKWard not complete?"
+msgstr ""
+"Το RKWard αναφέρει ότι χρειάζεται ένα πακέτο. Μήπως δεν ολοκληρώθηκε η "
+"εγκατάσταση του RKWard;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:38
+#, kde-format
+msgid "Missing packages"
+msgstr "Πακέτα που λείπουν"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard says it needs a package. Was the installation of RKWard not complete?">
+#: rkward/pages/rkward_trouble_shooting.rkh:38
+#, kde-format
+msgid ""
+"RKWard has basically all the functionality, which comes with the standard "
+"packages of R. But RKWard is at the same time rather extensible. Many "
+"developers made use of this and thus some of the procedures in RKWard depend "
+"on \"external\" packages (obtained from <link href=\"http://cran.r-project."
+"org/\">The Comprehensive R Archive Network (CRAN)</link>) to perform a task."
+msgstr ""
+"Το RKWard διαθέτει ουσιαστικά όλες τις λειτουργίες των τυπικών πακέτων της "
+"R. Παράλληλα όμως προσφέρει μεγάλες δυνατότητες επέκτασης. Πολλοί "
+"προγραμματιστές τις αξιοποίησαν, με αποτέλεσμα ορισμένες διαδικασίες του "
+"RKWard να χρειάζονται «εξωτερικά» πακέτα (που διατίθενται από το <link href="
+"\"http://cran.r-project.org/\">Comprehensive R Archive Network (CRAN)</"
+"link>) για την εκτέλεση μιας εργασίας."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard says it needs a package. Was the installation of RKWard not complete?">
+#: rkward/pages/rkward_trouble_shooting.rkh:38
+#, kde-format
+msgid ""
+"Here is an example. All tests related to <link href=\"rkward://rhelp/moments"
+"\">skewness</link> and <link href=\"rkward://rhelp/moments\">kurtosis</link> "
+"(which you would certainly expect to be shipped as a base package of R) are "
+"performed from an external package. If you read this the first time or "
+"restarted RKWard after you installed it and try to follow the link you will "
+"be out of luck. First you need to run a test from Analysis->Moment to "
+"achieve this."
+msgstr ""
+"Για παράδειγμα, όλοι οι έλεγχοι που αφορούν την <link href=\"rkward://rhelp/"
+"moments\">ασυμμετρία</link> και την <link href=\"rkward://rhelp/moments"
+"\">κύρτωση</link> (που εύλογα θα περιμένατε να περιλαμβάνονται σε βασικό "
+"πακέτο της R) εκτελούνται από εξωτερικό πακέτο. Αν διαβάζετε το κείμενο για "
+"πρώτη φορά ή επανεκκινήσατε το RKWard μετά την εγκατάστασή του και "
+"δοκιμάσετε να ακολουθήσετε τον σύνδεσμο, δεν θα τα καταφέρετε. Για να "
+"λειτουργήσει, πρέπει πρώτα να εκτελέσετε έναν έλεγχο από το μενού Ανάλυση-"
+">Ροπή."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard says it needs a package. Was the installation of RKWard not complete?">
+#: rkward/pages/rkward_trouble_shooting.rkh:38
+#, kde-format
+msgid ""
+"Typically, you would call them from R via <link href=\"rkward://rhelp/update."
+"packages\">update.packages</link> and <link href=\"rkward://rhelp/library"
+"\">library</link> to achieve this. But RKWard simplifies this for you. "
+"You'll be guided through the install procedure for the required package. "
+"Please note you need root privileges in certain situations."
+msgstr ""
+"Κανονικά θα χρησιμοποιούσατε τις <link href=\"rkward://rhelp/update.packages"
+"\">update.packages</link> και <link href=\"rkward://rhelp/library\">library</"
+"link> μέσα από την R για τον σκοπό αυτό. Το RKWard όμως απλοποιεί τη "
+"διαδικασία και σας καθοδηγεί στην εγκατάσταση του απαραίτητου πακέτου. Σε "
+"ορισμένες περιπτώσεις θα χρειαστείτε δικαιώματα root."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:45
+#, kde-format
+msgid ""
+"RKWard claims to take care of seamless integration with an office-suite. Why "
+"is there no native option to save it as an office file?"
+msgstr ""
+"Το RKWard υπόσχεται απρόσκοπτη συνεργασία με σουίτες γραφείου. Γιατί δεν "
+"υπάρχει ενσωματωμένη επιλογή αποθήκευσης σε αρχείο εφαρμογής γραφείου;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:45
+#, kde-format
+msgid "RKWard integration with an office-suite"
+msgstr "Ενσωμάτωση του RKWard σε σουίτα γραφείου"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard claims to take care of seamless integration with an office-suite. Why is there no native option to save it as an office file?">
+#: rkward/pages/rkward_trouble_shooting.rkh:45
+#, kde-format
+msgid ""
+"We agree that RKWard is still very lacking when it comes to office "
+"integration, and \"seamless\" integration is still far away. Refer to <link "
+"href=\"rkward://page/rkward_output\"/> for information on how to accomplish "
+"the most important things right now. In the meantime, it is possible to "
+"carry out analyses in RMarkdown documents. These can be saved as PDF, TeX "
+"document or Office document, among others. Current RKWard versions support "
+"this in principle in the export menu."
+msgstr ""
+"Συμφωνούμε ότι η συνεργασία του RKWard με εφαρμογές γραφείου έχει ακόμη "
+"πολλές ελλείψεις και απέχει πολύ από το να είναι «απρόσκοπτη». Δείτε <link "
+"href=\"rkward://page/rkward_output\"/> για το πώς μπορείτε να κάνετε τις "
+"σημαντικότερες εργασίες σήμερα. Στο μεταξύ, υπάρχει η δυνατότητα εκτέλεσης "
+"αναλύσεων σε έγγραφα RMarkdown. Αυτά μπορούν να αποθηκευτούν, μεταξύ άλλων, "
+"ως PDF, έγγραφα TeX ή έγγραφα Office. Οι τρέχουσες εκδόσεις του RKWard "
+"υποστηρίζουν καταρχήν αυτή τη δυνατότητα στο μενού εξαγωγής."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:48
+#, kde-format
+msgid "People tend to ask me what RKWard means. What should I answer?"
+msgstr "Με ρωτούν συχνά τι σημαίνει RKWard. Τι να απαντήσω;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:48
+#, kde-format
+msgid "What does \"RKWard\" mean?"
+msgstr "Τι σημαίνει «RKWard»;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="People tend to ask me what RKWard means. What should I answer?">
+#: rkward/pages/rkward_trouble_shooting.rkh:48
+#, kde-format
+msgid ""
+"Yes, it's a very odd name. ;) However, R comes obviously from the <link href="
+"\"http://www.r-project.org/\">R-language</link>, which is the statistical "
+"basis of RKWard. K is derived from <link href=\"http://kde.org/\">KDE</"
+"link>, which delivered the basic GUI technologies for RKWard. And <link href="
+"\"http://en.wikipedia.org/wiki/Ward\">Ward</link>? That's another story."
+msgstr ""
+"Ναι, είναι πολύ παράξενο όνομα. ;) Το R προέρχεται φυσικά από τη <link href="
+"\"http://www.r-project.org/\">γλώσσα R</link>, στην οποία βασίζονται οι "
+"στατιστικές λειτουργίες του RKWard. Το K προέρχεται από το <link href="
+"\"http://kde.org/\">KDE</link>, που παρείχε τις βασικές τεχνολογίες του "
+"γραφικού περιβάλλοντος του RKWard. Και το <link href=\"http://en.wikipedia."
+"org/wiki/Ward\">Ward</link>; Αυτό είναι άλλη ιστορία."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:51
+#, kde-format
+msgid "RKWard is running since ages. Has it hung up?"
+msgstr "Το RKWard εκτελείται εδώ και αιώνες. Μήπως κόλλησε;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:51
+#, kde-format
+msgid "RKWard seems to hang"
+msgstr "Το RKWard φαίνεται να μην αποκρίνεται"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard is running since ages. Has it hung up?">
+#: rkward/pages/rkward_trouble_shooting.rkh:51
+#, kde-format
+msgid ""
+"This depends. Some test and plots just need some time if you have huge "
+"amounts of data or sophisticated calculations. Therefore patience is "
+"sometimes needed. In any case you can check the state of R within RKWard. "
+"Just look at the little box on the right bottom corner of RKWard. Red means "
+"there is still something to calculate or plot. If it turns green, R is done "
+"calculating."
+msgstr ""
+"Εξαρτάται. Ορισμένοι έλεγχοι και γραφήματα απλώς χρειάζονται χρόνο όταν "
+"έχετε τεράστιο όγκο δεδομένων ή πολύπλοκους υπολογισμούς. Μερικές φορές "
+"λοιπόν χρειάζεται υπομονή. Σε κάθε περίπτωση μπορείτε να ελέγξετε την "
+"κατάσταση της R μέσα από το RKWard. Κοιτάξτε το μικρό πλαίσιο στην κάτω "
+"δεξιά γωνία του RKWard. Το κόκκινο σημαίνει ότι εκκρεμεί ακόμη κάποιος "
+"υπολογισμός ή η σχεδίαση κάποιου γραφήματος. Όταν γίνει πράσινο, η R έχει "
+"ολοκληρώσει τους υπολογισμούς."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard is running since ages. Has it hung up?">
+#: rkward/pages/rkward_trouble_shooting.rkh:51
+#, kde-format
+msgid ""
+"But some statistical test are rather memory and stack hungry and can make "
+"the entire system unresponsive, if there is a lot of swapping. This is not a "
+"bug in RKWard or R, just the calculation taking your system to its limits. "
+"An example of very memory hungry tests are the <link href=\"rkward://rhelp/"
+"wilcox.test\">Wilcoxon Rank Sum and Signed Rank Tests</link>."
+msgstr ""
+"Ορισμένοι στατιστικοί έλεγχοι όμως απαιτούν πολλή μνήμη και μεγάλο χώρο στη "
+"στοίβα. Αν γίνεται εκτεταμένη χρήση του χώρου εναλλαγής, μπορεί να πάψει να "
+"αποκρίνεται ολόκληρο το σύστημα. Πρόκειται για υπολογισμό που φτάνει το "
+"σύστημά σας στα όριά του και όχι για σφάλμα του RKWard ή της R. Παράδειγμα "
+"ελέγχων με πολύ μεγάλες απαιτήσεις μνήμης είναι οι <link href=\"rkward://"
+"rhelp/wilcox.test\">έλεγχοι αθροίσματος τάξεων και προσημασμένων τάξεων του "
+"Wilcoxon</link>."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="RKWard is running since ages. Has it hung up?">
+#: rkward/pages/rkward_trouble_shooting.rkh:51
+#, kde-format
+msgid ""
+"Therefore, it is important you know the test. Moreover, it's very important "
+"to save the workspace and other sections you worked on before you do such "
+"operations. There is currently no recovery functionality within RKWard in "
+"case of a crash! You can find build-in tests from R to address this memory "
+"issue (see: <link href=\"rkward://rhelp/mem.limits\"/>, and <link href="
+"\"rkward://rhelp/memory.limit\"/>)."
+msgstr ""
+"Είναι επομένως σημαντικό να γνωρίζετε τον έλεγχο που χρησιμοποιείτε. Είναι "
+"επίσης πολύ σημαντικό να αποθηκεύετε τον χώρο εργασίας και οτιδήποτε άλλο "
+"έχετε επεξεργαστεί πριν από τέτοιες ενέργειες. Προς το παρόν το RKWard δεν "
+"διαθέτει λειτουργία ανάκτησης σε περίπτωση κατάρρευσης! Για την αντιμετώπιση "
+"του προβλήματος μνήμης υπάρχουν ενσωματωμένοι έλεγχοι της R (δείτε <link "
+"href=\"rkward://rhelp/mem.limits\"/> και <link href=\"rkward://rhelp/memory."
+"limit\"/>)."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:58
+#, kde-format
+msgid "I think I did something wrong? Where is 'Undo' and 'Redo'?"
+msgstr ""
+"Νομίζω ότι έκανα κάποιο λάθος. Πού είναι η «Αναίρεση» και η «Επανάληψη»;"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section shorttitle="...">
+#: rkward/pages/rkward_trouble_shooting.rkh:58
+#, kde-format
+msgid "Undo/Redo"
+msgstr "Αναίρεση/Επανάληψη"
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="I think I did something wrong? Where is 'Undo' and 'Redo'?">
+#: rkward/pages/rkward_trouble_shooting.rkh:58
+#, kde-format
+msgid ""
+"Right now RKWard doesn't have \"undo\" or \"redo\" functionality in all "
+"places. For example there is such functionality for the script editor, but "
+"there is no undo or redo for finished plots or tests. Therefore it's "
+"important that you know what you do before you start. It's recommended to "
+"use copies of original data and to give everything a meaningful name."
+msgstr ""
+"Προς το παρόν, το RKWard δεν διαθέτει «αναίρεση» ή «επανάληψη» παντού. Για "
+"παράδειγμα, αυτές οι λειτουργίες υπάρχουν στον επεξεργαστή σεναρίων, αλλά "
+"δεν μπορείτε να αναιρέσετε ή να επαναλάβετε με αυτόν τον τρόπο ολοκληρωμένα "
+"γραφήματα ή ελέγχους. Είναι λοιπόν σημαντικό να γνωρίζετε τι κάνετε πριν "
+"ξεκινήσετε. Συνιστάται να χρησιμοποιείτε αντίγραφα των αρχικών δεδομένων και "
+"να δίνετε σε όλα περιγραφικά ονόματα."
+
+#. i18n: ectx: (Trouble Shooting / FAQ) <section title="I think I did something wrong? Where is 'Undo' and 'Redo'?">
+#: rkward/pages/rkward_trouble_shooting.rkh:58
+#, kde-format
+msgid ""
+"However, RKWard tries to give you as much information as possible about "
+"things you have done. For tests and plots that you run from the menu, the "
+"<link href=\"rkward://page/rkward_output\"/> will contain a \"run again\" "
+"link below the output. You can use this to re-do this action with identical "
+"or slightly modified settings. Also, tests and plots try to show the most "
+"relevant settings in combination with the creation date. Moreover you can "
+"check and copy any code generated for your documentation purposes."
+msgstr ""
+"Ωστόσο, το RKWard προσπαθεί να σας δίνει όσο το δυνατόν περισσότερες "
+"πληροφορίες για όσα έχετε κάνει. Για ελέγχους και γραφήματα που εκτελείτε "
+"από το μενού, στο <link href=\"rkward://page/rkward_output\"/> θα βρείτε "
+"έναν σύνδεσμο «Εκτέλεση ξανά» κάτω από τα αποτελέσματα. Με αυτόν μπορείτε να "
+"επαναλάβετε την ενέργεια με τις ίδιες ή ελαφρώς τροποποιημένες ρυθμίσεις. "
+"Επίσης, στους ελέγχους και τα γραφήματα γίνεται προσπάθεια να εμφανίζονται "
+"οι σημαντικότερες ρυθμίσεις μαζί με την ημερομηνία δημιουργίας. Επιπλέον, "
+"μπορείτε να ελέγξετε και να αντιγράψετε οποιονδήποτε κώδικα δημιουργήθηκε "
+"για να τεκμηριώσετε την εργασία σας."
+
+#. i18n: ectx: (Welcome to RKWard) <title>
+#: rkward/pages/rkward_welcome.rkh:8
+#, kde-format
+msgid "Welcome to RKWard"
+msgstr "Καλώς ήρθατε στο RKWard"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:10
+#, kde-format
+msgid "My recent script files"
+msgstr "Πρόσφατα αρχεία σεναρίων"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:12
+#, kde-format
+msgid "My recent workspaces"
+msgstr "Πρόσφατοι χώροι εργασίας"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:14
+#, kde-format
+msgid "My recent output files"
+msgstr "Πρόσφατα αρχεία αποτελεσμάτων"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:16
+#, kde-format
+msgid "Import or enter data"
+msgstr "Εισαγωγή ή πληκτρολόγηση δεδομένων"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Import or enter data">
+#: rkward/pages/rkward_welcome.rkh:16
+#, kde-format
+msgid "<link href=\"rkward://actions/new_data_frame\">Enter new data</link>"
+msgstr ""
+"<link href=\"rkward://actions/new_data_frame\">Καταχώριση νέων δεδομένων</"
+"link>"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Import or enter data">
+#: rkward/pages/rkward_welcome.rkh:16
+#, kde-format
+msgid "<link href=\"rkward://actions/import_assistant\">Import data</link>"
+msgstr ""
+"<link href=\"rkward://actions/import_assistant\">Εισαγωγή δεδομένων</link>"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:23
+#, kde-format
+msgid "Useful settings"
+msgstr "Χρήσιμες ρυθμίσεις"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Useful settings">
+#: rkward/pages/rkward_welcome.rkh:23
+#, kde-format
+msgid ""
+"<link href=\"rkward://actions/rpackage_install\">Install R and RKWard "
+"packages</link>"
+msgstr ""
+"<link href=\"rkward://actions/rpackage_install\">Εγκατάσταση πακέτων της R "
+"και του RKWard</link>"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Useful settings">
+#: rkward/pages/rkward_welcome.rkh:23
+#, kde-format
+msgid ""
+"&lrm;<link href=\"rkward://settings/addons\">Further add-on related settings "
+"(e.g., git/project integration)</link>&lrm;"
+msgstr ""
+"&lrm;<link href=\"rkward://settings/addons\">Πρόσθετες ρυθμίσεις για τα "
+"πρόσθετα (π.χ. ενσωμάτωση Git και έργων)</link>&lrm;"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Useful settings">
+#: rkward/pages/rkward_welcome.rkh:23
+#, kde-format
+msgid ""
+"&lrm;<link href=\"rkward://settings/general\">Startup options</link> "
+"(including this page)&lrm;"
+msgstr ""
+"&lrm;<link href=\"rkward://settings/general\">Επιλογές εκκίνησης</link> "
+"(συμπεριλαμβανομένης αυτής της σελίδας)&lrm;"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="...">
+#: rkward/pages/rkward_welcome.rkh:31
+#, kde-format
+msgid "Documentation starting points"
+msgstr "Από πού να ξεκινήσετε με την τεκμηρίωση"
+
+#. i18n: ectx: (Welcome to RKWard) <section title="Documentation starting points">
+#: rkward/pages/rkward_welcome.rkh:31
+#, kde-format
+msgid ""
+"External links: <link href=\"https://rkward.kde.org/\">project homepage</"
+"link>"
+msgstr ""
+"Εξωτερικοί σύνδεσμοι: <link href=\"https://rkward.kde.org/\">αρχική σελίδα "
+"του έργου</link>"
+
+#. i18n: ectx: (Workspace Browser) <title>
+#: rkward/pages/rkward_workspace_browser.rkh:8
+#, kde-format
+msgid "Workspace Browser"
+msgstr "Περιηγητής χώρου εργασίας"
+
+#. i18n: ectx: (Workspace Browser) <summary>
+#: rkward/pages/rkward_workspace_browser.rkh:10
+#, kde-format
+msgid ""
+"The workspace browser allows to view and manipulate R objects. This includes "
+"both your own objects (data, functions), and so-called \"package environments"
+"\". As a rough analogy, this is similar to a regular file-system browser, "
+"except you browse R objects in your workspace, instead of files on your "
+"computer."
+msgstr ""
+"Ο περιηγητής χώρου εργασίας σάς επιτρέπει να προβάλλετε και να χειρίζεστε "
+"αντικείμενα της R. Σε αυτά περιλαμβάνονται τόσο τα δικά σας αντικείμενα "
+"(δεδομένα, συναρτήσεις) όσο και τα λεγόμενα «περιβάλλοντα πακέτων». Μοιάζει "
+"με έναν συνηθισμένο περιηγητή συστήματος αρχείων, με τη διαφορά ότι "
+"περιηγείστε στα αντικείμενα της R στον χώρο εργασίας σας αντί στα αρχεία του "
+"υπολογιστή σας."
+
+#. i18n: ectx: (Workspace Browser) <summary>
+#: rkward/pages/rkward_workspace_browser.rkh:10
+#, kde-format
+msgid ""
+"The workspace browser can be invoked using Windows->Activate->Show / Hide "
+"Workspace Browser (default shortcut is Alt+1), or by clicking on the "
+"\"Workspace\" icon, which is located on the top of the left window border, "
+"by default."
+msgstr ""
+"Για να ανοίξετε τον περιηγητή χώρου εργασίας, επιλέξτε Παράθυρα-"
+">Ενεργοποίηση->Εμφάνιση / Απόκρυψη περιηγητή χώρου εργασίας (προεπιλεγμένη "
+"συντόμευση Alt+1) ή πατήστε το εικονίδιο «Χώρος εργασίας» που βρίσκεται από "
+"προεπιλογή στο πάνω μέρος του αριστερού περιγράμματος του παραθύρου."
+
+#. i18n: ectx: (Workspace Browser) <section title="...">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid "What is shown"
+msgstr "Τι εμφανίζεται"
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"Literally hundreds or even thousands of objects are present in a typical R "
+"session. This can be overwhelming at first, therefore the workspace browser "
+"offers to show only a certain subset of objects. The options here are \"Show "
+"Hidden Objects\", \"All vs. Non-Functions vs. Functions\", and \"Show All "
+"Environments\" (available at the top of the browser window, or choosing "
+"\"Show Objects\" from the context menu)."
+msgstr ""
+"Μια τυπική συνεδρία της R περιέχει κυριολεκτικά εκατοντάδες ή και χιλιάδες "
+"αντικείμενα. Επειδή στην αρχή ο όγκος αυτός μπορεί να σας δυσκολέψει, ο "
+"περιηγητής χώρου εργασίας σάς επιτρέπει να εμφανίζετε μόνο ένα υποσύνολο των "
+"αντικειμένων. Οι επιλογές είναι «Εμφάνιση κρυφών αντικειμένων», «Όλα / Εκτός "
+"συναρτήσεων / Συναρτήσεις» και «Προβολή όλων των περιβαλλόντων» (στο πάνω "
+"μέρος του παραθύρου του περιηγητή ή μέσω της «Εμφάνισης αντικειμένων» από το "
+"μενού περιβάλλοντος)."
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"The first should be obvious. It controls whether objects whose name start "
+"with a dot ('.') are shown or not. Those are often used for internal "
+"objects, which are not meant for direct use, so it's generally safe to hide "
+"them from view."
+msgstr ""
+"Η πρώτη επιλογή είναι μάλλον αυτονόητη. Καθορίζει αν θα εμφανίζονται "
+"αντικείμενα των οποίων το όνομα αρχίζει με τελεία («.»). Συχνά πρόκειται για "
+"εσωτερικά αντικείμενα που δεν προορίζονται για άμεση χρήση, οπότε γενικά "
+"μπορείτε να τα αποκρύψετε με ασφάλεια."
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"The second allows to select by the type of object. \"All\" does not filter, "
+"while \"Functions\" shows only functions, and \"Non-Functions\" shows all "
+"other objects (typically data)."
+msgstr ""
+"Η δεύτερη επιτρέπει την επιλογή με βάση τον τύπο αντικειμένου. Με το «Όλα» "
+"δεν εφαρμόζεται φίλτρο, με το «Συναρτήσεις» εμφανίζονται μόνο συναρτήσεις "
+"και με το «Εκτός συναρτήσεων» όλα τα υπόλοιπα αντικείμενα (συνήθως δεδομένα)."
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"The \"Show All Environments\" option controls, whether package environments "
+"and their objects are shown. Roughly speaking, if you turn off this option, "
+"only your \"own\" objects are shown, while with the option turned on, all "
+"pre-defined objects are also shown. More technically speaking, when the "
+"option is turned off, only the .GlobalEnv (see <link href=\"rkward://rhelp/"
+"globalenv\"/>) is shown, which is the environment, in which you create and "
+"edit your data."
+msgstr ""
+"Η επιλογή «Προβολή όλων των περιβαλλόντων» καθορίζει αν θα εμφανίζονται τα "
+"περιβάλλοντα πακέτων και τα αντικείμενά τους. Με απλά λόγια, όταν την "
+"απενεργοποιείτε εμφανίζονται μόνο τα «δικά σας» αντικείμενα, ενώ όταν την "
+"ενεργοποιείτε εμφανίζονται και όλα τα προκαθορισμένα αντικείμενα. "
+"Ακριβέστερα, όταν η επιλογή είναι ανενεργή εμφανίζεται μόνο το .GlobalEnv "
+"(δείτε <link href=\"rkward://rhelp/globalenv\"/>), δηλαδή το περιβάλλον στο "
+"οποίο δημιουργείτε και επεξεργάζεστε τα δεδομένα σας."
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"Note that objects are organized in a hierarchy, i.e. some types of objects "
+"contain further \"child\" objects. This is indicated by a \"+\" symbol to "
+"the left of the object name. Clicking on this will expand the view to show "
+"all the children of the object."
+msgstr ""
+"Τα αντικείμενα οργανώνονται ιεραρχικά, δηλαδή ορισμένοι τύποι αντικειμένων "
+"περιέχουν άλλα «θυγατρικά» αντικείμενα. Αυτό υποδεικνύεται με το σύμβολο «+» "
+"στα αριστερά του ονόματος του αντικειμένου. Πατήστε το για να αναπτύξετε την "
+"προβολή και να δείτε όλα τα θυγατρικά αντικείμενα."
+
+#. i18n: ectx: (Workspace Browser) <section title="What is shown">
+#: rkward/pages/rkward_workspace_browser.rkh:16
+#, kde-format
+msgid ""
+"Hovering the mouse pointer over an object will show a short summary of the "
+"objects' basic properties."
+msgstr ""
+"Αν αφήσετε τον δείκτη του ποντικιού πάνω από ένα αντικείμενο, θα εμφανιστεί "
+"μια σύντομη σύνοψη των βασικών ιδιοτήτων του."
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid ""
+"Several actions are available from the context menu (by right-clicking on "
+"one of the objects), however some of these actions are only available for "
+"some types of objects. The most important actions for objects in package "
+"environments:"
+msgstr ""
+"Το μενού περιβάλλοντος (με δεξί κλικ σε ένα από τα αντικείμενα) προσφέρει "
+"διάφορες ενέργειες, ορισμένες όμως είναι διαθέσιμες μόνο για συγκεκριμένους "
+"τύπους αντικειμένων. Οι σημαντικότερες ενέργειες για αντικείμενα σε "
+"περιβάλλοντα πακέτων είναι οι εξής:"
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid ""
+"<b>Search Help</b>: This will try to locate and show a relevant R help page "
+"on the object."
+msgstr ""
+"<b>Αναζήτηση βοήθειας</b>: Γίνεται προσπάθεια εντοπισμού και εμφάνισης "
+"σχετικής σελίδας βοήθειας της R για το αντικείμενο."
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid ""
+"<b>View</b>: Open a window with detailed information about the object. This "
+"will, among others, use the R commands <link href=\"rkward://rhelp/print"
+"\">print</link> and <link href=\"rkward://rhelp/summary\">summary</link> to "
+"show more information."
+msgstr ""
+"<b>Προβολή</b>: Ανοίγει παράθυρο με αναλυτικές πληροφορίες για το "
+"αντικείμενο. Για την εμφάνιση περισσότερων πληροφοριών χρησιμοποιούνται, "
+"μεταξύ άλλων, οι εντολές <link href=\"rkward://rhelp/print\">print</link> "
+"και <link href=\"rkward://rhelp/summary\">summary</link> της R."
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid ""
+"<b>Copy to new symbol / Copy to .GlobalEnv</b>: In order to manipulate "
+"objects, you need to copy them to the .GlobalEnv. For instance, you could "
+"copy an object from the environment \"package:datasets\" into the ."
+"GlobalEnv, and in a second step, edit it."
+msgstr ""
+"<b>Αντιγραφή σε καινούριο σύμβολο / Αντιγραφή στο .GlobalEnv</b>: Για να "
+"χειριστείτε αντικείμενα, πρέπει να τα αντιγράψετε στο .GlobalEnv. Για "
+"παράδειγμα, μπορείτε να αντιγράψετε ένα αντικείμενο από το περιβάλλον "
+"«package:datasets» στο .GlobalEnv και στη συνέχεια να το επεξεργαστείτε."
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid "Further actions available for objects in the .GlobalEnv:"
+msgstr "Πρόσθετες ενέργειες για αντικείμενα στο .GlobalEnv:"
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid ""
+"<b>Edit</b>: Open the object in a data editor. Currently editing is only "
+"supported for data.frames."
+msgstr ""
+"<b>Επεξεργασία</b>: Ανοίγει το αντικείμενο σε επεξεργαστή δεδομένων. Προς το "
+"παρόν υποστηρίζεται επεξεργασία μόνο για data.frames."
+
+#. i18n: ectx: (Workspace Browser) <section title="Available actions">
+#: rkward/pages/rkward_workspace_browser.rkh:30
+#, kde-format
+msgid "<b>Rename / Delete</b>: These should be obvious."
+msgstr "<b>Μετονομασία / Διαγραφή</b>: Οι ενέργειες αυτές είναι αυτονόητες."
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"Some default settings for the Workspace Browser can be configured using the "
+"context menu:"
+msgstr ""
+"Μπορείτε να διαμορφώσετε ορισμένες προεπιλογές του περιηγητή χώρου εργασίας "
+"από το μενού περιβάλλοντος:"
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"<b>Show hidden objects / show all environments</b>: See <link href="
+"\"#introduction\">above</link>. In contrast to the settings made directly in "
+"the workspace browser, these configure the <i>default</i> settings in the "
+"workspace browser (i.e. those that are effectively after restarting RKWard)."
+msgstr ""
+"<b>Εμφάνιση κρυφών αντικειμένων / Προβολή όλων των περιβαλλόντων</b>: Δείτε "
+"<link href=\"#introduction\">παραπάνω</link>. Σε αντίθεση με τις ρυθμίσεις "
+"που κάνετε απευθείας στον περιηγητή χώρου εργασίας, εδώ καθορίζετε τις "
+"<i>προεπιλεγμένες</i> ρυθμίσεις του (δηλαδή εκείνες που ισχύουν μετά την "
+"επανεκκίνηση του RKWard)."
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"<b>Show objects with children</b>: Controls whether objects with children "
+"(such as environments, lists) are shown, even if they do not correspond to "
+"the current filter."
+msgstr ""
+"<b>Εμφάνιση αντικειμένων με θυγατρικά αντικείμενα</b>: Καθορίζει αν θα "
+"εμφανίζονται τα αντικείμενα που έχουν θυγατρικά αντικείμενα (π.χ. "
+"περιβάλλοντα, λίστες) ακόμη και όταν δεν ταιριάζουν με το τρέχον φίλτρο."
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"<b>Show variables / functions</b>: Equivalent to the \"All vs. Non-Function "
+"vs. Functions\" control described <link href=\"#introduction\">above</link>."
+msgstr ""
+"<b>Εμφάνιση μεταβλητών / συναρτήσεων</b>: Ισοδυναμεί με την επιλογή «Όλα / "
+"Εκτός συναρτήσεων / Συναρτήσεις» που περιγράφεται <link href=\"#introduction"
+"\">παραπάνω</link>."
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"<b>Label field / Type field / Class field</b>: Which columns are shown for "
+"each object?"
+msgstr ""
+"<b>Πεδίο ετικέτας / Πεδίο τύπου / Πεδίο κλάσης</b>: Ποιες στήλες "
+"εμφανίζονται για κάθε αντικείμενο;"
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"One additional setting is available from <a href=\"rkward://settings/browser"
+"\">Settings->Configure RKWard->Workspace</a>:"
+msgstr ""
+"Μία ακόμη ρύθμιση είναι διαθέσιμη από το μενού <a href=\"rkward://settings/"
+"browser\">Ρυθμίσεις->Διαμόρφωση RKWard->Χώρος εργασίας</a>:"
+
+#. i18n: ectx: (Workspace Browser) <section title="Configurable Settings">
+#: rkward/pages/rkward_workspace_browser.rkh:47
+#, kde-format
+msgid ""
+"<b>Never fetch the structure of these packages</b>: Some (few) R packages "
+"contain <b>very</b> many small objects (tens of thousands). In the worst "
+"case, trying to fetch structure information on those (i.e. fetching the "
+"information to be shown in the workspace browser) can consume a lot of "
+"resources and make RKWard unresponsive. Package \"GO\" is one such package, "
+"and is \"blacklisted\" by default. If you note that loading a package takes "
+"exceedingly long, you may consider adding it to this list."
+msgstr ""
+"<b>Να μην ανακτάται ποτέ η δομή αυτών των πακέτων</b>: Λίγα πακέτα της R "
+"περιέχουν <b>πάρα</b> πολλά μικρά αντικείμενα (δεκάδες χιλιάδες). Στη "
+"χειρότερη περίπτωση, η προσπάθεια ανάκτησης πληροφοριών για τη δομή τους "
+"(δηλαδή των πληροφοριών που θα εμφανιστούν στον περιηγητή χώρου εργασίας) "
+"μπορεί να καταναλώσει πολλούς πόρους και το RKWard να πάψει να αποκρίνεται. "
+"Ένα τέτοιο πακέτο είναι το «GO», που περιλαμβάνεται από προεπιλογή στη "
+"«λίστα αποκλεισμού». Αν παρατηρήσετε ότι η φόρτωση κάποιου πακέτου διαρκεί "
+"υπερβολικά πολύ, μπορείτε να το προσθέσετε σε αυτή τη λίστα."
