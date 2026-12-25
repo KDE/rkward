@@ -1252,5 +1252,3 @@ void RKOutputWindowManager::windowDestroyed(QObject *window) {
 		file_watcher->removeFile(path);
 	}
 }
-
-#include "rkhtmlwindow.moc"
