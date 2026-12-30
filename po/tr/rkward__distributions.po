@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: rkward\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-12-29 22:53+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -4639,7 +4639,7 @@ msgid ""
 "upper quantile (inclusive of end points)."
 msgstr ""
 "İşlevin çizileceği en büyük değer. Dolayısıyla işlev, alt yüzdelik dilim ile "
-"üst yüzdelik dilim arasında (uç noktalar dahil) eşit aralıklı ‘n’ noktada "
+"üst yüzdelik dilim arasında (uç noktalar dâhil) eşit aralıklı “n” noktada "
 "değerlendirilecektir."
 
 #. i18n: ectx: (Loaded from Loaded from Plot Beta probabilities) <snippet> <setting> (refers to element labelled "Upper quantile")
@@ -4690,7 +4690,7 @@ msgid ""
 msgstr ""
 "İşlevin çizileceği en büyük değer. Bu ayrık bir dağılım olduğundan, işlev "
 "alt yüzdelik dilim ile üst yüzdelik dilim arasındaki tüm tam sayılarda (uç "
-"noktalar dahil) değerlendirilecektir."
+"noktalar dâhil) değerlendirilecektir."
 
 #. i18n: ectx: (Loaded from Loaded from Plot Beta probabilities) <snippet> <spinbox label="...">
 #. i18n: ectx: (Loaded from Plot Beta probabilities) <snippet> <spinbox label="...">
