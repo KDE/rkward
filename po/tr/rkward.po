@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: RKWard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2026-12-05 22:01+0300\n"
+"PO-Revision-Date: 2026-12-30 00:43+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Launchpad-Export-Date: 2014-09-29 04:56+0000\n"
 
 #, kde-format
@@ -121,7 +121,7 @@ msgid ""
 "Are you sure you want to overwrite them?"
 msgstr ""
 "“%1” ve “%2” adlı dosyalar hâlihazırda var ve her ikisinin de üzerine "
-"yazılacak. Üzerilerine yazmak istediğinizden emin misiniz?"
+"yazılacak. Üzerlerine yazmak istediğinizden emin misiniz?"
 
 #: rkward/agents/rksaveagent.cpp:56
 #, kde-format
@@ -309,7 +309,7 @@ msgstr "Sınıf"
 #, kde-format
 msgctxt "Note: 'namespace' is a technical term, should not be translated"
 msgid "Orphan Namespaces"
-msgstr "Kimsesiz Ad Alanları"
+msgstr "Yetim Ad Alanları"
 
 #: rkward/core/rkpseudoobjects.cpp:141
 #, kde-format
@@ -678,7 +678,7 @@ msgstr "İmlenen satırları (%1–%2) sil"
 #: rkward/dataeditor/twintable.cpp:311
 #, kde-format
 msgid "Delete this row (%1)"
-msgstr "Bu hücreyi (%1) sil"
+msgstr "Bu satırı (%1) sil"
 
 #: rkward/dataeditor/twintable.cpp:433
 #, kde-format
@@ -724,7 +724,7 @@ msgstr ""
 "<p><b>Hangi bilgileri, nasıl sağlamalıyım?</b></p>“Hata Bildir”e tıklamak "
 "sizi KDE hata izleme sistemine götürecektir. Giriş yaptıktan sonra bazı "
 "bilgiler rapor formuna önceden doldurulmuş olur. Lütfen, özellikle “Comment” "
-"alanında, belirtilen yerlerde eksik kısımları—İngilizce olarak—"
+"alanında, belirtilen yerlerde eksik kısımları —İngilizce olarak— "
 "doldurduğunuzdan emin olun.</p>"
 
 #: rkward/dialogs/rkerrordialog.cpp:57
@@ -1101,7 +1101,7 @@ msgstr "Yetkili Kullanıcı Ol"
 #, kde-format
 msgctxt "@action:button"
 msgid "Skip these packages"
-msgstr "Bu Paketlera Atla"
+msgstr "Bu Paketleri Atla"
 
 #: rkward/dialogs/rkloadlibsdialog.cpp:211
 #, kde-format
@@ -1256,7 +1256,7 @@ msgstr ""
 #: rkward/dialogs/rkloadlibsdialog.cpp:589
 #, kde-format
 msgid "Select all updates"
-msgstr "Tüm Güncellemeri Seç"
+msgstr "Tüm Güncellemeleri Seç"
 
 #: rkward/dialogs/rkloadlibsdialog.cpp:657
 #, kde-format
@@ -1948,7 +1948,7 @@ msgid ""
 "preview rendering), which is an optional but recommended feature."
 msgstr ""
 "İsteğe bağlı; ancak önerilen bir özellik olan .Rmd dosyalarının (ön izleme "
-"oluşturma dahil) sunulabilmesi için rmarkdown paketi gereklidir."
+"oluşturma dâhil) sunulabilmesi için rmarkdown paketi gereklidir."
 
 #: rkward/dialogs/rksetupwizard.cpp:429
 #, kde-format
@@ -4429,7 +4429,7 @@ msgstr ""
 "<p>Büyük olasılıkla bir yerlerdeki “rkward://” bağlantısına tıklayarak "
 "RKWard’ın dışından bir RKWard iletişim kutusu başlatmak üzeresiniz. Bu "
 "bağlantıyı dış bir web sitesinde bulmanız durumunda, R’nin bilgisayarınızda "
-"<b>kötü amaçlı yazılımların indirilmesi ve kurulması da dahil olmak üzere</"
+"<b>kötü amaçlı yazılımların indirilmesi ve kurulması da dâhil olmak üzere</"
 "b> rastgele komutlar çalıştırmak için kullanılabileceğini lütfen unutmayın. "
 "Takip ettiğiniz bağlantının kaynağına güvenmiyorsanız aşağıdaki “İptal”e "
 "basmalısınız.</p><p>“Sürdür”e tıklatmanız durumunda, iletişim penceresinde "
