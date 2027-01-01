@@ -766,7 +766,7 @@ msgid ""
 "call to <b>rk.header()</b>, if you have a use for it."
 msgstr ""
 "<i>code.preprocess</i>: fornisce un riepilogo dei parametri da utilizzare in "
-"in una chiamata a <b>rk.header()</b>, se ne hai bisogno."
+"una chiamata a <b>rk.header()</b>, se ne hai bisogno."
 
 #. i18n: i18n: "true", "false", and terms inside <i></i> or <b></b> should not be translated, here
 #. i18n: ectx: (Loaded from Barplot Options) <technical>
